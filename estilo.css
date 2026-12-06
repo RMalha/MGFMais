@@ -250,6 +250,8 @@ kbd { font: 600 .92em var(--letra); background: #fff; border: 1px solid #bcd8d8;
 .cor-iagenda { --cor: #7457cc; }
 .cor-docpilot { --cor: #26794a; }
 .cor-ideasy { --cor: #2f6cc4; }
+.cor-zclinico { --cor: #e8a701; }
+.cor-cvmais { --cor: #3f4c9a; }
 .ponto.mau { background: #b92d2d; }
 .ponto.bom { background: #1a7a43; }
 .ponto.atencao { background: #9c5a00; }
