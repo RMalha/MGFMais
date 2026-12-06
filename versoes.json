@@ -3,11 +3,11 @@
  "atualizado": "2026-12-06",
  "ferramentas": {
   "MGF+": {
-   "versao": "1.0.3",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.3/MGFMais-1.0.3.zip",
-   "tamanho": 15747178,
-   "sha256": "649e5df42dbf9d5615d603410ec92950667cdec989bfb6f215fe499fae123031",
-   "novidades": "O PEMPal tem o logótipo redesenhado e cada função do leque tem o seu sinal."
+   "versao": "1.0.4",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.4/MGFMais-1.0.4.zip",
+   "tamanho": 15748196,
+   "sha256": "6c7d3c4f8b35f0cecb69e00ace442cd8eedf40183c2210623f6dccb258643cbe",
+   "novidades": "A ajuda do iAgenda («?») explica o novo separador «Gravidez»."
   },
   "IDEasy": {
    "versao": "1.0.4",
