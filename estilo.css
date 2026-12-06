@@ -246,9 +246,9 @@ kbd { font: 600 .92em var(--letra); background: #fff; border: 1px solid #bcd8d8;
 /* ------------------------------------------------------------------ a cor de cada ferramenta */
 .cor-pempal { --cor: #c8455a; }
 .cor-ajudante { --cor: #c86a12; }
-.cor-popupdoc { --cor: #0b6e8f; }
+.cor-popupdoc { --cor: #9c3d8f; }
 .cor-iagenda { --cor: #7457cc; }
-.cor-docpilot { --cor: #0c7c7f; }
+.cor-docpilot { --cor: #26794a; }
 .cor-ideasy { --cor: #2f6cc4; }
 .ponto.mau { background: #b92d2d; }
 .ponto.bom { background: #1a7a43; }

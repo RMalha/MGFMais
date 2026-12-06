@@ -3,46 +3,46 @@
  "atualizado": "2026-12-06",
  "ferramentas": {
   "MGF+": {
-   "versao": "1.0.0",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.0/MGFMais-1.0.0.zip",
-   "tamanho": 15422838,
-   "sha256": "7e66c4aba1c3768567c55571e374ef892680e42dbf9997f4ce54f93ab5dddc2a",
-   "novidades": ""
+   "versao": "1.0.1",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.1/MGFMais-1.0.1.zip",
+   "tamanho": 15586744,
+   "sha256": "27805c6f164d94b388fd456f5561ac3b20e0eb0f362d9295524ad2f86f7b802e",
+   "novidades": "Logótipos novos na barra e nas janelas. O PEMPal passa a juntar medicamentos às guias."
   },
   "IDEasy": {
-   "versao": "1.0.0",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.0/IDEasy-1.0.0.zip",
-   "tamanho": 38854071,
-   "sha256": "e56871177d39a402150f7b6c81a29e07821ec35ccd0f388372c404be1688dd10",
-   "novidades": ""
+   "versao": "1.0.1",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.1/IDEasy-1.0.1.zip",
+   "tamanho": 39024451,
+   "sha256": "f5352aefc9ff997056c1b4c0d900f0005c97a8651574f160a9f91d421a15f4ff",
+   "novidades": "Logótipo novo."
   },
   "PopUpDoc": {
-   "versao": "1.0.0",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.0/PopUpDoc-1.0.0.zip",
-   "tamanho": 36186111,
-   "sha256": "bb9b7a4b9b1da6700f1d04653f6e7828157ed2e481b4c22c478aff825c569226",
-   "novidades": ""
+   "versao": "1.0.1",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.1/PopUpDoc-1.0.1.zip",
+   "tamanho": 36358283,
+   "sha256": "a3616800117b34ff382da41abf7fae2590d5a96f929b732db8cf4176b7cfe444",
+   "novidades": "Logótipo novo."
   },
   "AjudantePEM": {
-   "versao": "1.0.0",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-1.0.0/AjudantePEM-1.0.0.zip",
-   "tamanho": 42053154,
-   "sha256": "fec2563debbb061d16c2c9872c44f55b517a5a808fe88798e75e978729b62f67",
-   "novidades": ""
+   "versao": "1.0.1",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-1.0.1/AjudantePEM-1.0.1.zip",
+   "tamanho": 42190932,
+   "sha256": "c80f2c11e63f57093fe3bdf1df0fd27c220bc3f7b5174c0045dfea9adc48fb79",
+   "novidades": "Anular embalagens na PEM, medicamentos agrupados por nome, medicação habitual (ler e passar para o PEMPal) e funciona com a PEM em modo Internet Explorer."
   },
   "DocPilot": {
-   "versao": "1.0.0",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.0/DocPilot-1.0.0.zip",
-   "tamanho": 41434085,
-   "sha256": "5946320870b81003497c3da16bb44a015a404b91b393bc17c3a5dc8bf7e72e5e",
-   "novidades": ""
+   "versao": "1.0.1",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.1/DocPilot-1.0.1.zip",
+   "tamanho": 41609918,
+   "sha256": "b2fd66d8a9ae3379e8c33da3edee8b5c8818a380a75a6f863805dcee2aaee8e2",
+   "novidades": "Logótipo novo."
   },
   "iAgenda": {
-   "versao": "1.0.0",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/iAgenda-1.0.0/iAgenda-1.0.0.zip",
-   "tamanho": 15358432,
-   "sha256": "77a6f915c845f20efb6c7eb977ebc7a476769448a2e7987babe5e67e0914b6ea",
-   "novidades": ""
+   "versao": "1.0.1",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/iAgenda-1.0.1/iAgenda-1.0.1.zip",
+   "tamanho": 15519817,
+   "sha256": "ebb1f71dd3a6e81eb4200a30fd3d9b4aa982a02e4ceca8d6c1fbd0ae6b22c467",
+   "novidades": "Logótipo novo."
   }
  }
 }
