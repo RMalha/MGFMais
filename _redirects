@@ -1,0 +1,2 @@
+/pempal https://pempal.mgfmais.pt/ 301
+/pempal/* https://pempal.mgfmais.pt/:splat 301
