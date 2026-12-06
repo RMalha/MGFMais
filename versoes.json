@@ -10,11 +10,11 @@
    "novidades": "A ajuda do iAgenda («?») explica o novo separador «Gravidez»."
   },
   "IDEasy": {
-   "versao": "1.0.4",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.4/IDEasy-1.0.4.zip",
-   "tamanho": 39184897,
-   "sha256": "0eb89b33f787403069b3f4670a6ac16e375d78a62b12623eda0571c883a8768f",
-   "novidades": "«Ao longo do tempo» mostra também os últimos 3 ou 12 meses, ou só um ano à escolha."
+   "versao": "1.0.5",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.5/IDEasy-1.0.5.zip",
+   "tamanho": 39193031,
+   "sha256": "e17705ca5e4f2aebddb349ed6b48affb5304057bda831e8c9a2754c5ec8fc1ab",
+   "novidades": "Internamentos evitáveis (365): mostra o mês a que o valor se refere, usa o atraso que a ACSS dá a cada ano e já não deixa meses sem IDE."
   },
   "PopUpDoc": {
    "versao": "1.0.3",
