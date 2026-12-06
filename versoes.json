@@ -1,0 +1,48 @@
+{
+ "formato": 1,
+ "atualizado": "2026-12-06",
+ "ferramentas": {
+  "MGF+": {
+   "versao": "1.0.0",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.0/MGFMais-1.0.0.zip",
+   "tamanho": 15422838,
+   "sha256": "7e66c4aba1c3768567c55571e374ef892680e42dbf9997f4ce54f93ab5dddc2a",
+   "novidades": ""
+  },
+  "IDEasy": {
+   "versao": "1.0.0",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.0/IDEasy-1.0.0.zip",
+   "tamanho": 38854071,
+   "sha256": "e56871177d39a402150f7b6c81a29e07821ec35ccd0f388372c404be1688dd10",
+   "novidades": ""
+  },
+  "PopUpDoc": {
+   "versao": "1.0.0",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.0/PopUpDoc-1.0.0.zip",
+   "tamanho": 36186111,
+   "sha256": "bb9b7a4b9b1da6700f1d04653f6e7828157ed2e481b4c22c478aff825c569226",
+   "novidades": ""
+  },
+  "AjudantePEM": {
+   "versao": "1.0.0",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-1.0.0/AjudantePEM-1.0.0.zip",
+   "tamanho": 42053154,
+   "sha256": "fec2563debbb061d16c2c9872c44f55b517a5a808fe88798e75e978729b62f67",
+   "novidades": ""
+  },
+  "DocPilot": {
+   "versao": "1.0.0",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.0/DocPilot-1.0.0.zip",
+   "tamanho": 41434085,
+   "sha256": "5946320870b81003497c3da16bb44a015a404b91b393bc17c3a5dc8bf7e72e5e",
+   "novidades": ""
+  },
+  "iAgenda": {
+   "versao": "1.0.0",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/iAgenda-1.0.0/iAgenda-1.0.0.zip",
+   "tamanho": 15358432,
+   "sha256": "77a6f915c845f20efb6c7eb977ebc7a476769448a2e7987babe5e67e0914b6ea",
+   "novidades": ""
+  }
+ }
+}
