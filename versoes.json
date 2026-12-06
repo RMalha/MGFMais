@@ -10,11 +10,11 @@
    "novidades": "O PEMPal tem o logótipo redesenhado e cada função do leque tem o seu sinal."
   },
   "IDEasy": {
-   "versao": "1.0.3",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.3/IDEasy-1.0.3.zip",
-   "tamanho": 39183343,
-   "sha256": "80709a53fbc04d7174d9cbb3924f8cc2b90d3b8dc0322ba9ebaaa6badc1bd33d",
-   "novidades": "Correções e melhorias."
+   "versao": "1.0.4",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.4/IDEasy-1.0.4.zip",
+   "tamanho": 39184897,
+   "sha256": "0eb89b33f787403069b3f4670a6ac16e375d78a62b12623eda0571c883a8768f",
+   "novidades": "«Ao longo do tempo» mostra também os últimos 3 ou 12 meses, ou só um ano à escolha."
   },
   "PopUpDoc": {
    "versao": "1.0.3",
