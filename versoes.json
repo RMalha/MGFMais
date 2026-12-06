@@ -38,11 +38,11 @@
    "novidades": "Correções e melhorias."
   },
   "iAgenda": {
-   "versao": "1.0.3",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/iAgenda-1.0.3/iAgenda-1.0.3.zip",
-   "tamanho": 15678753,
-   "sha256": "5b8b90e6b450606f7a2e2d504cb017ab14e354ea3fbbed92dc3adbb651d70291",
-   "novidades": "Correções e melhorias."
+   "versao": "1.0.4",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/iAgenda-1.0.4/iAgenda-1.0.4.zip",
+   "tamanho": 20042111,
+   "sha256": "83789d9e844d285f6d47c9713c30f1e8dd78bacaff9542d5726157febd42870f",
+   "novidades": "Novo separador «Gravidez»: datas das consultas e dos exames, o que fazer em cada consulta, n.º de utente lido do SClínico e papel com as datas para a grávida."
   }
  }
 }
