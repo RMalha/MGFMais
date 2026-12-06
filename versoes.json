@@ -10,18 +10,18 @@
    "novidades": "A ajuda do iAgenda («?») explica o novo separador «Gravidez»."
   },
   "IDEasy": {
-   "versao": "1.0.5",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.5/IDEasy-1.0.5.zip",
-   "tamanho": 39193031,
-   "sha256": "e17705ca5e4f2aebddb349ed6b48affb5304057bda831e8c9a2754c5ec8fc1ab",
-   "novidades": "Internamentos evitáveis (365): mostra o mês a que o valor se refere, usa o atraso que a ACSS dá a cada ano e já não deixa meses sem IDE."
+   "versao": "1.0.6",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.6/IDEasy-1.0.6.zip",
+   "tamanho": 39193340,
+   "sha256": "0355f6532d32678ebc5ae86224b7faff42adff5a3cb572ac2a032d19d598cde6",
+   "novidades": "Internamentos evitáveis (365): os últimos meses voltam a ser pedidos ao MIM@UF logo a seguir a chegar o mês novo, para apanhar os recálculos."
   },
   "PopUpDoc": {
-   "versao": "1.0.3",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.3/PopUpDoc-1.0.3.zip",
-   "tamanho": 36517207,
-   "sha256": "cf6fb0a831a9959b1653517e32c3158f1909dc7b278720d26032e7af5a81001c",
-   "novidades": "Correções e melhorias."
+   "versao": "1.0.4",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.4/PopUpDoc-1.0.4.zip",
+   "tamanho": 36520642,
+   "sha256": "49af07cfe93bed9ec7b7b44afadc9a0b1e9e695cc44429f1d3d11cb3d9f94434",
+   "novidades": "A atualização automática passa a trazer também os recálculos do indicador 365 para o IDEasy."
   },
   "AjudantePEM": {
    "versao": "1.0.3",
