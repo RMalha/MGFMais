@@ -1,2 +1,8 @@
 /pempal https://pempal.mgfmais.pt/ 301
 /pempal/* https://pempal.mgfmais.pt/:splat 301
+/PEMPal https://pempal.mgfmais.pt/ 301
+/PEMPal/* https://pempal.mgfmais.pt/:splat 301
+/PEMPAL https://pempal.mgfmais.pt/ 301
+/PEMPAL/* https://pempal.mgfmais.pt/:splat 301
+/Pempal https://pempal.mgfmais.pt/ 301
+/Pempal/* https://pempal.mgfmais.pt/:splat 301
