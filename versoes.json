@@ -1,13 +1,13 @@
 {
  "formato": 1,
- "atualizado": "2026-12-06",
+ "atualizado": "2026-12-07",
  "ferramentas": {
   "MGF+": {
-   "versao": "1.0.4",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.4/MGFMais-1.0.4.zip",
-   "tamanho": 15748196,
-   "sha256": "6c7d3c4f8b35f0cecb69e00ace442cd8eedf40183c2210623f6dccb258643cbe",
-   "novidades": "A ajuda do iAgenda («?») explica o novo separador «Gravidez»."
+   "versao": "1.0.5",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.5/MGFMais-1.0.5.zip",
+   "tamanho": 15753893,
+   "sha256": "bd98d2068c8f0527a4c6756245e726dcc7f97da53cd4cf0181bcdb88953e218d",
+   "novidades": "Se o site mgfmais.pt não abrir (há redes que o bloqueiam), a barra vai buscar as versões ao GitHub e abre o PEMPal em pempal.pages.dev."
   },
   "IDEasy": {
    "versao": "1.0.6",
@@ -24,11 +24,11 @@
    "novidades": "A atualização automática passa a trazer também os recálculos do indicador 365 para o IDEasy."
   },
   "AjudantePEM": {
-   "versao": "1.0.3",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-1.0.3/AjudantePEM-1.0.3.zip",
-   "tamanho": 42376998,
-   "sha256": "968057b373fa0d489eeca897df2d77b6ced4aa6eedfff47ba8ab124e8349a0d4",
-   "novidades": "Ícone novo: o robô do PEMPal com a varinha."
+   "versao": "1.0.4",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-1.0.4/AjudantePEM-1.0.4.zip",
+   "tamanho": 42383259,
+   "sha256": "cd0a6914eb0c8c45d1cfa8265f4da9f59f7d79d3c535820ba2c421bdd82619f9",
+   "novidades": "«Atualizar medicação crónica»: se o pempal.mgfmais.pt não abrir, a guia abre em pempal.pages.dev."
   },
   "DocPilot": {
    "versao": "1.0.3",
