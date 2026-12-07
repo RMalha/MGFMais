@@ -3,189 +3,296 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MGF+ — ferramentas para a Medicina Geral e Familiar</title>
-<meta name="description" content="O MGF+ é uma barra que fica ao lado do SClínico e da PEM e junta ferramentas para o dia a dia da Medicina Geral e Familiar: medicação, indicadores, saúde infantil, gravidez e processo clínico.">
-<link rel="canonical" href="https://mgfmais.pt/">
+<title>MGF+, barra de ferramentas para médicos de família</title>
+<meta name="description" content="O MGF+ é uma barra gratuita para Windows que fica ao lado do SClínico e da PEM e junta ferramentas para o dia a dia da Medicina Geral e Familiar: medicação, indicadores, saúde infantil, gravidez e processo clínico.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_PT">
 <meta property="og:site_name" content="MGF+">
-<meta property="og:title" content="MGF+ — ferramentas para a Medicina Geral e Familiar">
-<meta property="og:description" content="O MGF+ é uma barra que fica ao lado do SClínico e da PEM e junta ferramentas para o dia a dia da Medicina Geral e Familiar: medicação, indicadores, saúde infantil, gravidez e processo clínico.">
+<meta property="og:title" content="MGF+, barra de ferramentas para médicos de família">
+<meta property="og:description" content="Uma barra gratuita para Windows, ao lado do SClínico e da PEM. Sem publicidade.">
 <meta property="og:url" content="https://mgfmais.pt/">
-<meta name="theme-color" content="#0a585c">
+<meta property="og:image" content="https://mgfmais.pt/img/barra.png">
+<link rel="canonical" href="https://mgfmais.pt/">
+<meta name="theme-color" content="#1d5c6a">
 <link rel="icon" href="img/mgf.svg" type="image/svg+xml">
-<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="letras/Atkinson_Hyperlegible_Next.css">
+<link rel="stylesheet" href="letras/Commissioner.css">
+<link rel="stylesheet" href="letras/Red_Hat_Mono.css">
+<link rel="stylesheet" href="inicio.css">
 </head>
 <body>
 <a class="saltar" href="#conteudo">Saltar para o conteúdo</a>
+
+<div class="pagina">
 <header class="topo">
   <div class="dentro">
-    <a class="marca" href="index.html"><img src="img/mgf.svg" alt="" width="52" height="52">MGF+</a>
-    <nav class="menu" aria-label="Principal">
+    <a class="marca" href="index.html" aria-current="page"><img src="img/mgf.svg" alt="" width="48" height="48">MGF+</a>
+    <nav aria-label="Principal">
       <ul>
-        <li><a href="index.html" aria-current="page">Início</a></li>
-        <li><a href="ferramentas.html">Ferramentas</a></li>
-        <li><a href="instalar.html">Instalar</a></li>
+        <li><a href="#ferramentas">Ferramentas</a></li>
+        <li><a href="#instalar">Instalar</a></li>
         <li><a href="sobre.html">Sobre</a></li>
-        <li><a href="contacto.html">Contacto</a></li>
-        <li><a class="pempal" href="https://pempal.mgfmais.pt/" rel="noopener"><img src="img/pempal.svg" alt="" width="26" height="26">PEMPal</a></li>
+        <li class="so-computador"><a href="contacto.html">Contacto</a></li>
+        <li><a class="pempal" href="https://pempal.mgfmais.pt/"><img src="img/pempal.svg" alt="" width="28" height="28">PEMPal</a></li>
       </ul>
     </nav>
   </div>
 </header>
 
-<main id="conteudo">
-<section class="abertura">
+<main id="conteudo" tabindex="-1">
+<section class="abertura" aria-labelledby="titulo">
   <div class="dentro">
-    <div>
-      <h1>As ferramentas do dia a dia da consulta, numa barra só.</h1>
-      <p class="entrada">O MGF+ é uma barra que fica encostada ao lado do ecrã, ao pé do SClínico e da PEM. Cada botão abre uma ferramenta que poupa cliques num trabalho de todos os dias: a medicação, os indicadores, as consultas de saúde infantil e da gravidez, o processo clínico.</p>
-      <div class="botoes">
-        <a class="botao principal" href="ferramentas.html">Ver as ferramentas</a>
-        <a class="botao" href="instalar.html">Como se instala</a>
+    <div class="registo">
+      <dl class="ficha">
+        <div><dt>Utente</dt><dd>Médico de família</dd></div>
+        <div><dt>Motivo da consulta</dt><dd>Cliques a mais</dd></div>
+        <div class="opcional"><dt>Medicação habitual</dt><dd>Café, várias tomas por dia</dd></div>
+      </dl>
+      <div class="resumo">
+        <h1 id="titulo">MGF+, barra de ferramentas para médicos de família</h1>
+        <dl class="soap">
+          <div class="linha">
+            <dt><abbr title="Subjetivo">S</abbr></dt>
+            <dd><p>Cliques a mais: listas de indicadores, receitas uma a uma, semanas contadas à mão.</p></dd>
+          </div>
+          <div class="linha">
+            <dt><abbr title="Objetivo">O</abbr></dt>
+            <dd><p>Uma barra para Windows, ao lado do SClínico e da PEM. É a que está nesta página, à direita.</p></dd>
+          </div>
+          <div class="linha">
+            <dt><abbr title="Avaliação">A</abbr></dt>
+            <dd><p>Cliques evitáveis: o computador repete, os dados ficam consigo, o médico decide.</p></dd>
+          </div>
+          <div class="linha">
+            <dt><abbr title="Plano">P</abbr></dt>
+            <dd>
+              <p>Descarregar a barra, que é gratuita e não precisa de jejum.</p>
+              <div class="acoes">
+                <a class="botao botao--descarregar" href="https://github.com/RMalha/MGFMais/releases/latest/download/MGFMais.zip">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v11"/><path d="M7 10.5l5 5 5-5"/><path d="M5 19.5h14"/></svg>
+                  Descarregar o MGF+
+                </a>
+                <a class="botao botao--sec botao--pempal" href="https://pempal.mgfmais.pt/">Abrir o PEMPal</a>
+              </div>
+              <p class="dados"><strong>Gratuito, sem publicidade.</strong> <span class="dado">Windows 10 e 11, ZIP de 15 MB</span></p>
+              <p class="cautela so-telemovel">No telemóvel, comece pelo PEMPal: a barra é só para computadores com Windows.</p>
+              <p class="cautela">Não se instala no Windows: descompacta-se numa pasta só sua, por exemplo nos Documentos, nunca na pasta partilhada da unidade. Se o Windows avisar que não conhece o programa, escolha «Mais informações» e «Executar mesmo assim». Antes de o usar no trabalho, fale com quem decide na sua unidade.<br>
+              <a href="#instalar">Ver a instalação passo a passo</a></p>
+            </dd>
+          </div>
+        </dl>
       </div>
-      <a class="atalho-pempal" href="https://pempal.mgfmais.pt/" rel="noopener">
-        <img src="img/pempal.svg" alt="" width="52" height="52">
-        <span><strong>Abrir o PEMPal</strong> A guia terapêutica já se pode usar no navegador, por qualquer médico, de qualquer especialidade.</span>
-      </a>
-      <p class="nota">Gratuito e sem publicidade. Feito por um médico de família. O MGF+ não envia dados de utentes para lado nenhum: o que as ferramentas leem fica no seu computador ou na pasta da sua unidade.</p>
     </div>
-    <figure class="palco-moldura">
-    <div class="palco">
-      <img class="o-leque" src="img/leque.png" width="397" height="427" alt="O leque do PEMPal, com as escolhas Guia Terapêutica, Medicamentos por levantar, Atualizar medicação crónica e Renovar medicação crónica.">
-      <img class="a-barra" src="img/barra.png" width="288" height="515" alt="A barra do MGF+, com os botões PEMPal, IDEasy, DocPilot, iAgenda e Pop-Up Doc, cada um com um ponto de interrogação ao lado.">
+    <div class="seta">
+      <p><span class="ao-lado">A barra à direita funciona como a verdadeira: carregue numa ferramenta para a ver, ou no «?» para saber o que faz.</span><span class="em-baixo">A barra em baixo funciona como a verdadeira: carregue numa ferramenta para a ver.</span></p>
+      <svg viewBox="0 0 68 40" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20h56M46 6l14 14-14 14"/></svg>
     </div>
-    <figcaption class="palco-legenda">A barra do MGF+, com o leque do PEMPal aberto.</figcaption>
-    </figure>
   </div>
 </section>
 
-<section class="parte" id="ferramentas">
+<div class="ferramentas-titulo" id="ferramentas">
   <div class="dentro">
-    <h2>O que cada ferramenta faz</h2>
-    <p>Clique numa para ver para que serve e como se usa, passo a passo.</p>
-    <ul class="lista-ferramentas">
-      <li><a href="ferramentas.html#pempal">
-        <img src="img/pempal.svg" alt="" width="60" height="60">
-        <span class="nome">PEMPal</span>
-        <span class="faz">Tudo o que é medicação. A Guia Terapêutica analisa a medicação do utente e faz o horário das tomas, e serve a qualquer médico; o Ajudante PEM faz a folha dos medicamentos que ainda estão por levantar.</span>
-        <span class="estado">Disponível</span>
-      </a></li>
-      <li><a href="ferramentas.html#popupdoc">
-        <img src="img/popupdoc.svg" alt="" width="60" height="60">
-        <span class="nome">Pop-Up Doc</span>
-        <span class="faz">Com o utente aberto no SClínico, diz se ele está em alguma lista de indicadores por cumprir e o que falta fazer.</span>
-        <span class="estado">Disponível</span>
-      </a></li>
-      <li><a href="ferramentas.html#iagenda">
-        <img src="img/iagenda.svg" alt="" width="60" height="60">
-        <span class="nome">iAgenda</span>
-        <span class="faz">Dá as datas das consultas de saúde infantil e da gravidez e, na grávida, o que fazer em cada consulta.</span>
-        <span class="estado">Disponível</span>
-      </a></li>
-      <li><a href="ferramentas.html#docpilot">
-        <img src="img/docpilot.svg" alt="" width="60" height="60">
-        <span class="nome">DocPilot</span>
-        <span class="faz">Procura dentro de um processo clínico em PDF: um medicamento, uma classe de fármacos, um diagnóstico, uma reação.</span>
-        <span class="estado">Disponível</span>
-      </a></li>
-      <li><a href="ferramentas.html#ideasy">
-        <img src="img/ideasy.svg" alt="" width="60" height="60">
-        <span class="nome">IDEasy</span>
-        <span class="faz">Os indicadores da unidade num só painel.</span>
-        <span class="estado breve">Em breve</span>
-      </a></li>
-      <li><a href="ferramentas.html#zclinico">
-        <img src="img/zclinico.svg" alt="" width="60" height="60">
-        <span class="nome">ZClínico</span>
-        <span class="faz">Atalhos de teclado e textos rápidos para escrever menos no SClínico.</span>
-        <span class="estado breve">Em breve</span>
-      </a></li>
-      <li><a href="ferramentas.html#cvmais">
-        <img src="img/cvmais.svg" alt="" width="60" height="60">
-        <span class="nome">CV+</span>
-        <span class="faz">Para os internos: os números do MIM@UF para a grelha do currículo de fim de internato, arrumados em tabelas.</span>
-        <span class="estado breve">Em breve</span>
-      </a></li>
-    </ul>
+    <h2>As ferramentas</h2>
+    <p>Cada botão da barra abre uma ferramenta. As que só fazem uma coisa começam logo a fazê-la.</p>
   </div>
+</div>
+
+<section class="ferramenta cor-pempal" id="pempal" aria-labelledby="t-pempal">
+  <div class="dentro"><div class="janela">
+    <div class="janela-topo"><img src="img/pempal.svg" alt="" width="56" height="56"><h2 id="t-pempal">PEMPal</h2><span class="estado">Disponível</span></div>
+    <div class="janela-corpo com-imagem">
+      <p class="faz">Tudo o que é medicação. Ao clicar, abre-se um leque para escolher: a Guia Terapêutica ou uma tarefa do Ajudante PEM.</p>
+      <figure><img src="img/leque.png" width="397" height="427" alt="O leque do PEMPal, com as escolhas Guia Terapêutica, Medicamentos por levantar, Atualizar medicação crónica e Renovar medicação crónica."><figcaption>O leque do PEMPal, aberto ao lado da barra.</figcaption></figure>
+      <div>
+        <h3>Guia Terapêutica</h3>
+        <ul>
+          <li>Escreve-se a medicação do utente e a guia analisa-a: duplicados, interações, critérios STOPP/START, alternativas mais baratas.</li>
+          <li>Faz um horário das tomas para o utente levar para casa.</li>
+          <li>Usa-se no navegador, no computador ou no telemóvel, e serve a qualquer médico.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Ajudante PEM</h3>
+        <ul>
+          <li>Medicamentos por levantar: uma folha em PDF com o que o utente ainda pode levantar, com os códigos das receitas para a farmácia. Se quiser, anula na PEM o que falta levantar, depois de confirmar.</li>
+          <li>Atualizar medicação crónica: passa a medicação habitual da PEM para uma guia do PEMPal, para rever. Só lê a PEM, não muda lá nada.</li>
+          <li>Renovar medicação crónica: está a ser feita.</li>
+        </ul>
+      </div>
+      <a class="mais" href="https://pempal.mgfmais.pt/">Abrir a Guia Terapêutica</a>
+    </div>
+  </div></div>
 </section>
 
-<section class="parte branca">
+<section class="ferramenta cor-ideasy" id="ideasy" aria-labelledby="t-ideasy">
+  <div class="dentro"><div class="janela">
+    <div class="janela-topo"><img src="img/ideasy.svg" alt="" width="56" height="56"><h2 id="t-ideasy">IDEasy</h2><span class="estado">Disponível</span></div>
+    <div class="janela-corpo">
+      <p class="faz">O IDE da unidade e de cada médico e enfermeiro, indicador a indicador, e onde se ganham mais pontos.</p>
+      <ul>
+        <li>Cada indicador tem a sua ficha: resultado, metas, últimos meses e o que fazer para cumprir.</li>
+        <li>Faz a lista dos utentes que não cumprem, de toda a unidade ou de uma equipa de família, em Excel ou PDF.</li>
+        <li>Os dados vêm do MIM@UF, dentro da unidade. As listas são as mesmas do Pop-Up Doc: atualizar num atualiza no outro.</li>
+      </ul>
+      <p class="nota">A lista de incumpridores tem dados de utentes: guarde-a só em pastas da unidade.</p>
+    </div>
+  </div></div>
+</section>
+
+<section class="ferramenta cor-docpilot" id="docpilot" aria-labelledby="t-docpilot">
+  <div class="dentro"><div class="janela">
+    <div class="janela-topo"><img src="img/docpilot.svg" alt="" width="56" height="56"><h2 id="t-docpilot">DocPilot</h2><span class="estado">Disponível</span></div>
+    <div class="janela-corpo">
+      <p class="faz">Procura dentro de um processo clínico em PDF: um medicamento, uma classe de fármacos, um diagnóstico, as reações a um medicamento, ou o que escrever.</p>
+      <ul>
+        <li>Mostra as consultas que interessam, por ordem, com as palavras encontradas destacadas.</li>
+        <li>A procura faz-se no seu computador. No fim, «Apagar» tira o processo do programa.</li>
+      </ul>
+    </div>
+  </div></div>
+</section>
+
+<section class="ferramenta cor-iagenda" id="iagenda" aria-labelledby="t-iagenda">
+  <div class="dentro"><div class="janela">
+    <div class="janela-topo"><img src="img/iagenda.svg" alt="" width="56" height="56"><h2 id="t-iagenda">iAgenda</h2><span class="estado">Disponível</span></div>
+    <div class="janela-corpo">
+      <p class="faz">As datas das consultas de saúde infantil e as da gravidez: consultas, exames e o que fazer em cada consulta.</p>
+      <ul>
+        <li>Na saúde infantil, a partir da data de nascimento, com as idades em que há vacinas.</li>
+        <li>Na gravidez, lê a grávida aberta no SClínico, dá a data provável do parto e a idade gestacional, e faz um papel com as datas para lhe dar.</li>
+        <li>O que se escreve na gravidez fica guardado neste computador e volta a aparecer quando abrir a mesma utente.</li>
+      </ul>
+      <figure class="larga"><img src="img/iagenda-gravidez.png" width="1668" height="846" loading="lazy" alt="O iAgenda no separador Gravidez, com dados de exemplo: data provável do parto, exames por semanas e a lista das consultas com o que fazer em cada uma."><figcaption>O separador «Gravidez», com dados de exemplo.</figcaption></figure>
+    </div>
+  </div></div>
+</section>
+
+<section class="ferramenta cor-popupdoc" id="popupdoc" aria-labelledby="t-popupdoc">
+  <div class="dentro"><div class="janela">
+    <div class="janela-topo"><img src="img/popupdoc.svg" alt="" width="56" height="56"><h2 id="t-popupdoc">Pop-Up Doc</h2><span class="estado">Disponível</span></div>
+    <div class="janela-corpo">
+      <p class="faz">Com o utente aberto no SClínico, carregue em <kbd>Ctrl + Q</kbd>: diz se ele está em alguma lista de incumpridores dos indicadores e o que é preciso fazer.</p>
+      <ul class="semaforo">
+        <li class="vermelho"><i></i>Vermelho: está em alguma lista.</li>
+        <li class="verde"><i></i>Verde: não está em nenhuma.</li>
+        <li class="laranja"><i></i>Laranja: não foi possível verificar.</li>
+      </ul>
+      <ul>
+        <li>As listas vêm do MIM@UF. Basta uma pessoa da unidade atualizá-las.</li>
+      </ul>
+    </div>
+  </div></div>
+</section>
+
+<section class="ferramenta cor-zclinico" id="zclinico" aria-labelledby="t-zclinico">
+  <div class="dentro"><div class="janela">
+    <div class="janela-topo"><img src="img/zclinico.svg" alt="" width="56" height="56"><h2 id="t-zclinico">ZClínico</h2><span class="estado">Disponível</span></div>
+    <div class="janela-corpo">
+      <p class="faz">Atalhos de teclado e textos rápidos para escrever menos no SClínico.</p>
+    </div>
+  </div></div>
+</section>
+
+<section class="ferramenta cor-cvmais" id="cvmais" aria-labelledby="t-cvmais">
+  <div class="dentro"><div class="janela">
+    <div class="janela-topo"><img src="img/cvmais.svg" alt="" width="56" height="56"><h2 id="t-cvmais">CV+</h2><span class="estado">Em breve</span></div>
+    <div class="janela-corpo">
+      <p class="faz">Para o interno de MGF escrever o currículo da avaliação final, ponto a ponto pela grelha do Colégio.</p>
+      <ul>
+        <li>Traz quadros e gráficos do MIM@UF para os pontos que os pedem, só com contagens, sem nomes de utentes.</li>
+        <li>No fim sai em Word e em PDF, com capa, índice e numeração feitos.</li>
+      </ul>
+    </div>
+  </div></div>
+</section>
+
+<section class="parte" id="instalar" aria-labelledby="t-instalar">
   <div class="dentro">
-    <h2>Como se usa</h2>
-    <p>Não há menus nem definições para aprender.</p>
+    <h2 id="t-instalar">Como se instala</h2>
+    <p>Descarrega-se só a barra (15 MB). As ferramentas instalam-se depois, a partir dela, só as que quiser. Quando sai uma versão nova, a barra avisa e atualiza só essa.</p>
     <ol class="passos">
-      <li>Abra o MGF+. A barra fica do lado direito do ecrã, por cima das outras janelas, para estar sempre à mão.</li>
-      <li>Clique numa ferramenta. Ela começa logo a trabalhar, ou abre a sua janela.</li>
-      <li>Se tiver dúvidas, clique no «?» ao lado da ferramenta: explica o que ela faz e como se usa.</li>
-      <li>Quando a barra estiver a tapar alguma coisa, a seta do cimo encolhe-a: ficam só os ícones.</li>
+      <li>Carregue em «Descarregar o MGF+». Vem um ficheiro MGFMais.zip.</li>
+      <li>Antes de o abrir: botão direito no ficheiro, «Propriedades», marcar «Desbloquear» e «OK».</li>
+      <li>Descompacte-o numa pasta só sua, por exemplo nos Documentos. Nunca na pasta partilhada da unidade.</li>
+      <li>Abra o MGF+.exe. Se o Windows avisar que não conhece o programa: «Mais informações» e «Executar mesmo assim».</li>
+      <li>Na janela «Ferramentas», carregue em «Instalar» nas que quer usar.</li>
     </ol>
-  </div>
-</section>
-
-<section class="parte">
-  <div class="dentro">
-    <h2>Em que assenta</h2>
-    <div class="principios">
-      <div>
-        <h3>Simples</h3>
-        <p>Só está à vista o que se usa todos os dias, com palavras do dia a dia. É para quem não percebe de computadores nem quer perceber.</p>
-      </div>
-      <div>
-        <h3>Os dados ficam consigo</h3>
-        <p>Não há contas nem servidores do MGF+. O que as ferramentas leem fica no seu computador ou na pasta partilhada da sua unidade.</p>
-      </div>
-      <div>
-        <h3>Quem decide é o profissional</h3>
-        <p>As ferramentas leem, procuram e preparam. Não emitem receitas, não assinam e não escrevem no processo do utente.</p>
-      </div>
-      <div>
-        <h3>Sem inteligência artificial a decidir</h3>
-        <p>As análises fazem-se com regras e listas que se podem conferir. A única ajuda de IA generativa, no DocPilot, é opcional e vem desligada.</p>
-      </div>
+    <div class="acoes">
+      <a class="botao" href="https://github.com/RMalha/MGFMais/releases/latest/download/MGFMais.zip">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v11"/><path d="M7 10.5l5 5 5-5"/><path d="M5 19.5h14"/></svg>
+        Descarregar o MGF+
+      </a>
+      <a class="botao botao--sec" href="instalar.html">Ver a instalação com mais pormenor</a>
     </div>
   </div>
 </section>
 
-<section class="parte branca">
+<section class="parte" id="sobre" aria-labelledby="t-sobre">
   <div class="dentro">
-    <h2>Em que ponto está</h2>
-    <p>O MGF+ está a ser feito e experimentado numa unidade de saúde familiar. A versão 1.0 já se pode descarregar em <a href="instalar.html">«Instalar»</a>: primeiro a barra, depois as ferramentas que quiser.</p>
-    <p class="intro">O PEMPal já se pode usar hoje, em qualquer navegador, no computador ou no telemóvel, e não é só para médicos de família.</p>
-    <p class="intro">Por agora, as ferramentas da barra são sobretudo para médicos. Em breve poderá haver ferramentas para enfermeiras e enfermeiros de família e para assistentes técnicos.</p>
-    <div class="botoes">
-      <a class="botao principal" href="https://pempal.mgfmais.pt/" rel="noopener">Abrir o PEMPal</a>
-      <a class="botao" href="contacto.html">Quero saber quando houver novidades</a>
+    <h2 id="t-sobre">Em que assenta</h2>
+    <div class="principios">
+      <div><h3>Simples</h3><p>Só está à vista o que se usa todos os dias, com palavras do dia a dia.</p></div>
+      <div><h3>Os dados ficam consigo</h3><p>A barra não tem contas nem servidores. O que as ferramentas leem fica no seu computador ou na pasta da unidade.</p></div>
+      <div><h3>Quem decide é o profissional</h3><p>As ferramentas leem, procuram e preparam. Não emitem nem assinam receitas e não escrevem no processo do utente.</p></div>
+      <div><h3>Feito por quem as usa</h3><p>Por um médico de família, na própria consulta. Gratuito, sem publicidade nem patrocínios.</p></div>
     </div>
   </div>
 </section>
 </main>
 
-<footer class="fundo-pagina">
+<footer class="fundo">
   <div class="dentro">
-    <div>
-      <a class="marca" href="index.html"><img src="img/mgf-claro.svg" alt="" width="40" height="40">MGF+</a>
-      <p>Ferramentas de apoio para a Medicina Geral e Familiar. Não substituem o julgamento clínico. Projeto independente, sem ligação ao SNS, à SPMS nem ao INFARMED.</p>
-    </div>
-    <nav aria-label="O MGF+">
-      <ul>
-        <li><a href="ferramentas.html">Ferramentas</a></li>
-        <li><a href="instalar.html">Instalar</a></li>
-        <li><a href="sobre.html">Sobre</a></li>
-        <li><a href="contacto.html">Contacto</a></li>
-        <li><a href="https://pempal.mgfmais.pt/" rel="noopener">Abrir o PEMPal</a></li>
-      </ul>
-    </nav>
-    <nav aria-label="Condições">
-      <ul>
-        <li><a href="creditos.html">Créditos e licenças</a></li>
-        <li><a href="privacidade.html">Privacidade</a></li>
-        <li><a href="termos.html">Termos e direitos de autor</a></li>
-      </ul>
-    </nav>
-    <p class="direitos">© 2026 Rui Malha. Todos os direitos reservados.</p>
+    <p>Ferramentas de apoio para a Medicina Geral e Familiar. Não substituem o julgamento clínico. Projeto independente, sem ligação ao SNS, à SPMS nem ao INFARMED.</p>
+    <p>Encontrou um erro ou tem uma ideia? Escreva para <a href="mailto:mgfmais@proton.me">mgfmais@proton.me</a>.</p>
+    <nav aria-label="Condições"><a href="creditos.html">Créditos e licenças</a><a href="privacidade.html">Privacidade</a><a href="termos.html">Termos e direitos de autor</a></nav>
+    <p>© 2026 Rui Malha. Todos os direitos reservados.</p>
   </div>
 </footer>
+</div>
+
+<aside class="barra" id="barra" aria-label="A barra do MGF+">
+  <div class="barra-topo">
+    <img src="img/mgf.svg" alt="" width="44" height="44">
+    <strong>MGF+</strong>
+    <button class="encolher" type="button" aria-expanded="true" aria-controls="barra" title="Encolher a barra">
+      <span class="vh">Encolher a barra</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7"/></svg>
+    </button>
+    <button class="encolher fechar" type="button" title="Fechar a barra">
+      <span class="vh">Fechar a barra</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <ul>
+    <li><a class="ir" href="#pempal"><img src="img/pempal.svg" alt="" width="34" height="34"><span class="nome">PEMPal</span></a>
+        <button class="ajuda" type="button" popovertarget="b-pempal" aria-label="O que faz o PEMPal">?</button>
+        <div class="balao" id="b-pempal" popover><strong>PEMPal</strong>Tudo o que é medicação: a Guia Terapêutica e o Ajudante PEM.</div></li>
+    <li><a class="ir" href="#ideasy"><img src="img/ideasy.svg" alt="" width="34" height="34"><span class="nome">IDEasy</span></a>
+        <button class="ajuda" type="button" popovertarget="b-ideasy" aria-label="O que faz o IDEasy">?</button>
+        <div class="balao" id="b-ideasy" popover><strong>IDEasy</strong>O IDE da unidade e de cada médico e enfermeiro, e a lista dos utentes que não cumprem.</div></li>
+    <li><a class="ir" href="#docpilot"><img src="img/docpilot.svg" alt="" width="34" height="34"><span class="nome">DocPilot</span></a>
+        <button class="ajuda" type="button" popovertarget="b-docpilot" aria-label="O que faz o DocPilot">?</button>
+        <div class="balao" id="b-docpilot" popover><strong>DocPilot</strong>Procura dentro de um processo clínico em PDF.</div></li>
+    <li><a class="ir" href="#iagenda"><img src="img/iagenda.svg" alt="" width="34" height="34"><span class="nome">iAgenda</span></a>
+        <button class="ajuda" type="button" popovertarget="b-iagenda" aria-label="O que faz o iAgenda">?</button>
+        <div class="balao" id="b-iagenda" popover><strong>iAgenda</strong>As datas das consultas de saúde infantil e da gravidez.</div></li>
+    <li><a class="ir" href="#popupdoc"><img src="img/popupdoc.svg" alt="" width="34" height="34"><span class="nome">Pop-Up Doc</span></a>
+        <button class="ajuda" type="button" popovertarget="b-popupdoc" aria-label="O que faz o Pop-Up Doc">?</button>
+        <div class="balao" id="b-popupdoc" popover><strong>Pop-Up Doc</strong>Diz se o utente aberto no SClínico está em alguma lista de incumpridores e o que falta fazer.</div></li>
+    <li><a class="ir" href="#zclinico"><img src="img/zclinico.svg" alt="" width="34" height="34"><span class="nome">ZClínico</span></a>
+        <button class="ajuda" type="button" popovertarget="b-zclinico" aria-label="O que faz o ZClínico">?</button>
+        <div class="balao" id="b-zclinico" popover><strong>ZClínico</strong>Atalhos de teclado e textos rápidos para escrever menos no SClínico.</div></li>
+    <li class="so-computador"><a class="ir" href="#cvmais"><img src="img/cvmais.svg" alt="" width="34" height="34"><span class="nome">CV+</span><span class="breve">em breve</span></a>
+        <button class="ajuda" type="button" popovertarget="b-cvmais" aria-label="O que faz o CV+">?</button>
+        <div class="balao" id="b-cvmais" popover><strong>CV+</strong>Para os internos: o currículo da avaliação final, ponto a ponto pela grelha. Em breve.</div></li>
+  </ul>
+  <div class="barra-fundo">
+    <a class="descarregar" href="https://github.com/RMalha/MGFMais/releases/latest/download/MGFMais.zip">Descarregar o MGF+</a>
+    <a href="sobre.html">Sobre</a>
+  </div>
+</aside>
+<button class="reabrir" type="button"><img src="img/mgf.svg" alt="" width="34" height="34">Abrir o MGF+</button>
+
+<script src="inicio.js" defer></script>
 </body>
 </html>
