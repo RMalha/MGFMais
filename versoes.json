@@ -31,11 +31,11 @@
    "novidades": "Modo escuro."
   },
   "DocPilot": {
-   "versao": "1.0.8",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.8/DocPilot-1.0.8.zip",
-   "tamanho": 46083867,
-   "sha256": "1f75c583dbeca8b41619a84938e76fc109f707b6dcecf6649ec36dfa4a827643",
-   "novidades": "Tirada a parte dos resumos por IA."
+   "versao": "1.0.9",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.9/DocPilot-1.0.9.zip",
+   "tamanho": 50730934,
+   "sha256": "9910a1d4dd2bf95805c5b22ed339485e8284c8fb9eabc7563a4c8f414533f2ff",
+   "novidades": "Novo «Robô da noite…»: de segunda a sexta lê o processo clínico dos utentes vistos no dia útil anterior (MIM@UF) e dos marcados para o dia seguinte (agendas do SClínico) e guarda-os encriptados. Ensina-se uma vez onde estão os botões do SClínico."
   },
   "iAgenda": {
    "versao": "1.0.7",
