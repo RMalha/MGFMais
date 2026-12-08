@@ -3,53 +3,53 @@
  "atualizado": "2026-12-08",
  "ferramentas": {
   "MGF+": {
-   "versao": "1.0.7",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.7/MGFMais-1.0.7.zip",
-   "tamanho": 15882174,
-   "sha256": "140e88befda0611f101f906d72470869a21aecd912ab6c402c4dbc2d7ae7d7bb",
-   "novidades": "Atualização da barra sem perguntas a mais; logótipos maiores; deteta ferramentas ainda abertas antes de atualizar; janela «A abrir» aparece logo."
+   "versao": "1.0.8",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.8/MGFMais-1.0.8.zip",
+   "tamanho": 15896131,
+   "sha256": "4c5711e87c61d9102c5555f01a36c16b9ac902dbb2120d8f036db7ca76afd2e7",
+   "novidades": "Arraste a barra pelo logótipo; modo escuro (lua no cimo); janela ao abrir com barra; as janelas encostadas seguem a barra."
   },
   "IDEasy": {
-   "versao": "1.0.8",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.8/IDEasy-1.0.8.zip",
-   "tamanho": 43246950,
-   "sha256": "03ac05ad1c301f201cc9d120350430d38377ad8b42b523e66fc98910c264b2ce",
-   "novidades": "Encostado à barra; escolher os meses e a pasta da unidade em «Mais…»; só pede o login do MIM@UF quando carrega em «Atualizar»."
+   "versao": "1.0.9",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.9/IDEasy-1.0.9.zip",
+   "tamanho": 43256752,
+   "sha256": "aef15892d90e069023523f9fa9c1bb7627d2eca68e66da6b96017c7f755625f9",
+   "novidades": "Menu «Mais…» novo; diz o que falta ir buscar; percentagem e tempo que falta na atualização."
   },
   "PopUpDoc": {
-   "versao": "1.0.6",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.6/PopUpDoc-1.0.6.zip",
-   "tamanho": 36653479,
-   "sha256": "440c0e092c4b18e7872b8a5a7d5491e73d10535e6848037648a8dd7f1cad44d8",
-   "novidades": "Só pede o login do MIM@UF quando carrega em «Atualizar»; as listas vão para a pasta da unidade."
+   "versao": "1.0.7",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.7/PopUpDoc-1.0.7.zip",
+   "tamanho": 36663195,
+   "sha256": "3f062870bbb3f35f5fcf88412e938ce7dca1226ce60121374b0f03285eb3b0fc",
+   "novidades": "Janela com metade do tamanho; percentagem e tempo que falta na atualização."
   },
   "AjudantePEM": {
-   "versao": "1.0.6",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-1.0.6/AjudantePEM-1.0.6.zip",
-   "tamanho": 46478490,
-   "sha256": "6bc02bb00c70218b8523e528304321191b2661a2f4c163dc344c40282c22d68a",
-   "novidades": "Aspeto igual às outras ferramentas."
+   "versao": "1.0.7",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-1.0.7/AjudantePEM-1.0.7.zip",
+   "tamanho": 46487253,
+   "sha256": "0a7fb162417ad002581f0e60d268507571c3f3395cb1649a462f726520ac36b0",
+   "novidades": "Modo escuro."
   },
   "DocPilot": {
-   "versao": "1.0.6",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.6/DocPilot-1.0.6.zip",
-   "tamanho": 46087187,
-   "sha256": "37af7ada20eff3b8b5d448322990229270f376c19e49302dcb650ea3815e0f71",
-   "novidades": "Processos guardados encriptados: cada médico entra com a sua palavra-passe e todos veem os utentes da equipa. Novo botão «Ler do SClínico» para trazer o processo aberto no Proc. Cli. Resumos por IA: em breve."
+   "versao": "1.0.7",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.7/DocPilot-1.0.7.zip",
+   "tamanho": 46094546,
+   "sha256": "9069c194af90c54d2e86e2cc2086a0a1622645b504f4067edfeb06cab33ecc0c",
+   "novidades": "Processos guardados encriptados (cada médico com a sua palavra-passe; todos veem os utentes da equipa); botão «Ler do SClínico» para trazer o processo aberto no Proc. Cli; modo escuro."
   },
   "iAgenda": {
-   "versao": "1.0.6",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/iAgenda-1.0.6/iAgenda-1.0.6.zip",
-   "tamanho": 24173274,
-   "sha256": "fb805d45507a7cb6278406a861dca8851d84e7340510c7ad4b954f514170a762",
-   "novidades": "Gravidez: lê a DUM e a DPP corrigida do Programa de Saúde Materna (ensinar uma vez); muda de separador a partir da barra."
+   "versao": "1.0.7",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/iAgenda-1.0.7/iAgenda-1.0.7.zip",
+   "tamanho": 24183532,
+   "sha256": "f0b2ef6ebf518242607998d9dbd20757ee3971d186cfb51e694dadc1cf30fa4d",
+   "novidades": "Saúde Materna: lê só com o programa já aberto; o que se ensina serve a toda a unidade."
   },
   "MGFTools": {
-   "versao": "1.0.1",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFTools-1.0.1/MGFTools-1.0.1.zip",
-   "tamanho": 49928068,
-   "sha256": "cdca94a9ea3bd6f779e51b0fbeeb6c46007e4b1e22b6eac5f0b6fe655e64ded4",
-   "novidades": "MMSE e MoCA: «Imprimir as perguntas» (folha oficial)."
+   "versao": "1.0.2",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFTools-1.0.2/MGFTools-1.0.2.zip",
+   "tamanho": 49936164,
+   "sha256": "3d06cf3585890e53ee1cdd27413f49fda75b66e7e464c5876b753c69d3574fbf",
+   "novidades": "Modo escuro."
   }
  }
 }
