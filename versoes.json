@@ -31,11 +31,11 @@
    "novidades": "Aspeto igual às outras ferramentas."
   },
   "DocPilot": {
-   "versao": "1.0.5",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.5/DocPilot-1.0.5.zip",
-   "tamanho": 45792616,
-   "sha256": "88de157264dd1d0b81258d5ace7212655d3306745835693c94bea8121b39294d",
-   "novidades": "Aspeto igual às outras ferramentas."
+   "versao": "1.0.6",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.6/DocPilot-1.0.6.zip",
+   "tamanho": 46087187,
+   "sha256": "37af7ada20eff3b8b5d448322990229270f376c19e49302dcb650ea3815e0f71",
+   "novidades": "Processos guardados encriptados: cada médico entra com a sua palavra-passe e todos veem os utentes da equipa. Novo botão «Ler do SClínico» para trazer o processo aberto no Proc. Cli. Resumos por IA: em breve."
   },
   "iAgenda": {
    "versao": "1.0.6",
