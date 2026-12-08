@@ -3,11 +3,11 @@
  "atualizado": "2026-12-08",
  "ferramentas": {
   "MGF+": {
-   "versao": "1.0.8",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.8/MGFMais-1.0.8.zip",
-   "tamanho": 15896131,
-   "sha256": "4c5711e87c61d9102c5555f01a36c16b9ac902dbb2120d8f036db7ca76afd2e7",
-   "novidades": "Arraste a barra pelo logótipo; modo escuro (lua no cimo); janela ao abrir com barra; as janelas encostadas seguem a barra."
+   "versao": "1.0.9",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.9/MGFMais-1.0.9.zip",
+   "tamanho": 15896499,
+   "sha256": "e5824f38724b6450dac52e50ee940f52bb86dbdc878acb91e58ce7133dd33961",
+   "novidades": "Ajuda do DocPilot atualizada."
   },
   "IDEasy": {
    "versao": "1.0.9",
@@ -31,11 +31,11 @@
    "novidades": "Modo escuro."
   },
   "DocPilot": {
-   "versao": "1.0.7",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.7/DocPilot-1.0.7.zip",
-   "tamanho": 46094546,
-   "sha256": "9069c194af90c54d2e86e2cc2086a0a1622645b504f4067edfeb06cab33ecc0c",
-   "novidades": "Processos guardados encriptados (cada médico com a sua palavra-passe; todos veem os utentes da equipa); botão «Ler do SClínico» para trazer o processo aberto no Proc. Cli; modo escuro."
+   "versao": "1.0.8",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.8/DocPilot-1.0.8.zip",
+   "tamanho": 46083867,
+   "sha256": "1f75c583dbeca8b41619a84938e76fc109f707b6dcecf6649ec36dfa4a827643",
+   "novidades": "Tirada a parte dos resumos por IA."
   },
   "iAgenda": {
    "versao": "1.0.7",
