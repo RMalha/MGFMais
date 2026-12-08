@@ -12,29 +12,36 @@
 <meta property="og:title" content="Sobre o MGF+">
 <meta property="og:description" content="O que é o MGF+, quem o faz e porquê: ferramentas simples para o dia a dia da Medicina Geral e Familiar, feitas por um médico de família.">
 <meta property="og:url" content="https://mgfmais.pt/sobre">
-<meta name="theme-color" content="#0a585c">
+<meta property="og:image" content="https://mgfmais.pt/img/barra.png">
+<meta name="theme-color" content="#1d5c6a">
 <link rel="icon" href="img/mgf.svg" type="image/svg+xml">
+<link rel="stylesheet" href="letras/Atkinson_Hyperlegible_Next.css">
+<link rel="stylesheet" href="letras/Commissioner.css">
+<link rel="stylesheet" href="letras/Red_Hat_Mono.css">
+<link rel="stylesheet" href="base.css">
 <link rel="stylesheet" href="estilo.css">
+<script src="barra.js" defer></script>
 </head>
 <body>
 <a class="saltar" href="#conteudo">Saltar para o conteúdo</a>
+
+<div class="pagina">
 <header class="topo">
   <div class="dentro">
-    <a class="marca" href="index.html"><img src="img/mgf.svg" alt="" width="52" height="52">MGF+</a>
-    <nav class="menu" aria-label="Principal">
+    <a class="marca" href="index.html"><img src="img/mgf.svg" alt="" width="48" height="48">MGF+</a>
+    <nav aria-label="Principal">
       <ul>
-        <li><a href="index.html">Início</a></li>
         <li><a href="ferramentas.html">Ferramentas</a></li>
         <li><a href="instalar.html">Instalar</a></li>
         <li><a href="sobre.html" aria-current="page">Sobre</a></li>
-        <li><a href="contacto.html">Contacto</a></li>
-        <li><a class="pempal" href="https://pempal.mgfmais.pt/" rel="noopener"><img src="img/pempal.svg" alt="" width="26" height="26">PEMPal</a></li>
+        <li class="so-computador"><a href="contacto.html">Contacto</a></li>
+        <li><a class="pempal" href="https://pempal.mgfmais.pt/"><img src="img/pempal.svg" alt="" width="28" height="28">PEMPal</a></li>
       </ul>
     </nav>
   </div>
 </header>
 
-<main id="conteudo">
+<main id="conteudo" tabindex="-1">
 <div class="titulo-pagina">
   <div class="dentro">
     <h1>Sobre o MGF+</h1>
@@ -62,38 +69,64 @@
   </ul>
 
   <h2>Em que ponto está</h2>
-  <p>O MGF+ está em experiência numa unidade de saúde familiar. Já tem o PEMPal (a Guia Terapêutica e, no Ajudante PEM, os medicamentos por levantar e a atualização da medicação crónica), o IDEasy, o Pop-Up Doc, o iAgenda, o DocPilot e o ZClínico.</p>
+  <p>O MGF+ está em experiência numa unidade de saúde familiar. Já tem o PEMPal (a Guia Terapêutica, a antibioterapia, as doses pediátricas, as estatinas e, no Ajudante PEM, os medicamentos por levantar e a atualização da medicação crónica), o Pop-Up Doc, o IDEasy, o ZClínico (com o iAgenda) e o DocPilot. O MGFTools, com folhetos para o utente, scores, testes de memória e exercícios para casa, está a começar a ser experimentado.</p>
   <p>A seguir vêm, no Ajudante PEM, a renovação da medicação crónica, e o CV+, para o currículo dos internos. Em breve poderá haver também ferramentas para enfermeiras e enfermeiros de família e para assistentes técnicos. Não há datas marcadas.</p>
   <p>A Guia Terapêutica do <a href="https://pempal.mgfmais.pt/" rel="noopener">PEMPal</a> usa-se no navegador, sem o MGF+, e serve a qualquer médico, não só aos de família.</p>
   <p>Encontrou um erro ou tem uma ideia? <a href="contacto.html">Escreva</a>.</p>
 </div>
 </main>
 
-<footer class="fundo-pagina">
+<footer class="fundo">
   <div class="dentro">
-    <div>
-      <a class="marca" href="index.html"><img src="img/mgf-claro.svg" alt="" width="40" height="40">MGF+</a>
-      <p>Ferramentas de apoio para a Medicina Geral e Familiar. Não substituem o julgamento clínico. Projeto independente, sem ligação ao SNS, à SPMS nem ao INFARMED.</p>
-    </div>
-    <nav aria-label="O MGF+">
-      <ul>
-        <li><a href="ferramentas.html">Ferramentas</a></li>
-        <li><a href="instalar.html">Instalar</a></li>
-        <li><a href="sobre.html">Sobre</a></li>
-        <li><a href="contacto.html">Contacto</a></li>
-        <li><a href="https://pempal.mgfmais.pt/" rel="noopener">Abrir o PEMPal</a></li>
-      </ul>
-    </nav>
-    <nav aria-label="Condições">
-      <ul>
-        <li><a href="creditos.html">Créditos e licenças</a></li>
-        <li><a href="privacidade.html">Privacidade</a></li>
-        <li><a href="privacidade.html#cookies">Cookies</a></li>
-        <li><a href="termos.html">Termos e direitos de autor</a></li>
-      </ul>
-    </nav>
-    <p class="direitos">© 2026 Rui Malha. Todos os direitos reservados.</p>
+    <p>Ferramentas de apoio para a Medicina Geral e Familiar. Não substituem o julgamento clínico. Projeto independente, sem ligação ao SNS, à SPMS nem ao INFARMED.</p>
+    <p>Encontrou um erro ou tem uma ideia? Escreva para <a href="mailto:mgfmais@proton.me">mgfmais@proton.me</a>.</p>
+    <nav aria-label="Condições"><a href="creditos.html">Créditos e licenças</a><a href="privacidade.html">Privacidade</a><a href="privacidade.html#cookies">Cookies</a><a href="termos.html">Termos e direitos de autor</a></nav>
+    <p>© 2026 Rui Malha. Todos os direitos reservados.</p>
   </div>
 </footer>
+</div>
+
+<aside class="barra" id="barra" aria-label="A barra do MGF+">
+  <div class="barra-topo">
+    <img src="img/mgf.svg" alt="" width="44" height="44">
+    <strong>MGF+</strong>
+    <button class="encolher" type="button" aria-expanded="true" aria-controls="barra" title="Encolher a barra">
+      <span class="vh">Encolher a barra</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7"/></svg>
+    </button>
+    <button class="encolher fechar" type="button" title="Fechar a barra">
+      <span class="vh">Fechar a barra</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <ul>
+    <li><a class="ir" href="ferramentas.html#pempal"><img src="img/pempal.svg" alt="" width="34" height="34"><span class="nome">PEMPal</span></a>
+        <button class="ajuda" type="button" popovertarget="b-pempal" aria-label="O que faz o PEMPal">?</button>
+        <div class="balao" id="b-pempal" popover><strong>PEMPal</strong>Tudo o que é medicação: a Guia Terapêutica, a antibioterapia, as doses pediátricas, as estatinas e o Ajudante PEM.</div></li>
+    <li><a class="ir" href="ferramentas.html#popupdoc"><img src="img/popupdoc.svg" alt="" width="34" height="34"><span class="nome">Pop-Up Doc</span></a>
+        <button class="ajuda" type="button" popovertarget="b-popupdoc" aria-label="O que faz o Pop-Up Doc">?</button>
+        <div class="balao" id="b-popupdoc" popover><strong>Pop-Up Doc</strong>Diz se o utente aberto no SClínico está em alguma lista de incumpridores e o que falta fazer.</div></li>
+    <li><a class="ir" href="ferramentas.html#ideasy"><img src="img/ideasy.svg" alt="" width="34" height="34"><span class="nome">IDEasy</span></a>
+        <button class="ajuda" type="button" popovertarget="b-ideasy" aria-label="O que faz o IDEasy">?</button>
+        <div class="balao" id="b-ideasy" popover><strong>IDEasy</strong>O IDE da unidade e de cada médico e enfermeiro, e a lista dos utentes que não cumprem.</div></li>
+    <li><a class="ir" href="ferramentas.html#zclinico"><img src="img/zclinico.svg" alt="" width="34" height="34"><span class="nome">ZClínico</span></a>
+        <button class="ajuda" type="button" popovertarget="b-zclinico" aria-label="O que faz o ZClínico">?</button>
+        <div class="balao" id="b-zclinico" popover><strong>ZClínico</strong>Ferramentas para o SClínico. Para já, o iAgenda: as datas das consultas de saúde infantil e da gravidez.</div></li>
+    <li><a class="ir" href="ferramentas.html#docpilot"><img src="img/docpilot.svg" alt="" width="34" height="34"><span class="nome">DocPilot</span></a>
+        <button class="ajuda" type="button" popovertarget="b-docpilot" aria-label="O que faz o DocPilot">?</button>
+        <div class="balao" id="b-docpilot" popover><strong>DocPilot</strong>Procura dentro de um processo clínico em PDF.</div></li>
+    <li><a class="ir" href="ferramentas.html#mgftools"><img src="img/mgftools.svg" alt="" width="34" height="34"><span class="nome">MGFTools</span></a>
+        <button class="ajuda" type="button" popovertarget="b-mgftools" aria-label="O que faz o MGFTools">?</button>
+        <div class="balao" id="b-mgftools" popover><strong>MGFTools</strong>Folhetos do Guia Prático de Saúde, scores, testes de memória e exercícios para casa. Em experiência.</div></li>
+    <li class="so-computador"><a class="ir" href="ferramentas.html#cvmais"><img src="img/cvmais.svg" alt="" width="34" height="34"><span class="nome">CV+</span><span class="breve">em breve</span></a>
+        <button class="ajuda" type="button" popovertarget="b-cvmais" aria-label="O que faz o CV+">?</button>
+        <div class="balao" id="b-cvmais" popover><strong>CV+</strong>Para os internos: o currículo da avaliação final, ponto a ponto pela grelha. Em breve.</div></li>
+  </ul>
+  <div class="barra-fundo">
+    <a class="descarregar" href="https://github.com/RMalha/MGFMais/releases/latest/download/MGFMais.zip">Descarregar o MGF+</a>
+    <a href="sobre.html">Sobre</a>
+  </div>
+</aside>
+<button class="reabrir" type="button"><img src="img/mgf.svg" alt="" width="34" height="34">Abrir o MGF+</button>
 </body>
 </html>

@@ -4,37 +4,44 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ferramentas do MGF+ — para que servem e como se usam</title>
-<meta name="description" content="O que faz cada ferramenta do MGF+ e como se usa, passo a passo: PEMPal (Guia Terapêutica e Ajudante PEM), Pop-Up Doc, iAgenda, DocPilot, IDEasy e ZClínico.">
+<meta name="description" content="O que faz cada ferramenta do MGF+ e como se usa, passo a passo: PEMPal (Guia Terapêutica, consulta rápida e Ajudante PEM), Pop-Up Doc, IDEasy, ZClínico (iAgenda), DocPilot e MGFTools.">
 <link rel="canonical" href="https://mgfmais.pt/ferramentas">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_PT">
 <meta property="og:site_name" content="MGF+">
 <meta property="og:title" content="Ferramentas do MGF+ — para que servem e como se usam">
-<meta property="og:description" content="O que faz cada ferramenta do MGF+ e como se usa, passo a passo: PEMPal (Guia Terapêutica e Ajudante PEM), Pop-Up Doc, iAgenda, DocPilot, IDEasy e ZClínico.">
+<meta property="og:description" content="O que faz cada ferramenta do MGF+ e como se usa, passo a passo: PEMPal (Guia Terapêutica, consulta rápida e Ajudante PEM), Pop-Up Doc, IDEasy, ZClínico (iAgenda), DocPilot e MGFTools.">
 <meta property="og:url" content="https://mgfmais.pt/ferramentas">
-<meta name="theme-color" content="#0a585c">
+<meta property="og:image" content="https://mgfmais.pt/img/barra.png">
+<meta name="theme-color" content="#1d5c6a">
 <link rel="icon" href="img/mgf.svg" type="image/svg+xml">
+<link rel="stylesheet" href="letras/Atkinson_Hyperlegible_Next.css">
+<link rel="stylesheet" href="letras/Commissioner.css">
+<link rel="stylesheet" href="letras/Red_Hat_Mono.css">
+<link rel="stylesheet" href="base.css">
 <link rel="stylesheet" href="estilo.css">
+<script src="barra.js" defer></script>
 </head>
 <body>
 <a class="saltar" href="#conteudo">Saltar para o conteúdo</a>
+
+<div class="pagina">
 <header class="topo">
   <div class="dentro">
-    <a class="marca" href="index.html"><img src="img/mgf.svg" alt="" width="52" height="52">MGF+</a>
-    <nav class="menu" aria-label="Principal">
+    <a class="marca" href="index.html"><img src="img/mgf.svg" alt="" width="48" height="48">MGF+</a>
+    <nav aria-label="Principal">
       <ul>
-        <li><a href="index.html">Início</a></li>
         <li><a href="ferramentas.html" aria-current="page">Ferramentas</a></li>
         <li><a href="instalar.html">Instalar</a></li>
         <li><a href="sobre.html">Sobre</a></li>
-        <li><a href="contacto.html">Contacto</a></li>
-        <li><a class="pempal" href="https://pempal.mgfmais.pt/" rel="noopener"><img src="img/pempal.svg" alt="" width="26" height="26">PEMPal</a></li>
+        <li class="so-computador"><a href="contacto.html">Contacto</a></li>
+        <li><a class="pempal" href="https://pempal.mgfmais.pt/"><img src="img/pempal.svg" alt="" width="28" height="28">PEMPal</a></li>
       </ul>
     </nav>
   </div>
 </header>
 
-<main id="conteudo">
+<main id="conteudo" tabindex="-1">
 <div class="titulo-pagina">
   <div class="dentro">
     <h1>As ferramentas</h1>
@@ -42,28 +49,10 @@
   </div>
 </div>
 
-<div class="dentro com-indice">
-  <nav class="indice" aria-label="Ferramentas">
-    <ul>
-      <li><a href="#barra"><img src="img/mgf.svg" alt="" width="32" height="32">A barra</a></li>
-      <li><a href="#pempal"><img src="img/pempal.svg" alt="" width="32" height="32">PEMPal</a>
-        <ul>
-          <li><a href="#guia-terapeutica">Guia Terapêutica</a></li>
-          <li><a href="#ajudante-pem">Ajudante PEM</a></li>
-        </ul>
-      </li>
-      <li><a href="#popupdoc"><img src="img/popupdoc.svg" alt="" width="32" height="32">Pop-Up Doc</a></li>
-      <li><a href="#iagenda"><img src="img/iagenda.svg" alt="" width="32" height="32">iAgenda</a></li>
-      <li><a href="#docpilot"><img src="img/docpilot.svg" alt="" width="32" height="32">DocPilot</a></li>
-      <li><a href="#ideasy"><img src="img/ideasy.svg" alt="" width="32" height="32">IDEasy</a></li>
-      <li><a href="#zclinico"><img src="img/zclinico.svg" alt="" width="32" height="32">ZClínico</a></li>
-      <li><a href="#cvmais"><img src="img/cvmais.svg" alt="" width="32" height="32">CV+</a></li>
-    </ul>
-  </nav>
-
+<div class="dentro ferramentas-lista">
   <div>
     <!-- ============================================================ A barra -->
-    <section class="ferramenta" id="barra">
+    <section class="ferramenta" id="a-barra">
       <header>
         <img src="img/mgf.svg" alt="" width="72" height="72">
         <h2>A barra do MGF+</h2>
@@ -72,12 +61,15 @@
       <h3>Como se usa</h3>
       <ol class="passos">
         <li>Abra o MGF+. A barra aparece do lado direito do ecrã.</li>
-        <li>Clique numa ferramenta para a abrir. Não é preciso mais nada: as ferramentas que só fazem uma coisa começam logo a fazê-la.</li>
+        <li>Na primeira vez, o MGF+ pergunta onde guardar o que é da unidade: as listas de incumpridores e os resultados do IDEasy. Escolha uma pasta partilhada da unidade, para todos verem o mesmo. A palavra-passe do MIM@UF e as escolhas de cada pessoa ficam sempre no computador.</li>
+        <li>Depois abre-se a janela «Ferramentas»: marque as que quer usar e carregue em «Instalar as escolhidas».</li>
+        <li>Clique numa ferramenta para a abrir. A janela dela aparece ao lado da barra. As ferramentas que só fazem uma coisa começam logo a fazê-la.</li>
         <li>O «?» ao lado de cada ferramenta explica o que ela faz e como se usa.</li>
         <li>A seta do cimo encolhe a barra, que fica só com os ícones. A mesma seta volta a abri-la.</li>
         <li>O X fecha o MGF+. As ferramentas que estiverem abertas continuam abertas.</li>
       </ol>
       <div class="a-saber">
+        <p>Sempre que abre, a barra vê se há versões novas. Quando há, aparece «versão nova» no botão da ferramenta; na janela «Ferramentas», «Atualizar todas» atualiza tudo de uma vez.</p>
         <p>Por agora, as ferramentas são sobretudo para médicos. Em breve poderá haver ferramentas para enfermeiras e enfermeiros de família e para assistentes técnicos.</p>
       </div>
     </section>
@@ -89,9 +81,9 @@
         <h2>PEMPal</h2>
         <span class="estado">Disponível</span>
       </header>
-      <p class="resumo">Tudo o que é medicação. Ao clicar no PEMPal abre-se um leque, ao lado da barra, para escolher o que quer fazer: a Guia Terapêutica ou uma das tarefas do Ajudante PEM.</p>
+      <p class="resumo">Tudo o que é medicação. Ao clicar no PEMPal abre-se um leque, ao lado da barra, para escolher o que quer fazer: a Guia Terapêutica, uma das ferramentas de consulta rápida ou uma das tarefas do Ajudante PEM.</p>
       <figure class="estreita">
-        <img src="img/leque.png" width="397" height="427" alt="O leque do PEMPal: em cima, Guia Terapêutica; por baixo, o Ajudante PEM, com Medicamentos por levantar, Atualizar medicação crónica e Renovar medicação crónica.">
+        <img src="img/leque.png" width="397" height="828" alt="O leque do PEMPal: em cima, Guia Terapêutica; depois, a consulta rápida, com Antibioterapia, Doses pediátricas e Estatinas; por baixo, o Ajudante PEM, com Medicamentos por levantar, Atualizar medicação crónica e Renovar medicação crónica.">
         <figcaption>O leque do PEMPal. Fecha-se com o X, com a tecla Esc ou clicando fora dele.</figcaption>
       </figure>
 
@@ -105,7 +97,7 @@
         <p>Um site onde se escreve a medicação de um utente e que a analisa: procura duplicados e interações, aplica os critérios STOPP/START no idoso, mostra alternativas mais baratas e faz um horário das tomas, com imagens, que o utente pode levar para casa.</p>
         <p>Não precisa do MGF+ nem é só para médicos de família: serve a qualquer médico que reveja a medicação de um doente, no hospital ou fora dele.</p>
         <div class="botoes">
-          <a class="botao principal" href="https://pempal.mgfmais.pt/" rel="noopener">Abrir o PEMPal</a>
+          <a class="botao" href="https://pempal.mgfmais.pt/" rel="noopener">Abrir o PEMPal</a>
         </div>
         <h4>Para que serve</h4>
         <ul>
@@ -117,16 +109,62 @@
         </ul>
         <h4>Como se usa</h4>
         <ol class="passos">
-          <li>No leque do PEMPal, clique em «Guia Terapêutica». Abre-se no navegador. Também pode ir diretamente a <a href="https://pempal.mgfmais.pt/" rel="noopener">pempal.mgfmais.pt</a>, no computador ou no telemóvel.</li>
+          <li>No leque do PEMPal, clique em «Guia Terapêutica». Abre-se no Edge. Também pode ir diretamente a <a href="https://pempal.mgfmais.pt/" rel="noopener">pempal.mgfmais.pt</a>, no computador ou no telemóvel.</li>
           <li>Escreva os medicamentos do utente. No telemóvel, pode fotografar as caixas e o site lê os nomes.</li>
           <li>Preencha os «Dados clínicos» que souber (idade, diagnósticos, análises). Os critérios STOPP/START só são avaliados com os dados de que dependem.</li>
           <li>Carregue em «Analisar Guia» e veja os avisos.</li>
           <li>Se quiser, grave a guia com um nome à sua escolha e imprima o horário para o utente.</li>
         </ol>
         <div class="a-saber">
-          <p>Não tem contas e não pede o nome nem o número de utente de ninguém. As guias gravadas ficam no seu navegador; pode, se quiser, sincronizá-las com a sua conta Google.</p>
+          <p>Não tem contas e não pede o nome nem o número de utente de ninguém. As guias gravadas ficam no seu navegador; pode, se quiser, sincronizá-las com a sua conta Google ou Microsoft.</p>
+          <p>Se o seu navegador apagar os dados quando fecha (há computadores de trabalho configurados assim), as guias só ficam guardadas se ligar a sincronização.</p>
           <p>Os medicamentos e os preços vêm do Infarmed e são atualizados sozinhos. Os preços são indicativos.</p>
           <p>A falta de um aviso não quer dizer que não haja problema, sobretudo quando os dados clínicos não foram preenchidos.</p>
+        </div>
+      </div>
+
+      <!-- Consulta rápida: ferramentas do site do PEMPal -->
+      <div class="sub" id="consulta-rapida">
+        <header>
+          <img src="img/pempal-guia.svg" alt="" width="52" height="52">
+          <div class="titulos"><span class="de">PEMPal</span><h3>Consulta rápida</h3></div>
+          <span class="estado">Disponível</span>
+        </header>
+        <p>Três ferramentas do site do PEMPal para usar durante a consulta. No leque do PEMPal, cada uma abre já pronta a usar, no Edge. Também estão no menu do PEMPal, em «Ferramentas», no computador ou no telemóvel.</p>
+
+        <div class="opcao" id="antibioterapia">
+          <header>
+            <img src="img/pempal-guia.svg" alt="" width="40" height="40">
+            <h4>Antibioterapia</h4>
+            <span class="estado">Disponível</span>
+          </header>
+          <p>As recomendações do Guia de Bolso de Antibioterapia em Ambulatório (ex-ARS Lisboa e Vale do Tejo, edição 1.3, novembro de 2025), infeção a infeção: a 1.ª linha, as alternativas e as doses, com a página do guia. Procura-se pelo nome da infeção ou por capítulo, e pode ver-se só o que é para a criança, por exemplo.</p>
+          <div class="botoes"><a class="botao botao--sec" href="https://pempal.mgfmais.pt/pempal#antibioterapia" rel="noopener">Abrir a antibioterapia</a></div>
+        </div>
+
+        <div class="opcao" id="doses-pediatricas">
+          <header>
+            <img src="img/pempal-guia.svg" alt="" width="40" height="40">
+            <h4>Doses pediátricas</h4>
+            <span class="estado">Disponível</span>
+          </header>
+          <p>A dose por toma a partir do peso ou da idade, com os máximos por toma e por dia e a fonte de cada valor: o Resumo das Características do Medicamento, as normas da DGS e o Formulário de Pediatria do Hospital de Dona Estefânia. Só entram os medicamentos e as apresentações à venda em Portugal.</p>
+          <div class="botoes"><a class="botao botao--sec" href="https://pempal.mgfmais.pt/pempal#doses-pediatricas" rel="noopener">Abrir as doses pediátricas</a></div>
+        </div>
+
+        <div class="opcao" id="estatinas">
+          <header>
+            <img src="img/pempal-guia.svg" alt="" width="40" height="40">
+            <h4>Estatinas</h4>
+            <span class="estado">Disponível</span>
+          </header>
+          <p>Que estatina e que dose levam o colesterol LDL ao alvo, a partir do valor atual, com a ezetimiba e o ácido bempedoico. Se só tiver o colesterol total, o HDL e os triglicerídeos, calcula o LDL pela fórmula de Friedewald.</p>
+          <div class="botoes"><a class="botao botao--sec" href="https://pempal.mgfmais.pt/pempal#estatinas" rel="noopener">Abrir as estatinas</a></div>
+        </div>
+
+        <div class="a-saber">
+          <p>São um apoio à decisão. Confirme sempre a dose, as alergias, as contraindicações e a função renal e hepática.</p>
+          <p>Os valores das estatinas são médias: cada pessoa responde de forma diferente.</p>
         </div>
       </div>
 
@@ -160,7 +198,7 @@
           <div class="a-saber">
             <p>Conta como «por levantar» o que tem embalagens disponíveis numa receita ainda dentro da validade.</p>
             <p>As guias são pedidas à PEM só em papel: não vai SMS nem e-mail para o utente.</p>
-            <p>O Ajudante PEM não emite, não anula e não assina receitas, e não sabe a palavra-passe de ninguém.</p>
+            <p>O Ajudante PEM não emite e não assina receitas, e não sabe a palavra-passe de ninguém. Só anula na PEM as embalagens que faltam levantar se o médico o pedir e confirmar.</p>
             <p>A folha não substitui a receita nem a guia de tratamento.</p>
             <p>Se não conseguir trabalhar (a PEM não está aberta, não há utente aberto), aparece um aviso a dizer porquê.</p>
           </div>
@@ -211,25 +249,25 @@
         <li>Abra o Pop-Up Doc e deixe-o aberto.</li>
         <li>No SClínico, com o utente aberto, carregue em <kbd>Ctrl</kbd> + <kbd>Q</kbd>.</li>
         <li>Aparece um aviso:
-          <span class="cores"><span class="ponto mau"></span>vermelho</span> se o utente está em alguma lista,
-          <span class="cores"><span class="ponto bom"></span>verde</span> se não está em nenhuma e
+          <span class="cores"><span class="ponto mau"></span>vermelho</span>, «Incumpre em…», se o utente está em alguma lista;
+          <span class="cores"><span class="ponto bom"></span>verde</span>, «Cumpridor», se não está em nenhuma;
           <span class="cores"><span class="ponto atencao"></span>laranja</span> se não foi possível verificar.</li>
-        <li>Por baixo de cada lista, o aviso diz o que é preciso fazer.</li>
+        <li>Por baixo de cada lista, o aviso diz o que é preciso fazer. Em baixo diz quando as listas foram atualizadas e a que mês se referem os dados.</li>
       </ol>
       <h3>Escolher as listas</h3>
       <p>Em «Escolher listas», cada profissional liga e desliga as listas que quer ver. Estão agrupadas por temas (Diabetes, Hipertensão, Gravidez…). O número de cada indicador abre a página dele no SDM.</p>
-      <h3>Atualizar as listas</h3>
-      <p>As listas vêm do MIM@UF. Basta uma pessoa da unidade atualizá-las, num computador ligado à rede da unidade:</p>
+      <h3>As listas atualizam-se sozinhas</h3>
+      <p>As listas vêm do MIM@UF. Quando se abre o Pop-Up Doc (ou o IDEasy) num computador ligado à rede da unidade, o programa vê se há um mês novo e, se houver, vai buscar só o que falta:</p>
       <ol class="passos">
-        <li>Carregue em «Atualizar listas» e depois em «Atualizar agora».</li>
-        <li>Escreva o utilizador e a palavra-passe do MIM@UF.</li>
-        <li>Espere. Demora 10 a 30 minutos e pode continuar a trabalhar; a janela mostra em que passo vai.</li>
+        <li>Na primeira vez, pede o utilizador e a palavra-passe do MIM@UF. Se marcar «Guardar», não volta a pedir nesse computador.</li>
+        <li>Aparece uma barra a mostrar quanto falta. Demora 10 a 30 minutos e pode continuar a trabalhar. «Parar» deixa as listas como estavam.</li>
+        <li>Se as listas já estão em dia, não aparece nada.</li>
       </ol>
-      <p>Também se pode ligar a atualização automática: uma vez por semana, o Pop-Up Doc vê se há um mês novo no MIM@UF e, se houver, atualiza as listas sozinho.</p>
+      <p>Fora da rede da unidade não faz nada. Se outro computador já estiver a atualizar as listas da unidade, espera por ele. Em «Outras definições» pode também ligar uma tarefa do Windows que faz o mesmo uma vez por semana, mesmo com o Pop-Up Doc fechado.</p>
       <div class="a-saber">
-        <p>Na primeira vez é preciso dizer onde está o Excel das listas, em «Outras definições».</p>
+        <p>O Excel das listas fica na pasta que o MGF+ perguntou na primeira vez. Se for a pasta partilhada da unidade, basta um computador atualizá-las para todos as verem.</p>
         <p>A palavra-passe do MIM@UF só fica gravada se marcar «Guardar», e fica só nesse computador. Por isso o programa nunca se põe na pasta partilhada da unidade.</p>
-        <p>O aviso diz de que mês são os dados. Um utente que tenha cumprido o indicador depois desse mês ainda aparece na lista.</p>
+        <p>Um utente que tenha cumprido o indicador depois do mês dos dados ainda aparece na lista.</p>
       </div>
       <h3>Do que precisa</h3>
       <ul>
@@ -238,53 +276,82 @@
       </ul>
     </section>
 
-    <!-- ============================================================ iAgenda -->
-    <section class="ferramenta cor-iagenda" id="iagenda">
+    <!-- ============================================================ IDEasy -->
+    <section class="ferramenta cor-ideasy" id="ideasy">
       <header>
-        <img src="img/iagenda.svg" alt="" width="72" height="72">
-        <h2>iAgenda</h2>
+        <img src="img/ideasy.svg" alt="" width="72" height="72">
+        <h2>IDEasy</h2>
         <span class="estado">Disponível</span>
       </header>
-      <p class="resumo">Calcula as datas das consultas de saúde infantil, a partir da data de nascimento, e as da gravidez: consultas, exames e o que fazer em cada consulta.</p>
-      <h3>Para que serve</h3>
+      <p class="resumo">O IDE da unidade e de cada médico e enfermeiro, indicador a indicador, e onde se ganham mais pontos.</p>
       <ul>
-        <li>Para marcar cada consulta de saúde infantil dentro das datas certas, da primeira consulta da vida à dos 18 meses, e saber em quais há vacinas do Programa Nacional de Vacinação.</li>
-        <li>Na gravidez, para saber a data provável do parto, a idade gestacional de hoje e quando marcar cada consulta e fazer cada exame.</li>
-        <li>Para não esquecer nada em cada consulta da grávida: há uma lista do que fazer, que se vai marcando e fica guardada para a consulta seguinte.</li>
-        <li>Para dar à grávida um papel com as datas das consultas e dos exames.</li>
-      </ul>
-      <h3>Como se usa: saúde infantil</h3>
-      <ol class="passos">
-        <li>No separador «Saúde infantil», escreva a data de nascimento da criança. Pode ser 15/03/2026, 15-03-2026 ou 15032026.</li>
-        <li>Carregue em «Calcular datas», ou na tecla Enter.</li>
-        <li>Veja a data inicial e a data limite de cada consulta. A que está a decorrer hoje aparece destacada.</li>
-        <li>«Copiar as datas» copia tudo, para colar onde precisar.</li>
-      </ol>
-      <figure>
-        <img src="img/iagenda.png" width="1067" height="870" alt="A janela do iAgenda com as datas de dez consultas, calculadas para uma data de nascimento de exemplo, e as datas em que a criança faz 2, 3, 4, 5, 6, 8, 10, 12 e 15 anos.">
-        <figcaption>O iAgenda com uma data de nascimento de exemplo. A verde, as idades com vacinas.</figcaption>
-      </figure>
-      <h3>Como se usa: gravidez</h3>
-      <ol class="passos">
-        <li>No separador «Gravidez», com a grávida aberta no SClínico, carregue em «Ler do SClínico». Também pode escrever o número de utente.</li>
-        <li>Escreva a data da última menstruação e/ou a da ecografia, com as semanas e os dias que a ecografia deu. As datas aparecem logo.</li>
-        <li>Se escrever a data da próxima consulta, os exames que convém pedir já aparecem com «ponderar».</li>
-        <li>Clique numa consulta para ver o que fazer nela e marque o que já está feito.</li>
-        <li>«Imprimir datas (PDF)» faz o papel para dar à grávida. Numa gravidez nova, «Limpar dados» apaga o que estava guardado.</li>
-      </ol>
-      <figure>
-        <img src="img/iagenda-gravidez.png" width="1668" height="846" alt="O separador Gravidez do iAgenda, com uma última menstruação de exemplo: a data provável do parto, as datas dos exames de cada trimestre e as seis consultas, com a lista do que fazer na quarta consulta aberta.">
-        <figcaption>O separador «Gravidez» com dados de exemplo.</figcaption>
-      </figure>
-      <h3>Do que precisa</h3>
-      <ul>
-        <li>Windows.</li>
-        <li>Para ler o número de utente: o SClínico aberto, com a grávida à vista.</li>
+        <li>Cada indicador tem a sua ficha: resultado, metas, últimos meses e o que fazer para cumprir.</li>
+        <li>Faz a lista dos utentes que não cumprem, de toda a unidade ou de uma equipa de família, em Excel ou PDF.</li>
+        <li>Os dados vêm do MIM@UF e atualizam-se sozinhos: quando se abre o IDEasy num computador da unidade e falta algum mês, vai buscar só o que falta, com uma barra lá em cima a mostrar quanto falta. As listas são as mesmas do Pop-Up Doc: atualizar num atualiza no outro.</li>
       </ul>
       <div class="a-saber">
-        <p>Na saúde infantil não guarda nada: a data que escreve desaparece quando fecha a janela.</p>
-        <p>Na gravidez, o que escreve fica guardado neste computador, pelo número de utente, e volta a aparecer quando abrir a mesma utente. Noutro computador não aparece.</p>
-        <p>Mais tarde, o iAgenda vai também mostrar as vagas livres das agendas, para os secretários clínicos.</p>
+        <p>A lista de incumpridores tem dados de utentes: guarde-a só em pastas da unidade.</p>
+      </div>
+    </section>
+
+    <!-- ============================================================ ZClínico -->
+    <section class="ferramenta cor-zclinico" id="zclinico">
+      <header>
+        <img src="img/zclinico.svg" alt="" width="72" height="72">
+        <h2>ZClínico</h2>
+        <span class="estado">Disponível</span>
+      </header>
+      <p class="resumo">Ferramentas para usar ao lado do SClínico. Ao clicar no ZClínico abre-se um leque; para já tem o iAgenda, com as datas das consultas de saúde infantil e as da gravidez.</p>
+      <p>Trabalha ao lado do SClínico, mas não é um programa da SPMS. Mais tarde vai ter também atalhos de teclado e textos rápidos, para escrever menos no SClínico.</p>
+
+      <!-- iAgenda -->
+      <div class="sub" id="iagenda">
+        <header>
+          <img src="img/iagenda.svg" alt="" width="52" height="52">
+          <div class="titulos"><span class="de">ZClínico</span><h3>iAgenda</h3></div>
+          <span class="estado">Disponível</span>
+        </header>
+        <p>Calcula as datas das consultas de saúde infantil, a partir da data de nascimento, e as da gravidez: consultas, exames e o que fazer em cada consulta. No leque do ZClínico escolhe-se «Saúde infantil» ou «Gravidez».</p>
+        <h4>Para que serve</h4>
+        <ul>
+          <li>Para marcar cada consulta de saúde infantil dentro das datas certas, da primeira consulta da vida à dos 18 meses, e saber em quais há vacinas do Programa Nacional de Vacinação.</li>
+          <li>Na gravidez, para saber a data provável do parto, a idade gestacional de hoje e quando marcar cada consulta e fazer cada exame.</li>
+          <li>Para não esquecer nada em cada consulta da grávida: há uma lista do que fazer, que se vai marcando e fica guardada para a consulta seguinte.</li>
+          <li>Para dar à grávida um papel com as datas das consultas e dos exames.</li>
+        </ul>
+        <h4>Como se usa: saúde infantil</h4>
+        <ol class="passos">
+          <li>No leque do ZClínico, clique em «Saúde infantil» e escreva a data de nascimento da criança. Pode ser 15/03/2026, 15-03-2026 ou 15032026.</li>
+          <li>Carregue em «Calcular datas», ou na tecla Enter.</li>
+          <li>Veja a data inicial e a data limite de cada consulta. A que está a decorrer hoje aparece destacada.</li>
+          <li>«Copiar as datas» copia tudo, para colar onde precisar.</li>
+        </ol>
+        <figure>
+          <img src="img/iagenda.png" width="1067" height="870" alt="A janela do iAgenda com as datas de dez consultas, calculadas para uma data de nascimento de exemplo, e as datas em que a criança faz 2, 3, 4, 5, 6, 8, 10, 12 e 15 anos.">
+          <figcaption>O iAgenda com uma data de nascimento de exemplo. A verde, as idades com vacinas.</figcaption>
+        </figure>
+        <h4>Como se usa: gravidez</h4>
+        <ol class="passos">
+          <li>No leque do ZClínico, clique em «Gravidez». Com a grávida aberta no SClínico, carregue em «Ler do SClínico». Também pode escrever o número de utente.</li>
+          <li>Escreva a data da última menstruação e/ou a da ecografia, com as semanas e os dias que a ecografia deu. As datas aparecem logo.</li>
+          <li>Se escrever a data da próxima consulta, os exames que convém pedir já aparecem com «ponderar».</li>
+          <li>Clique numa consulta para ver o que fazer nela e marque o que já está feito.</li>
+          <li>«Imprimir datas (PDF)» faz o papel para dar à grávida. Numa gravidez nova, «Limpar dados» apaga o que estava guardado.</li>
+        </ol>
+        <figure>
+          <img src="img/iagenda-gravidez.png" width="1668" height="846" alt="O separador Gravidez do iAgenda, com uma última menstruação de exemplo: a data provável do parto, as datas dos exames de cada trimestre e as seis consultas, com a lista do que fazer na quarta consulta aberta.">
+          <figcaption>A gravidez, com dados de exemplo.</figcaption>
+        </figure>
+        <h4>Do que precisa</h4>
+        <ul>
+          <li>Windows.</li>
+          <li>Para ler o número de utente: o SClínico aberto, com a grávida à vista.</li>
+        </ul>
+        <div class="a-saber">
+          <p>Na saúde infantil não guarda nada: a data que escreve desaparece quando fecha a janela.</p>
+          <p>Na gravidez, o que escreve fica guardado neste computador, pelo número de utente, e volta a aparecer quando abrir a mesma utente. Noutro computador não aparece.</p>
+          <p>Mais tarde, o iAgenda vai também mostrar as vagas livres das agendas, para os secretários clínicos.</p>
+        </div>
       </div>
     </section>
 
@@ -315,37 +382,38 @@
         <p>A procura faz-se no seu computador: nada sai dele. O texto do processo fica guardado no computador até carregar em «Apagar».</p>
         <p>Só reconhece os medicamentos e os diagnósticos que estão no dicionário do programa. O que lá faltar encontra-se pela pesquisa livre.</p>
         <p>As «Reações» são um rastreio por palavras: servem para saber o que ler primeiro. Uma linha assinalada pode não ter relação com o medicamento, e uma reação descrita por outras palavras pode escapar.</p>
-        <p>Há uma ajuda de IA generativa que resume as consultas encontradas. É opcional, vem desligada e, antes de enviar seja o que for, o programa mostra o que vai sair e para onde, e pede confirmação.</p>
+        <p>Em breve: uma ajuda de IA generativa que resume as consultas encontradas. Vai ser opcional e, antes de enviar seja o que for, o programa vai mostrar o que sai e para onde, e pedir confirmação.</p>
       </div>
     </section>
 
-    <!-- ============================================================ IDEasy -->
-    <section class="ferramenta cor-ideasy" id="ideasy">
+    <!-- ============================================================ MGFTools -->
+    <section class="ferramenta cor-mgftools" id="mgftools">
       <header>
-        <img src="img/ideasy.svg" alt="" width="72" height="72">
-        <h2>IDEasy</h2>
-        <span class="estado">Disponível</span>
+        <img src="img/mgftools.svg" alt="" width="72" height="72">
+        <h2>MGFTools</h2>
+        <span class="estado breve">Em experiência</span>
       </header>
-      <p class="resumo">O IDE da unidade e de cada médico e enfermeiro, indicador a indicador, e onde se ganham mais pontos.</p>
+      <p class="resumo">Para a consulta: folhetos do Guia Prático de Saúde para dar ao utente, scores clínicos, testes de memória e folhas de exercícios para casa.</p>
+      <h3>Para que serve</h3>
       <ul>
-        <li>Cada indicador tem a sua ficha: resultado, metas, últimos meses e o que fazer para cumprir.</li>
-        <li>Faz a lista dos utentes que não cumprem, de toda a unidade ou de uma equipa de família, em Excel ou PDF.</li>
-        <li>Os dados vêm do MIM@UF, dentro da unidade. As listas são as mesmas do Pop-Up Doc: atualizar num atualiza no outro.</li>
+        <li><strong>Folhetos:</strong> os 251 folhetos do Guia Prático de Saúde da APMGF (2.ª edição portuguesa, 2025), um a um, prontos a imprimir. Procura-se pelo nome, e os que usa mais ficam nos favoritos.</li>
+        <li><strong>Scores:</strong> CHA₂DS₂-VA, HAS-BLED, CRB-65, Epworth, Child-Pugh, FIB-4, taxa de filtração glomerular (CKD-EPI 2021), IMC, FRAX (abre a calculadora oficial), GAD-7, PHQ-9, GDS-15, AUDIT-C e a Escala de Edimburgo.</li>
+        <li><strong>Memória:</strong> o Mini-Cog, e folhas de registo do MMSE e do MoCA, que somam os pontos e os interpretam.</li>
+        <li><strong>Exercícios para casa:</strong> programas por área e por problema (ombro, joelho, coluna…), com as séries e as repetições, numa folha para dar ao utente.</li>
       </ul>
+      <h3>Como se usa</h3>
+      <ol class="passos">
+        <li>Na barra, clique em MGFTools e escolha o separador: Folhetos, Scores, Memória ou Exercícios.</li>
+        <li>Folhetos: escreva o que procura e clique no folheto. Abre em PDF, pronto a imprimir.</li>
+        <li>Scores e memória: escolha o score e responda. O resultado aparece à medida que responde; «Copiar para o processo» copia uma linha para colar no SClínico.</li>
+        <li>Exercícios: escolha a área e o problema, mude as séries e as repetições se quiser, e carregue em «Fazer a folha».</li>
+      </ol>
       <div class="a-saber">
-        <p>A lista de incumpridores tem dados de utentes: guarde-a só em pastas da unidade.</p>
+        <p>O programa não traz o Guia Prático de Saúde: no primeiro folheto que pedir, descarrega-o do site da APMGF (28 MB). Depois os folhetos abrem logo.</p>
+        <p>Não guarda dados de utentes: o nome e a data da folha de exercícios escrevem-se à mão.</p>
+        <p>O Epworth, o MMSE e o MoCA têm direitos de autor: o MGFTools não reproduz as perguntas, só soma os pontos de cada parte da folha oficial.</p>
+        <p>Está em experiência numa unidade. As folhas de exercícios ainda não têm imagens.</p>
       </div>
-    </section>
-
-    <!-- ============================================================ ZClínico -->
-    <section class="ferramenta cor-zclinico" id="zclinico">
-      <header>
-        <img src="img/zclinico.svg" alt="" width="72" height="72">
-        <h2>ZClínico</h2>
-        <span class="estado">Disponível</span>
-      </header>
-      <p class="resumo">Atalhos de teclado e textos rápidos para escrever menos no SClínico, com os cálculos da saúde materna e a pesquisa na ICPC-2 à mão.</p>
-      <p>Trabalha ao lado do SClínico, mas não é um programa da SPMS.</p>
     </section>
 
     <!-- ============================================================ CV+ -->
@@ -362,31 +430,57 @@
 </div>
 </main>
 
-<footer class="fundo-pagina">
+<footer class="fundo">
   <div class="dentro">
-    <div>
-      <a class="marca" href="index.html"><img src="img/mgf-claro.svg" alt="" width="40" height="40">MGF+</a>
-      <p>Ferramentas de apoio para a Medicina Geral e Familiar. Não substituem o julgamento clínico. Projeto independente, sem ligação ao SNS, à SPMS nem ao INFARMED.</p>
-    </div>
-    <nav aria-label="O MGF+">
-      <ul>
-        <li><a href="ferramentas.html">Ferramentas</a></li>
-        <li><a href="instalar.html">Instalar</a></li>
-        <li><a href="sobre.html">Sobre</a></li>
-        <li><a href="contacto.html">Contacto</a></li>
-        <li><a href="https://pempal.mgfmais.pt/" rel="noopener">Abrir o PEMPal</a></li>
-      </ul>
-    </nav>
-    <nav aria-label="Condições">
-      <ul>
-        <li><a href="creditos.html">Créditos e licenças</a></li>
-        <li><a href="privacidade.html">Privacidade</a></li>
-        <li><a href="privacidade.html#cookies">Cookies</a></li>
-        <li><a href="termos.html">Termos e direitos de autor</a></li>
-      </ul>
-    </nav>
-    <p class="direitos">© 2026 Rui Malha. Todos os direitos reservados.</p>
+    <p>Ferramentas de apoio para a Medicina Geral e Familiar. Não substituem o julgamento clínico. Projeto independente, sem ligação ao SNS, à SPMS nem ao INFARMED.</p>
+    <p>Encontrou um erro ou tem uma ideia? Escreva para <a href="mailto:mgfmais@proton.me">mgfmais@proton.me</a>.</p>
+    <nav aria-label="Condições"><a href="creditos.html">Créditos e licenças</a><a href="privacidade.html">Privacidade</a><a href="privacidade.html#cookies">Cookies</a><a href="termos.html">Termos e direitos de autor</a></nav>
+    <p>© 2026 Rui Malha. Todos os direitos reservados.</p>
   </div>
 </footer>
+</div>
+
+<aside class="barra" id="barra" aria-label="A barra do MGF+">
+  <div class="barra-topo">
+    <img src="img/mgf.svg" alt="" width="44" height="44">
+    <strong>MGF+</strong>
+    <button class="encolher" type="button" aria-expanded="true" aria-controls="barra" title="Encolher a barra">
+      <span class="vh">Encolher a barra</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7"/></svg>
+    </button>
+    <button class="encolher fechar" type="button" title="Fechar a barra">
+      <span class="vh">Fechar a barra</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <ul>
+    <li><a class="ir" href="#pempal"><img src="img/pempal.svg" alt="" width="34" height="34"><span class="nome">PEMPal</span></a>
+        <button class="ajuda" type="button" popovertarget="b-pempal" aria-label="O que faz o PEMPal">?</button>
+        <div class="balao" id="b-pempal" popover><strong>PEMPal</strong>Tudo o que é medicação: a Guia Terapêutica, a antibioterapia, as doses pediátricas, as estatinas e o Ajudante PEM.</div></li>
+    <li><a class="ir" href="#popupdoc"><img src="img/popupdoc.svg" alt="" width="34" height="34"><span class="nome">Pop-Up Doc</span></a>
+        <button class="ajuda" type="button" popovertarget="b-popupdoc" aria-label="O que faz o Pop-Up Doc">?</button>
+        <div class="balao" id="b-popupdoc" popover><strong>Pop-Up Doc</strong>Diz se o utente aberto no SClínico está em alguma lista de incumpridores e o que falta fazer.</div></li>
+    <li><a class="ir" href="#ideasy"><img src="img/ideasy.svg" alt="" width="34" height="34"><span class="nome">IDEasy</span></a>
+        <button class="ajuda" type="button" popovertarget="b-ideasy" aria-label="O que faz o IDEasy">?</button>
+        <div class="balao" id="b-ideasy" popover><strong>IDEasy</strong>O IDE da unidade e de cada médico e enfermeiro, e a lista dos utentes que não cumprem.</div></li>
+    <li><a class="ir" href="#zclinico"><img src="img/zclinico.svg" alt="" width="34" height="34"><span class="nome">ZClínico</span></a>
+        <button class="ajuda" type="button" popovertarget="b-zclinico" aria-label="O que faz o ZClínico">?</button>
+        <div class="balao" id="b-zclinico" popover><strong>ZClínico</strong>Ferramentas para o SClínico. Para já, o iAgenda: as datas das consultas de saúde infantil e da gravidez.</div></li>
+    <li><a class="ir" href="#docpilot"><img src="img/docpilot.svg" alt="" width="34" height="34"><span class="nome">DocPilot</span></a>
+        <button class="ajuda" type="button" popovertarget="b-docpilot" aria-label="O que faz o DocPilot">?</button>
+        <div class="balao" id="b-docpilot" popover><strong>DocPilot</strong>Procura dentro de um processo clínico em PDF.</div></li>
+    <li><a class="ir" href="#mgftools"><img src="img/mgftools.svg" alt="" width="34" height="34"><span class="nome">MGFTools</span></a>
+        <button class="ajuda" type="button" popovertarget="b-mgftools" aria-label="O que faz o MGFTools">?</button>
+        <div class="balao" id="b-mgftools" popover><strong>MGFTools</strong>Folhetos do Guia Prático de Saúde, scores, testes de memória e exercícios para casa. Em experiência.</div></li>
+    <li class="so-computador"><a class="ir" href="#cvmais"><img src="img/cvmais.svg" alt="" width="34" height="34"><span class="nome">CV+</span><span class="breve">em breve</span></a>
+        <button class="ajuda" type="button" popovertarget="b-cvmais" aria-label="O que faz o CV+">?</button>
+        <div class="balao" id="b-cvmais" popover><strong>CV+</strong>Para os internos: o currículo da avaliação final, ponto a ponto pela grelha. Em breve.</div></li>
+  </ul>
+  <div class="barra-fundo">
+    <a class="descarregar" href="https://github.com/RMalha/MGFMais/releases/latest/download/MGFMais.zip">Descarregar o MGF+</a>
+    <a href="sobre.html">Sobre</a>
+  </div>
+</aside>
+<button class="reabrir" type="button"><img src="img/mgf.svg" alt="" width="34" height="34">Abrir o MGF+</button>
 </body>
 </html>

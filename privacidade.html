@@ -12,29 +12,36 @@
 <meta property="og:title" content="Privacidade — MGF+">
 <meta property="og:description" content="O que o site e o programa MGF+ fazem com os dados: não há contas, cookies nem servidores do MGF+, e os dados de utentes não saem do computador nem da unidade.">
 <meta property="og:url" content="https://mgfmais.pt/privacidade">
-<meta name="theme-color" content="#0a585c">
+<meta property="og:image" content="https://mgfmais.pt/img/barra.png">
+<meta name="theme-color" content="#1d5c6a">
 <link rel="icon" href="img/mgf.svg" type="image/svg+xml">
+<link rel="stylesheet" href="letras/Atkinson_Hyperlegible_Next.css">
+<link rel="stylesheet" href="letras/Commissioner.css">
+<link rel="stylesheet" href="letras/Red_Hat_Mono.css">
+<link rel="stylesheet" href="base.css">
 <link rel="stylesheet" href="estilo.css">
+<script src="barra.js" defer></script>
 </head>
 <body>
 <a class="saltar" href="#conteudo">Saltar para o conteúdo</a>
+
+<div class="pagina">
 <header class="topo">
   <div class="dentro">
-    <a class="marca" href="index.html"><img src="img/mgf.svg" alt="" width="52" height="52">MGF+</a>
-    <nav class="menu" aria-label="Principal">
+    <a class="marca" href="index.html"><img src="img/mgf.svg" alt="" width="48" height="48">MGF+</a>
+    <nav aria-label="Principal">
       <ul>
-        <li><a href="index.html">Início</a></li>
         <li><a href="ferramentas.html">Ferramentas</a></li>
         <li><a href="instalar.html">Instalar</a></li>
         <li><a href="sobre.html">Sobre</a></li>
-        <li><a href="contacto.html">Contacto</a></li>
-        <li><a class="pempal" href="https://pempal.mgfmais.pt/" rel="noopener"><img src="img/pempal.svg" alt="" width="26" height="26">PEMPal</a></li>
+        <li class="so-computador"><a href="contacto.html">Contacto</a></li>
+        <li><a class="pempal" href="https://pempal.mgfmais.pt/"><img src="img/pempal.svg" alt="" width="28" height="28">PEMPal</a></li>
       </ul>
     </nav>
   </div>
 </header>
 
-<main id="conteudo">
+<main id="conteudo" tabindex="-1">
 <div class="titulo-pagina">
   <div class="dentro">
     <h1>Privacidade</h1>
@@ -43,7 +50,7 @@
 </div>
 
 <div class="dentro prosa">
-  <p class="data">Última atualização: 7 de dezembro de 2026</p>
+  <p class="data">Última atualização: 8 de dezembro de 2026</p>
 
   <h2>Quem é o responsável</h2>
   <p>O MGF+ e este site são de Rui Malha, que os faz de forma independente. Para qualquer assunto de privacidade, use o <a href="contacto.html">contacto</a>.</p>
@@ -62,7 +69,7 @@
 
   <h2>O programa MGF+</h2>
   <p>O MGF+ corre no seu computador. Não tem contas e não envia para o autor, nem para ninguém, o que as ferramentas leem.</p>
-  <p>A única ligação que faz sozinho é perguntar a este site que versões há das ferramentas, para avisar quando há uma nova (quando abre e depois de 6 em 6 horas). Esse pedido não leva dados nenhuns, só o nome e a versão do programa; como em qualquer visita a um site, o alojamento vê o endereço de internet (IP) do computador. Pode desligar esta procura na janela «Ferramentas» da barra. Se este site não responder (há redes que o bloqueiam), faz a mesma pergunta à cópia da lista no GitHub, também sem dados nenhuns.</p>
+  <p>A única ligação que faz sozinho é perguntar a este site que versões há das ferramentas, para avisar quando há uma nova (sempre que a barra abre). Esse pedido não leva dados nenhuns, só o nome e a versão do programa; como em qualquer visita a um site, o alojamento vê o endereço de internet (IP) do computador. Se este site não responder (há redes que o bloqueiam), faz a mesma pergunta à cópia da lista no GitHub, também sem dados nenhuns.</p>
   <p>Ao abrir o PEMPal, a barra e o Ajudante PEM perguntam primeiro se o pempal.mgfmais.pt responde, sem enviar dados nenhuns; se não responder, abrem o mesmo PEMPal em pempal.pages.dev.</p>
   <p>O MGF+ e as ferramentas descarregam-se do GitHub (github.com, da Microsoft), onde estão guardados, só quando o pede: ao carregar em «Descarregar» nesta página ou em «Instalar» ou «Atualizar» na barra. Como em qualquer transferência, o GitHub vê o endereço de internet (IP) do computador; o pedido não leva mais nada.</p>
   <p>O que cada ferramenta faz com os dados:</p>
@@ -73,7 +80,7 @@
   <h3>PEMPal: Ajudante PEM</h3>
   <ul>
     <li>Trabalha na página da PEM que o médico tem aberta no Edge, dentro da sessão dele. Não sabe, não pede e não guarda a palavra-passe de ninguém.</li>
-    <li>Lê as receitas do utente que está aberto e pede as guias à PEM, só em papel. Não envia SMS nem e-mail ao utente. Não emite, não anula e não assina receitas.</li>
+    <li>Lê as receitas do utente que está aberto e pede as guias à PEM, só em papel. Não envia SMS nem e-mail ao utente. Não emite nem assina receitas; só anula na PEM as embalagens que faltam levantar se o médico o pedir e confirmar.</li>
     <li>Para passar os dados da PEM para o programa, fica um ficheiro na pasta das Transferências durante uns segundos; o programa lê-o e apaga-o logo. Um ficheiro que tenha ficado esquecido é apagado, sem ser lido, da próxima vez que o Ajudante PEM for aberto.</li>
     <li>A folha em PDF fica numa pasta temporária do computador e é apagada ao fim de 12 horas, da vez seguinte em que se fizer uma folha. O nome do ficheiro não tem o número do utente.</li>
   </ul>
@@ -81,12 +88,12 @@
   <h3>Pop-Up Doc</h3>
   <ul>
     <li>Lê o número do utente que está aberto no SClínico e procura-o nas listas. Não guarda os utentes que foram verificados.</li>
-    <li>As listas são um ficheiro Excel com números de utente e o médico de família de cada um. O ficheiro fica onde a unidade o puser (o computador ou a pasta partilhada da unidade) e não sai de lá.</li>
-    <li>Para atualizar as listas, o programa entra no MIM@UF com o utilizador e a palavra-passe de quem as atualiza. Só ficam gravados se essa pessoa marcar «Guardar», e ficam num ficheiro desse computador, na pasta «Dados» do MGF+. Por isso o MGF+ não se instala na pasta partilhada.</li>
+    <li>As listas são um ficheiro Excel com números de utente, nomes e o médico de família de cada um. O ficheiro fica na pasta que se escolheu na primeira vez que se abriu o MGF+ (o computador ou a pasta partilhada da unidade) e não sai de lá.</li>
+    <li>Quando abre, o Pop-Up Doc (e o IDEasy) vê se as listas estão em dia e se o MIM@UF está ao alcance, sem enviar dados nenhuns. Se faltar um mês e estiver na rede da unidade, entra no MIM@UF e vai buscar só o que falta. Para isso usa o utilizador e a palavra-passe de quem as atualiza. Só ficam gravados se essa pessoa marcar «Guardar», e ficam num ficheiro desse computador, na pasta «Dados» do MGF+. Por isso o MGF+ não se instala na pasta partilhada.</li>
     <li>O «Registo das listas», que serve para pedir ajuda, não tem dados de utentes.</li>
   </ul>
 
-  <h3>iAgenda</h3>
+  <h3>ZClínico: iAgenda</h3>
   <ul>
     <li>Saúde infantil: faz contas com a data de nascimento que escrever. Não guarda nada.</li>
     <li>Gravidez: guarda, pelo número de utente, as datas que escrever (última menstruação, ecografia, próxima consulta) e o que foi marcado na lista de cada consulta. Ficam num ficheiro desse computador, na pasta «Dados» do MGF+, e não saem dele. «Limpar dados» apaga o que está guardado dessa utente.</li>
@@ -98,7 +105,14 @@
   <ul>
     <li>O texto de cada processo que importar fica guardado no computador, na pasta «Dados» do MGF+, até carregar em «Apagar».</li>
     <li>A procura faz-se no computador. Nada sai dele.</li>
-    <li>A ajuda de IA generativa é opcional e vem desligada. Se alguém a ligar e a usar com um serviço externo, o texto das consultas escolhidas sai do computador para esse serviço. Antes de cada envio, o programa mostra o que vai e para onde, e pede confirmação; os números longos e os e-mails são tapados, mas isso é uma proteção parcial. Ligar esta opção é uma decisão da instituição, não só de quem usa.</li>
+    <li>A ajuda de IA generativa ainda não está disponível. Quando estiver, vai ser opcional e vir desligada; se alguém a ligar e a usar com um serviço externo, o texto das consultas escolhidas vai sair do computador para esse serviço, e o programa vai mostrar antes o que vai e para onde, e pedir confirmação. Ligar essa opção será uma decisão da instituição, não só de quem usa.</li>
+  </ul>
+
+  <h3>MGFTools</h3>
+  <ul>
+    <li>Não pede nem guarda dados de utentes. Os scores fazem as contas no computador; o nome e a data da folha de exercícios escrevem-se à mão.</li>
+    <li>No primeiro folheto que pedir, descarrega o Guia Prático de Saúde do site da APMGF (apmgf.pt). Depois, ao abrir, pergunta a esse site se o Guia mudou, para avisar de uma edição nova. Estes pedidos não levam dados nenhuns; como em qualquer visita a um site, a APMGF vê o endereço de internet (IP) do computador.</li>
+    <li>O botão do FRAX abre a calculadora oficial no navegador; o que lá escrever fica com esse site.</li>
   </ul>
 
   <h2>A sua parte</h2>
@@ -118,31 +132,57 @@
 </div>
 </main>
 
-<footer class="fundo-pagina">
+<footer class="fundo">
   <div class="dentro">
-    <div>
-      <a class="marca" href="index.html"><img src="img/mgf-claro.svg" alt="" width="40" height="40">MGF+</a>
-      <p>Ferramentas de apoio para a Medicina Geral e Familiar. Não substituem o julgamento clínico. Projeto independente, sem ligação ao SNS, à SPMS nem ao INFARMED.</p>
-    </div>
-    <nav aria-label="O MGF+">
-      <ul>
-        <li><a href="ferramentas.html">Ferramentas</a></li>
-        <li><a href="instalar.html">Instalar</a></li>
-        <li><a href="sobre.html">Sobre</a></li>
-        <li><a href="contacto.html">Contacto</a></li>
-        <li><a href="https://pempal.mgfmais.pt/" rel="noopener">Abrir o PEMPal</a></li>
-      </ul>
-    </nav>
-    <nav aria-label="Condições">
-      <ul>
-        <li><a href="creditos.html">Créditos e licenças</a></li>
-        <li><a href="privacidade.html">Privacidade</a></li>
-        <li><a href="privacidade.html#cookies">Cookies</a></li>
-        <li><a href="termos.html">Termos e direitos de autor</a></li>
-      </ul>
-    </nav>
-    <p class="direitos">© 2026 Rui Malha. Todos os direitos reservados.</p>
+    <p>Ferramentas de apoio para a Medicina Geral e Familiar. Não substituem o julgamento clínico. Projeto independente, sem ligação ao SNS, à SPMS nem ao INFARMED.</p>
+    <p>Encontrou um erro ou tem uma ideia? Escreva para <a href="mailto:mgfmais@proton.me">mgfmais@proton.me</a>.</p>
+    <nav aria-label="Condições"><a href="creditos.html">Créditos e licenças</a><a href="privacidade.html">Privacidade</a><a href="privacidade.html#cookies">Cookies</a><a href="termos.html">Termos e direitos de autor</a></nav>
+    <p>© 2026 Rui Malha. Todos os direitos reservados.</p>
   </div>
 </footer>
+</div>
+
+<aside class="barra" id="barra" aria-label="A barra do MGF+">
+  <div class="barra-topo">
+    <img src="img/mgf.svg" alt="" width="44" height="44">
+    <strong>MGF+</strong>
+    <button class="encolher" type="button" aria-expanded="true" aria-controls="barra" title="Encolher a barra">
+      <span class="vh">Encolher a barra</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7"/></svg>
+    </button>
+    <button class="encolher fechar" type="button" title="Fechar a barra">
+      <span class="vh">Fechar a barra</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <ul>
+    <li><a class="ir" href="ferramentas.html#pempal"><img src="img/pempal.svg" alt="" width="34" height="34"><span class="nome">PEMPal</span></a>
+        <button class="ajuda" type="button" popovertarget="b-pempal" aria-label="O que faz o PEMPal">?</button>
+        <div class="balao" id="b-pempal" popover><strong>PEMPal</strong>Tudo o que é medicação: a Guia Terapêutica, a antibioterapia, as doses pediátricas, as estatinas e o Ajudante PEM.</div></li>
+    <li><a class="ir" href="ferramentas.html#popupdoc"><img src="img/popupdoc.svg" alt="" width="34" height="34"><span class="nome">Pop-Up Doc</span></a>
+        <button class="ajuda" type="button" popovertarget="b-popupdoc" aria-label="O que faz o Pop-Up Doc">?</button>
+        <div class="balao" id="b-popupdoc" popover><strong>Pop-Up Doc</strong>Diz se o utente aberto no SClínico está em alguma lista de incumpridores e o que falta fazer.</div></li>
+    <li><a class="ir" href="ferramentas.html#ideasy"><img src="img/ideasy.svg" alt="" width="34" height="34"><span class="nome">IDEasy</span></a>
+        <button class="ajuda" type="button" popovertarget="b-ideasy" aria-label="O que faz o IDEasy">?</button>
+        <div class="balao" id="b-ideasy" popover><strong>IDEasy</strong>O IDE da unidade e de cada médico e enfermeiro, e a lista dos utentes que não cumprem.</div></li>
+    <li><a class="ir" href="ferramentas.html#zclinico"><img src="img/zclinico.svg" alt="" width="34" height="34"><span class="nome">ZClínico</span></a>
+        <button class="ajuda" type="button" popovertarget="b-zclinico" aria-label="O que faz o ZClínico">?</button>
+        <div class="balao" id="b-zclinico" popover><strong>ZClínico</strong>Ferramentas para o SClínico. Para já, o iAgenda: as datas das consultas de saúde infantil e da gravidez.</div></li>
+    <li><a class="ir" href="ferramentas.html#docpilot"><img src="img/docpilot.svg" alt="" width="34" height="34"><span class="nome">DocPilot</span></a>
+        <button class="ajuda" type="button" popovertarget="b-docpilot" aria-label="O que faz o DocPilot">?</button>
+        <div class="balao" id="b-docpilot" popover><strong>DocPilot</strong>Procura dentro de um processo clínico em PDF.</div></li>
+    <li><a class="ir" href="ferramentas.html#mgftools"><img src="img/mgftools.svg" alt="" width="34" height="34"><span class="nome">MGFTools</span></a>
+        <button class="ajuda" type="button" popovertarget="b-mgftools" aria-label="O que faz o MGFTools">?</button>
+        <div class="balao" id="b-mgftools" popover><strong>MGFTools</strong>Folhetos do Guia Prático de Saúde, scores, testes de memória e exercícios para casa. Em experiência.</div></li>
+    <li class="so-computador"><a class="ir" href="ferramentas.html#cvmais"><img src="img/cvmais.svg" alt="" width="34" height="34"><span class="nome">CV+</span><span class="breve">em breve</span></a>
+        <button class="ajuda" type="button" popovertarget="b-cvmais" aria-label="O que faz o CV+">?</button>
+        <div class="balao" id="b-cvmais" popover><strong>CV+</strong>Para os internos: o currículo da avaliação final, ponto a ponto pela grelha. Em breve.</div></li>
+  </ul>
+  <div class="barra-fundo">
+    <a class="descarregar" href="https://github.com/RMalha/MGFMais/releases/latest/download/MGFMais.zip">Descarregar o MGF+</a>
+    <a href="sobre.html">Sobre</a>
+  </div>
+</aside>
+<button class="reabrir" type="button"><img src="img/mgf.svg" alt="" width="34" height="34">Abrir o MGF+</button>
 </body>
 </html>
