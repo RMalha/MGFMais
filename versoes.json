@@ -1,48 +1,55 @@
 {
  "formato": 1,
- "atualizado": "2026-12-07",
+ "atualizado": "2026-12-08",
  "ferramentas": {
   "MGF+": {
-   "versao": "1.0.5",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.5/MGFMais-1.0.5.zip",
-   "tamanho": 15753893,
-   "sha256": "bd98d2068c8f0527a4c6756245e726dcc7f97da53cd4cf0181bcdb88953e218d",
-   "novidades": "Se o site mgfmais.pt não abrir (há redes que o bloqueiam), a barra vai buscar as versões ao GitHub e abre o PEMPal em pempal.pages.dev."
+   "versao": "1.0.6",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.6/MGFMais-1.0.6.zip",
+   "tamanho": 15872181,
+   "sha256": "f7a8ed36ce6da72290a0ded9f25e157ddca99de8cc4328f2fb46324f65a3c47d",
+   "novidades": "MGFTools na barra; consulta rápida do PEMPal (antibioterapia, doses pediátricas, estatinas); as ferramentas atualizam-se sozinhas ao abrir."
   },
   "IDEasy": {
-   "versao": "1.0.6",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.6/IDEasy-1.0.6.zip",
-   "tamanho": 39193340,
-   "sha256": "0355f6532d32678ebc5ae86224b7faff42adff5a3cb572ac2a032d19d598cde6",
-   "novidades": "Internamentos evitáveis (365): os últimos meses voltam a ser pedidos ao MIM@UF logo a seguir a chegar o mês novo, para apanhar os recálculos."
+   "versao": "1.0.7",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.7/IDEasy-1.0.7.zip",
+   "tamanho": 39318447,
+   "sha256": "0b5c053e70adab0cb3a69af2125e6227a80e2ce02c20e3f551ef03a4f003d9aa",
+   "novidades": "Os resultados atualizam-se sozinhos, com uma barra de progresso em cima."
   },
   "PopUpDoc": {
-   "versao": "1.0.4",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.4/PopUpDoc-1.0.4.zip",
-   "tamanho": 36520642,
-   "sha256": "49af07cfe93bed9ec7b7b44afadc9a0b1e9e695cc44429f1d3d11cb3d9f94434",
-   "novidades": "A atualização automática passa a trazer também os recálculos do indicador 365 para o IDEasy."
+   "versao": "1.0.5",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.5/PopUpDoc-1.0.5.zip",
+   "tamanho": 36647469,
+   "sha256": "159d0fb52c058195c5a507a2ac76a350e07da7d050ab601f253a950e841c8a7e",
+   "novidades": "As listas atualizam-se sozinhas. Ctrl+Q: «Incumpre em…», «Cumpridor» e a data das listas."
   },
   "AjudantePEM": {
-   "versao": "1.0.4",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-1.0.4/AjudantePEM-1.0.4.zip",
-   "tamanho": 42383259,
-   "sha256": "cd0a6914eb0c8c45d1cfa8265f4da9f59f7d79d3c535820ba2c421bdd82619f9",
-   "novidades": "«Atualizar medicação crónica»: se o pempal.mgfmais.pt não abrir, a guia abre em pempal.pages.dev."
+   "versao": "1.0.5",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-1.0.5/AjudantePEM-1.0.5.zip",
+   "tamanho": 42497259,
+   "sha256": "d9a8c60c63549cf5407080ff177e2bbb32791862a4053fcaa9501af7d9171bd7",
+   "novidades": "Ícone próprio em todas as janelas."
   },
   "DocPilot": {
-   "versao": "1.0.3",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.3/DocPilot-1.0.3.zip",
-   "tamanho": 41768856,
-   "sha256": "ef3a11c1d5139c4fd8a26250f7647ffa0bf7dd1276b617e568556679848ce2c9",
-   "novidades": "Correções e melhorias."
+   "versao": "1.0.4",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.4/DocPilot-1.0.4.zip",
+   "tamanho": 41885033,
+   "sha256": "cd57bc8a85c70c4355e32979c696c4dbef4d0c687fea60ec3fde749bc4772072",
+   "novidades": "Ícone próprio em todas as janelas."
   },
   "iAgenda": {
-   "versao": "1.0.4",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/iAgenda-1.0.4/iAgenda-1.0.4.zip",
-   "tamanho": 20042111,
-   "sha256": "83789d9e844d285f6d47c9713c30f1e8dd78bacaff9542d5726157febd42870f",
-   "novidades": "Novo separador «Gravidez»: datas das consultas e dos exames, o que fazer em cada consulta, n.º de utente lido do SClínico e papel com as datas para a grávida."
+   "versao": "1.0.5",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/iAgenda-1.0.5/iAgenda-1.0.5.zip",
+   "tamanho": 20157289,
+   "sha256": "388f2097cb31eae00802039d391b69cbebeaa45d2b444ea0ca5187041436493f",
+   "novidades": "Ícone próprio em todas as janelas."
+  },
+  "MGFTools": {
+   "versao": "1.0.0",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFTools-1.0.0/MGFTools-1.0.0.zip",
+   "tamanho": 49920666,
+   "sha256": "d501af3cb6511588ec0d60f172c6d6349ca3ebe6093893e9a98b8c20ab36c6b4",
+   "novidades": "Primeira versão: folhetos do Guia Prático de Saúde, scores, testes de memória e exercícios para casa."
   }
  }
 }
