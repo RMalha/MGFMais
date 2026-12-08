@@ -14,13 +14,67 @@
   --regra: #dde6e7;
   --regra-forte: #b8ccd0;
   --margem-cor: #c7dadd;
-  --branco: #ffffff;
+  --branco: #ffffff;               /* o fundo das janelas, do menu do cimo e dos botões da barra */
+  --sobre-marca: #ffffff;          /* o texto em cima da cor da marca (botões cheios) */
+  --marca-hover: #164c58;
+  --barra-hover: #d9eaea;
+  --ajuda-hover: #f4fafa;
+  --estado-fundo: #edf1f2;
+  --breve-fundo: #f4f6f7;
+  --fundo-linha: #c6d3d7;
+  --aviso-fundo: #fff4df;
+  --aviso-linha: #f1d7a8;
+  --aviso-tinta: #6e3f00;
+  --prova-tinta: #7a4a00;
+  --cor-texto: 100%;               /* quanto da cor de cada ferramenta entra no texto com essa cor */
   --sombra: 0 2px 6px rgba(21, 49, 58, .12);
+  --sombra-janela: 0 1px 2px rgba(21, 49, 58, .08);
+  --sombra-alta: 0 12px 32px rgba(21, 49, 58, .22);
+  --sombra-reabrir: 0 6px 18px rgba(21, 49, 58, .2);
   --largura-barra: 17rem;
   --letra: "Atkinson Hyperlegible Next", "Segoe UI", system-ui, sans-serif;
   --letra-nota: "Commissioner", "Segoe UI", system-ui, sans-serif;
   --mono: "Red Hat Mono", ui-monospace, monospace;
   --saida: cubic-bezier(.16, 1, .3, 1);
+}
+
+/* ---------------------------------------------------------------- aspeto escuro
+   Por omissão segue o computador (prefers-color-scheme). O botão do menu do cimo (aspeto.js) pode fixá-lo:
+   <html data-aspeto="claro"> ou <html data-aspeto="escuro">. Os dois blocos de baixo têm de ser iguais.
+   Só no ecrã: ao imprimir fica sempre o claro. Contrastes verificados (AA) com estas cores. */
+@media screen and (prefers-color-scheme: dark) {
+  :root:not([data-aspeto="claro"]) {
+    color-scheme: dark;
+    --ambiente: #0e181b; --barra: #132226; --barra-linha: #2a4047; --papel: #15242a; --branco: #18282d;
+    --tinta: #e4eef0; --suave: #a7bcc2;
+    --marca: #7cc4cf; --marca-escuro: #b3e0e6; --marca-hover: #9dd4dc; --marca-claro: #1f3e45; --marca-claro-2: #2a525a;
+    --sobre-marca: #0b1619;
+    --regra: #2a3d42; --regra-forte: #3e5a61; --margem-cor: #34525a; --fundo-linha: #2a3d42;
+    --barra-hover: #1f3a40; --ajuda-hover: #1f3238; --estado-fundo: #243840; --breve-fundo: #1f3036;
+    --aviso-fundo: #33270f; --aviso-linha: #6b5220; --aviso-tinta: #f3c776; --prova-tinta: #f3c776;
+    --cor-texto: 55%;
+    --sombra: 0 0 0 1px #2a4047, 0 2px 6px rgba(0, 0, 0, .35);
+    --sombra-janela: 0 0 0 1px #263a40;
+    --sombra-alta: 0 0 0 1px #3a5760, 0 12px 32px rgba(0, 0, 0, .5);
+    --sombra-reabrir: 0 0 0 1px #3a5760, 0 6px 18px rgba(0, 0, 0, .45);
+  }
+}
+@media screen {
+  :root[data-aspeto="escuro"] {
+    color-scheme: dark;
+    --ambiente: #0e181b; --barra: #132226; --barra-linha: #2a4047; --papel: #15242a; --branco: #18282d;
+    --tinta: #e4eef0; --suave: #a7bcc2;
+    --marca: #7cc4cf; --marca-escuro: #b3e0e6; --marca-hover: #9dd4dc; --marca-claro: #1f3e45; --marca-claro-2: #2a525a;
+    --sobre-marca: #0b1619;
+    --regra: #2a3d42; --regra-forte: #3e5a61; --margem-cor: #34525a; --fundo-linha: #2a3d42;
+    --barra-hover: #1f3a40; --ajuda-hover: #1f3238; --estado-fundo: #243840; --breve-fundo: #1f3036;
+    --aviso-fundo: #33270f; --aviso-linha: #6b5220; --aviso-tinta: #f3c776; --prova-tinta: #f3c776;
+    --cor-texto: 55%;
+    --sombra: 0 0 0 1px #2a4047, 0 2px 6px rgba(0, 0, 0, .35);
+    --sombra-janela: 0 0 0 1px #263a40;
+    --sombra-alta: 0 0 0 1px #3a5760, 0 12px 32px rgba(0, 0, 0, .5);
+    --sombra-reabrir: 0 0 0 1px #3a5760, 0 6px 18px rgba(0, 0, 0, .45);
+  }
 }
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-padding-top: 6rem; }
@@ -35,9 +89,9 @@ h1, h2, h3, p { margin: 0; }
 h1, h2, h3 { line-height: 1.1; text-wrap: balance; }
 .vh { position: absolute !important; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 .dado, kbd { font-family: var(--mono); font-variant-numeric: tabular-nums; font-weight: 500; font-size: .92em; white-space: nowrap; }
-.saltar { position: absolute; left: -999px; top: .5rem; z-index: 20; padding: .7rem 1.1rem; border-radius: 10px; background: var(--marca); color: var(--branco); font-weight: 700; }
+.saltar { position: absolute; left: -999px; top: .5rem; z-index: 20; padding: .7rem 1.1rem; border-radius: 10px; background: var(--marca); color: var(--sobre-marca); font-weight: 700; }
 .saltar:focus { left: .5rem; }
-.saltar:hover, .saltar:focus { color: var(--branco); }
+.saltar:hover, .saltar:focus { color: var(--sobre-marca); }
 
 /* ---------------------------------------------------------------- a barra, encostada à direita */
 .barra {
@@ -53,7 +107,7 @@ h1, h2, h3 { line-height: 1.1; text-wrap: balance; }
   background: none; color: var(--tinta); cursor: pointer;
 }
 .encolher svg { width: 22px; height: 22px; }
-.encolher:hover { background: #d9eaea; }
+.encolher:hover { background: var(--barra-hover); }
 .encolher:active { background: var(--marca-claro-2); }
 .barra ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .55rem; overflow-y: auto; }
 .barra li { display: grid; grid-template-columns: minmax(0, 1fr) 3rem; gap: .45rem; }
@@ -72,21 +126,21 @@ h1, h2, h3 { line-height: 1.1; text-wrap: balance; }
   border: 0; border-radius: 14px; background: var(--branco); box-shadow: var(--sombra);
   color: var(--marca); font: 800 1.2rem/1 var(--letra); cursor: pointer;
 }
-.ajuda:hover { background: #f4fafa; }
+.ajuda:hover { background: var(--ajuda-hover); }
 .ajuda:active { background: var(--marca-claro); }
 .balao {
   position: fixed; margin: 0; inset: auto calc(var(--largura-barra) + 12px) auto auto; width: min(20rem, 80vw);
   padding: 1rem 1.1rem; border: 0; border-radius: 14px;
-  background: var(--branco); color: var(--tinta); box-shadow: 0 12px 32px rgba(21, 49, 58, .22); font-size: 1rem;
+  background: var(--branco); color: var(--tinta); box-shadow: var(--sombra-alta); font-size: 1rem;
 }
 [popover]:not(:popover-open) { display: none; }
 .balao strong { display: block; font-size: 1.1rem; margin-bottom: .3rem; }
 .barra-fundo { margin-top: auto; padding-top: 1rem; display: grid; gap: .35rem; }
 .barra-fundo a { display: flex; align-items: center; justify-content: center; min-height: 44px; }
 .barra-fundo .descarregar {
-  border-radius: 14px; background: var(--marca); color: var(--branco); text-decoration: none; font-weight: 700;
+  border-radius: 14px; background: var(--marca); color: var(--sobre-marca); text-decoration: none; font-weight: 700;
 }
-.barra-fundo .descarregar:hover { background: #164c58; color: var(--branco); }
+.barra-fundo .descarregar:hover { background: var(--marca-hover); color: var(--sobre-marca); }
 .barra-fundo .descarregar:active { background: var(--marca-escuro); }
 
 /* encolhida: só os ícones, como no programa */
@@ -104,7 +158,7 @@ body.sem-barra { --largura-barra: 0px; }
 .reabrir {
   position: fixed; right: 1rem; bottom: 1rem; z-index: 10; display: none; align-items: center; gap: .55rem;
   min-height: 48px; padding: .4rem 1rem .4rem .45rem; border: 0; border-radius: 14px;
-  background: var(--branco); box-shadow: 0 6px 18px rgba(21, 49, 58, .2); color: var(--tinta);
+  background: var(--branco); box-shadow: var(--sombra-reabrir); color: var(--tinta);
   font: 700 1rem/1 var(--letra); cursor: pointer;
 }
 .reabrir img { width: 34px; height: 34px; border-radius: 7px; }
@@ -130,10 +184,19 @@ body.sem-barra { --largura-barra: 0px; }
 .topo nav a:active { background: var(--marca-claro-2); }
 .topo nav a.pempal { border: 2px solid var(--marca); color: var(--marca); padding-left: .45rem; }
 .topo nav a.pempal img { width: 28px; height: 28px; border-radius: 6px; }
+/* o botão do aspeto (automático, claro ou escuro), no fim do menu; só aparece com o aspeto.js */
+.aspeto {
+  display: grid; place-items: center; width: 46px; height: 46px; padding: 0; border: 0; border-radius: 10px;
+  background: none; color: var(--tinta); cursor: pointer;
+}
+.aspeto:hover { background: var(--marca-claro); color: var(--marca-escuro); }
+.aspeto:active { background: var(--marca-claro-2); }
+.aspeto svg { display: none; width: 24px; height: 24px; }
+.aspeto[data-modo="auto"] .i-auto, .aspeto[data-modo="claro"] .i-claro, .aspeto[data-modo="escuro"] .i-escuro { display: block; }
 
 
 .botao {
-  --fundo: var(--marca); --cor: #fff; --borda: var(--marca); --fundo-hover: #164c58; --fundo-ativo: var(--marca-escuro);
+  --fundo: var(--marca); --cor: var(--sobre-marca); --borda: var(--marca); --fundo-hover: var(--marca-hover); --fundo-ativo: var(--marca-escuro);
   display: inline-flex; align-items: center; justify-content: center; gap: .6rem; min-height: 3.25rem; padding: .65rem 1.35rem;
   border: 2px solid var(--borda); border-radius: 12px; background: var(--fundo); color: var(--cor);
   font: 700 1.125rem/1.2 var(--letra); text-decoration: none;
@@ -145,9 +208,9 @@ body.sem-barra { --largura-barra: 0px; }
 .botao img { width: 28px; height: 28px; border-radius: 6px; }
 .botao--sec { --fundo: var(--branco); --cor: var(--marca); --fundo-hover: var(--marca-claro); --fundo-ativo: var(--marca-claro-2); }
 .botao--sec:hover, .botao--sec:active { border-color: var(--marca); color: var(--marca-escuro); }
-.estado { margin-left: auto; font-size: .95rem; font-weight: 700; padding: .25rem .8rem; border-radius: 999px; white-space: nowrap; background: #edf1f2; color: var(--suave); }
+.estado { margin-left: auto; font-size: .95rem; font-weight: 700; padding: .25rem .8rem; border-radius: 999px; white-space: nowrap; background: var(--estado-fundo); color: var(--suave); }
 
-.fundo { padding-block: 2.5rem 3rem; border-top: 1px solid #c6d3d7; font-size: 1rem; color: var(--suave); }
+.fundo { padding-block: 2.5rem 3rem; border-top: 1px solid var(--fundo-linha); font-size: 1rem; color: var(--suave); }
 .fundo .dentro { display: grid; gap: .8rem; }
 .fundo nav { display: flex; flex-wrap: wrap; gap: .3rem 1.4rem; }
 .fundo nav a { display: inline-flex; align-items: center; min-height: 44px; }
@@ -200,7 +263,7 @@ body.sem-barra { --largura-barra: 0px; }
 .topo nav a[aria-current="page"]:hover { background: var(--marca-claro-2); }
 
 @media print {
-  .barra, .reabrir, .topo nav, .fundo nav, .saltar { display: none !important; }
+  .barra, .reabrir, .topo nav, .aspeto, .fundo nav, .saltar { display: none !important; }
   .pagina { margin-right: 0; }
   body { background: #fff; }
   .topo { position: static; box-shadow: none; }
