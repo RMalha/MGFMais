@@ -3,11 +3,11 @@
  "atualizado": "2026-12-09",
  "ferramentas": {
   "MGF+": {
-   "versao": "1.0.13",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.13/MGFMais-1.0.13.zip",
-   "tamanho": 15909713,
-   "sha256": "1deda412512a4076bdfbcf1614c2d70e44efa6c2b69286d05fa1124976f77237",
-   "novidades": "Ajuda do ZClínico atualizada para os perfis de exames."
+   "versao": "1.0.14",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.14/MGFMais-1.0.14.zip",
+   "tamanho": 15910908,
+   "sha256": "4f63bae734af2cea1cba021f139a6e17570b564a4d50ee27c79bd663a816c671",
+   "novidades": "Instalar e atualizar as ferramentas também funciona nos computadores que não reconheciam o certificado do GitHub; as mensagens dizem porque falhou."
   },
   "IDEasy": {
    "versao": "1.0.10",
@@ -38,11 +38,11 @@
    "novidades": "Robô: escolhe o dia no MIM@UF pela pesquisa e fecha sozinho os avisos do SClínico (por exemplo, médico ausente)."
   },
   "iAgenda": {
-   "versao": "1.0.12",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/iAgenda-1.0.12/iAgenda-1.0.12.zip",
-   "tamanho": 24277810,
-   "sha256": "3a29e9928213a6d933c6faefde1697dc219b8a0e56dc24eeca6f30c562095e18",
-   "novidades": "Pedir exames: o menu tem todos os exames da tabela da ACSS (março de 2026) e, quando não há dúvida, o ZClínico escreve o número do exame na pesquisa do SClínico."
+   "versao": "1.0.13",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/iAgenda-1.0.13/iAgenda-1.0.13.zip",
+   "tamanho": 24280842,
+   "sha256": "0c2f89c91f78c1cd45f4e5ad7074f81ac92917dcba49b3d9cb23f2b879541bda",
+   "novidades": "Pedir exames: escreve como o ClinicoMais (um clique na pesquisa e cada exame escrito à mão, sem colar), para os exames não ficarem uns por cima dos outros."
   },
   "MGFTools": {
    "versao": "1.0.3",
