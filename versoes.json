@@ -3,53 +3,53 @@
  "atualizado": "2026-12-09",
  "ferramentas": {
   "MGF+": {
-   "versao": "1.0.14",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.14/MGFMais-1.0.14.zip",
-   "tamanho": 15910908,
-   "sha256": "4f63bae734af2cea1cba021f139a6e17570b564a4d50ee27c79bd663a816c671",
-   "novidades": "Instalar e atualizar as ferramentas também funciona nos computadores que não reconheciam o certificado do GitHub; as mensagens dizem porque falhou."
+   "versao": "1.0.15",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.15/MGFMais-1.0.15.zip",
+   "tamanho": 15912629,
+   "sha256": "188e5515e249d9b0858f97f4b9d8fcf25e14e1c2532e099b65333762b447b5bf",
+   "novidades": "Programa refeito para não ser confundido com um vírus pelo antivírus de alguns computadores (tem agora nome, versão e origem nas Propriedades)."
   },
   "IDEasy": {
-   "versao": "1.0.10",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.10/IDEasy-1.0.10.zip",
-   "tamanho": 43258022,
-   "sha256": "dea5e4ae6c9138487d700e5bc6c681392e887e970528a389c594d16543772df2",
-   "novidades": "Já não mostra «Sem Médico de Família por opção» nem «enfermeiro desconhecido»."
+   "versao": "1.0.11",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.11/IDEasy-1.0.11.zip",
+   "tamanho": 43263193,
+   "sha256": "bbc7adf2b4291ee17d0b19b1fcd2395e32e0174cd3385e30299f1ee35b98584d",
+   "novidades": "Programa refeito para não ser confundido com um vírus pelo antivírus de alguns computadores (tem agora nome, versão e origem nas Propriedades)."
   },
   "PopUpDoc": {
-   "versao": "1.0.8",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.8/PopUpDoc-1.0.8.zip",
-   "tamanho": 36663892,
-   "sha256": "9eb3870dc0363c9df1b8c17d5858d7e2487601791829c89cfdee20f93bc75ae2",
-   "novidades": "Janela das definições mais simples."
+   "versao": "1.0.9",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.9/PopUpDoc-1.0.9.zip",
+   "tamanho": 36669038,
+   "sha256": "8e0596f59383462d2bfc5b203b88725b91c3c00c8914320cd4f7bca8669efe79",
+   "novidades": "Programa refeito para não ser confundido com um vírus pelo antivírus de alguns computadores (tem agora nome, versão e origem nas Propriedades)."
   },
   "AjudantePEM": {
-   "versao": "1.0.7",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-1.0.7/AjudantePEM-1.0.7.zip",
-   "tamanho": 46487253,
-   "sha256": "0a7fb162417ad002581f0e60d268507571c3f3395cb1649a462f726520ac36b0",
-   "novidades": "Modo escuro."
+   "versao": "1.0.8",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-1.0.8/AjudantePEM-1.0.8.zip",
+   "tamanho": 46492711,
+   "sha256": "59cd61bd8faeec29f6519cd02f4542db8c5cfc6b455f6804f3067194ee8e8724",
+   "novidades": "Programa refeito para não ser confundido com um vírus pelo antivírus de alguns computadores (tem agora nome, versão e origem nas Propriedades)."
   },
   "DocPilot": {
-   "versao": "1.0.13",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.13/DocPilot-1.0.13.zip",
-   "tamanho": 50761526,
-   "sha256": "661f9fbeca704b44cefb3fb3355731173796827a52f2356a07417b2ee6c630bd",
-   "novidades": "Robô: escolhe o dia no MIM@UF pela pesquisa e fecha sozinho os avisos do SClínico (por exemplo, médico ausente)."
+   "versao": "1.0.14",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.14/DocPilot-1.0.14.zip",
+   "tamanho": 50763448,
+   "sha256": "5b67e708ed75592dda2d8f845e6fb7945281e2dea74f40dc786002932195a638",
+   "novidades": "Programa refeito para não ser confundido com um vírus pelo antivírus de alguns computadores (tem agora nome, versão e origem nas Propriedades)."
   },
   "iAgenda": {
-   "versao": "1.0.13",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/iAgenda-1.0.13/iAgenda-1.0.13.zip",
-   "tamanho": 24280842,
-   "sha256": "0c2f89c91f78c1cd45f4e5ad7074f81ac92917dcba49b3d9cb23f2b879541bda",
-   "novidades": "Pedir exames: escreve como o ClinicoMais (um clique na pesquisa e cada exame escrito à mão, sem colar), para os exames não ficarem uns por cima dos outros."
+   "versao": "1.0.14",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/iAgenda-1.0.14/iAgenda-1.0.14.zip",
+   "tamanho": 24282577,
+   "sha256": "56929a37572eaee065f5116ad309eacb58d6bb357bd7e89c8c011bbb7295a2b6",
+   "novidades": "Programa refeito para não ser confundido com um vírus pelo antivírus de alguns computadores (tem agora nome, versão e origem nas Propriedades)."
   },
   "MGFTools": {
-   "versao": "1.0.3",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFTools-1.0.3/MGFTools-1.0.3.zip",
-   "tamanho": 50259090,
-   "sha256": "e0b57d8b99c378e804689dcf9c2f92ac5faebf9820982fb438b847e85a388b4f",
-   "novidades": "Novo separador «Exames»: onde fazer um exame comparticipado pelo SNS, do mais perto para o mais longe, com mapa e uma folha para imprimir e entregar ao utente."
+   "versao": "1.0.4",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFTools-1.0.4/MGFTools-1.0.4.zip",
+   "tamanho": 50260301,
+   "sha256": "149f27000c3ee3afa5e8b721408634c8e7dcd0f97287f8940cea2b926b2a9201",
+   "novidades": "Programa refeito para não ser confundido com um vírus pelo antivírus de alguns computadores (tem agora nome, versão e origem nas Propriedades)."
   }
  }
 }
