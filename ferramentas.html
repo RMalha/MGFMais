@@ -361,10 +361,10 @@
           <div class="titulos"><span class="de">ZClínico</span><h3>Pedir exames</h3></div>
           <span class="estado">Disponível</span>
         </header>
-        <p>Perfis de exames complementares (por exemplo «Diabetes» ou «Hipertensão anual»), que se pedem no SClínico de uma só vez: o ZClínico escreve cada exame na pesquisa do pedido de MCDT e escolhe-o.</p>
+        <p>Perfis de exames complementares (por exemplo «Diabetes» ou «Hipertensão anual»), que se pedem no SClínico de uma só vez: o ZClínico escreve cada exame na pesquisa do pedido de MCDT e escolhe-o. A lista tem todos os exames da tabela do setor convencionado da ACSS e, sempre que o código de um exame não se confunde com o de outro, é o código que o ZClínico escreve na pesquisa.</p>
         <h4>Como se usa</h4>
         <ol class="passos">
-          <li>No leque do ZClínico, clique em «Pedir exames» e escolha um perfil. Para fazer um novo, carregue em «Novo perfil», dê-lhe um nome e escreva os exames, um por linha, como aparecem na pesquisa do SClínico. Grava-se sozinho.</li>
+          <li>No leque do ZClínico, clique em «Pedir exames» e escolha um perfil. Para fazer um novo, carregue em «Novo perfil», dê-lhe um nome e, em cada campo, escreva parte do nome do exame e escolha-o na lista. No fim, carregue em «Guardar».</li>
           <li>No SClínico, abra o pedido de MCDT do utente. Não é preciso ensinar nada: o ZClínico encontra a caixa da pesquisa sozinho, como o ClinicoMais.</li>
           <li>Com o MGF+ aberto (não é preciso abrir o ZClínico), carregue com o botão do meio do rato (a roda) no pedido de MCDT e escolha o perfil. Num portátil sem botão do meio, serve Ctrl + botão direito. Ou carregue em «Pedir no SClínico», no ZClínico. Os exames entram um a um, com o rato preso até acabar. Para parar a meio, carregue em Esc.</li>
           <li>Confira o pedido no SClínico antes de o gravar.</li>
@@ -375,6 +375,7 @@
         </figure>
         <div class="a-saber">
           <p>Vem com 16 perfis prontos (básico, diabetes, hipertensão, anemia, hepatite B, DST, demência, colonoscopia e outros). Para mudar um, escolha-o e carregue em «Editar»: cada exame tem o seu campo, onde se escreve parte do nome e se escolhe na lista. Também se criam e apagam perfis. Os perfis ficam neste computador.</p>
+          <p>Ao ver um perfil, à direita de cada exame aparece o código que vai ser escrito no SClínico. Os exames sem código vão pelo nome.</p>
           <p>Antes de escrever, o ZClínico confirma que o pedido de MCDT está à vista. Se não estiver, não escreve nada.</p>
         </div>
       </div>
@@ -417,24 +418,27 @@
         <h2>MGFTools</h2>
         <span class="estado">Disponível</span>
       </header>
-      <p class="resumo">Para a consulta: folhetos do Guia Prático de Saúde para dar ao utente, scores clínicos, testes de memória e folhas de exercícios para casa.</p>
+      <p class="resumo">Para a consulta: folhetos do Guia Prático de Saúde para dar ao utente, scores clínicos, testes de memória, folhas de exercícios para casa e onde fazer os exames pelo SNS.</p>
       <h3>Para que serve</h3>
       <ul>
         <li><strong>Folhetos:</strong> os 251 folhetos do Guia Prático de Saúde da APMGF (2.ª edição portuguesa, 2025), um a um, prontos a imprimir. Procura-se pelo nome, e os que usa mais ficam nos favoritos.</li>
         <li><strong>Scores:</strong> CHA₂DS₂-VA, HAS-BLED, CRB-65, Epworth, Child-Pugh, FIB-4, taxa de filtração glomerular (CKD-EPI 2021), IMC, FRAX (abre a calculadora oficial), GAD-7, PHQ-9, GDS-15, AUDIT-C e a Escala de Edimburgo.</li>
         <li><strong>Memória:</strong> o Mini-Cog, e folhas de registo do MMSE e do MoCA, que somam os pontos e os interpretam.</li>
         <li><strong>Exercícios para casa:</strong> programas por área e por problema (ombro, joelho, coluna…), com imagens, séries e repetições, numa folha para dar ao utente.</li>
+        <li><strong>Exames:</strong> onde fazer um exame pelo SNS (análises, raio-X, ecografias, mamografia, TAC, ECG, espirometria, MFR e outros), nos locais com convenção com o SNS, do mais perto para o mais longe, com morada, telefone e mapa. Faz uma folha para dar ao utente com os 10 locais mais perto do sítio que lhe der mais jeito.</li>
       </ul>
       <h3>Como se usa</h3>
       <ol class="passos">
-        <li>Na barra, clique em MGFTools e escolha o separador: Folhetos, Scores, Memória ou Exercícios.</li>
+        <li>Na barra, clique em MGFTools e escolha o separador: Folhetos, Scores, Memória, Exercícios ou Exames.</li>
         <li>Folhetos: escreva o que procura e clique no folheto. Abre em PDF, pronto a imprimir.</li>
         <li>Scores e memória: escolha o score e responda. O resultado aparece à medida que responde; «Copiar para o processo» copia uma linha para colar no SClínico.</li>
         <li>Exercícios: escolha a área e o problema, mude as séries e as repetições se quiser, e carregue em «Fazer a folha».</li>
+        <li>Exames: escolha o exame, escreva em «Perto de» o concelho, a localidade ou o código postal onde dá mais jeito ao utente (onde mora ou onde trabalha) e carregue em «Procurar». «Imprimir para o utente» faz a folha; «Ver no mapa» mostra todos os locais.</li>
       </ol>
       <div class="a-saber">
         <p>O programa não traz o Guia Prático de Saúde: no primeiro folheto que pedir, descarrega-o do site da APMGF (28 MB). Depois os folhetos abrem logo.</p>
         <p>Não guarda dados de utentes: o nome e a data da folha de exercícios escrevem-se à mão.</p>
+        <p>Os locais dos exames vêm da lista oficial das entidades convencionadas do SNS (ACSS/SPMS), que o programa atualiza uma vez por semana. Quando a convenção de um local não diz que exames faz, aparece «confirmar por telefone».</p>
         <p>O Epworth, o MMSE e o MoCA têm direitos de autor: o MGFTools não reproduz as perguntas, só soma os pontos de cada parte da folha oficial.</p>
       </div>
     </section>
@@ -483,7 +487,7 @@
         <div class="balao" id="b-docpilot" popover><strong>DocPilot</strong>Procura dentro de um processo clínico em PDF.</div></li>
     <li><a class="ir" href="#mgftools"><img src="img/mgftools.svg" alt="" width="34" height="34"><span class="nome">MGFTools</span></a>
         <button class="ajuda" type="button" popovertarget="b-mgftools" aria-label="O que faz o MGFTools">?</button>
-        <div class="balao" id="b-mgftools" popover><strong>MGFTools</strong>Para a consulta: folhetos do Guia Prático de Saúde, scores, testes de memória e exercícios para casa.</div></li>
+        <div class="balao" id="b-mgftools" popover><strong>MGFTools</strong>Para a consulta: folhetos do Guia Prático de Saúde, scores, testes de memória, exercícios para casa e onde fazer exames pelo SNS.</div></li>
   </ul>
   <div class="barra-fundo">
     <a class="descarregar" href="https://github.com/RMalha/MGFMais/releases/latest/download/MGFMais.zip">Descarregar o MGF+</a>
