@@ -3,11 +3,11 @@
  "atualizado": "2026-12-09",
  "ferramentas": {
   "MGF+": {
-   "versao": "1.0.12",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.12/MGFMais-1.0.12.zip",
-   "tamanho": 15909027,
-   "sha256": "0a34cceb86f67dc0490d3e54f4ce95d5fef71e3f31142ceef87292200de068a0",
-   "novidades": "A atualização da barra passa a conferir se o programa ficou mesmo trocado."
+   "versao": "1.0.13",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.13/MGFMais-1.0.13.zip",
+   "tamanho": 15909713,
+   "sha256": "1deda412512a4076bdfbcf1614c2d70e44efa6c2b69286d05fa1124976f77237",
+   "novidades": "Ajuda do ZClínico atualizada para os perfis de exames."
   },
   "IDEasy": {
    "versao": "1.0.10",
@@ -38,11 +38,11 @@
    "novidades": "Robô: escolhe o dia no MIM@UF pela pesquisa e fecha sozinho os avisos do SClínico (por exemplo, médico ausente)."
   },
   "iAgenda": {
-   "versao": "1.0.10",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/iAgenda-1.0.10/iAgenda-1.0.10.zip",
-   "tamanho": 24236181,
-   "sha256": "50b9558a62d606c8aac0cbac86b45c5fa561e6e3e12eeab786ae23d5ef82fb54",
-   "novidades": "Rato preso a sério enquanto escreve no SClínico; num portátil, Ctrl + botão direito faz de botão do meio."
+   "versao": "1.0.11",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/iAgenda-1.0.11/iAgenda-1.0.11.zip",
+   "tamanho": 24252678,
+   "sha256": "0707be30929769709c671702e21ca326359a890a829a93e06c9d99a9132f9b49",
+   "novidades": "Perfis de exames: os do ClinicoMais do médico, «Editar» com «Guardar»/«Cancelar», e cada exame num campo com a lista dos exames."
   },
   "MGFTools": {
    "versao": "1.0.2",
