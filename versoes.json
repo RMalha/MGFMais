@@ -3,11 +3,11 @@
  "atualizado": "2026-12-09",
  "ferramentas": {
   "MGF+": {
-   "versao": "1.0.11",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.11/MGFMais-1.0.11.zip",
-   "tamanho": 15906887,
-   "sha256": "1045cabc377a60bb296338e47d4f2fc6f3a5ffe477720b32904dce6c4167430a",
-   "novidades": "O botão do meio do rato no SClínico funciona só com o MGF+ aberto: perfis de exames no pedido de MCDT e a DUM e a DPP no Programa de Saúde Materna. O robô da noite corre à hora marcada sem a janela aberta. «Sobre» novo. Sai «Renovar medicação crónica»."
+   "versao": "1.0.12",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.12/MGFMais-1.0.12.zip",
+   "tamanho": 15909027,
+   "sha256": "0a34cceb86f67dc0490d3e54f4ce95d5fef71e3f31142ceef87292200de068a0",
+   "novidades": "A atualização da barra passa a conferir se o programa ficou mesmo trocado."
   },
   "IDEasy": {
    "versao": "1.0.10",
@@ -31,18 +31,18 @@
    "novidades": "Modo escuro."
   },
   "DocPilot": {
-   "versao": "1.0.12",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.12/DocPilot-1.0.12.zip",
-   "tamanho": 50753775,
-   "sha256": "a2b0f77739b28e4dd27708c081376e3da4e40632f6a691d4f9d5050ad8cf3af5",
-   "novidades": "O robô da noite: se uma lista vier vazia, passa sozinho ao dia útil anterior (vistos) ou seguinte (agendas)."
+   "versao": "1.0.13",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.13/DocPilot-1.0.13.zip",
+   "tamanho": 50761526,
+   "sha256": "661f9fbeca704b44cefb3fb3355731173796827a52f2356a07417b2ee6c630bd",
+   "novidades": "Robô: escolhe o dia no MIM@UF pela pesquisa e fecha sozinho os avisos do SClínico (por exemplo, médico ausente)."
   },
   "iAgenda": {
-   "versao": "1.0.9",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/iAgenda-1.0.9/iAgenda-1.0.9.zip",
-   "tamanho": 24231628,
-   "sha256": "0e13090acd64ba6bcc1f97c59f5d839b531900bbc39bb72a6dd820828c3e4946",
-   "novidades": "Botão do meio (e não o direito) no pedido de MCDT, sem abrir o ZClínico. Enquanto escreve os exames, o rato fica preso e aparece uma faixa no cimo do ecrã (Esc para parar). No Programa de Saúde Materna, o botão do meio lê a DUM e a DPP e abre a Gravidez."
+   "versao": "1.0.10",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/iAgenda-1.0.10/iAgenda-1.0.10.zip",
+   "tamanho": 24236181,
+   "sha256": "50b9558a62d606c8aac0cbac86b45c5fa561e6e3e12eeab786ae23d5ef82fb54",
+   "novidades": "Rato preso a sério enquanto escreve no SClínico; num portátil, Ctrl + botão direito faz de botão do meio."
   },
   "MGFTools": {
    "versao": "1.0.2",
