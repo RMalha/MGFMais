@@ -38,18 +38,18 @@
    "novidades": "Robô: escolhe o dia no MIM@UF pela pesquisa e fecha sozinho os avisos do SClínico (por exemplo, médico ausente)."
   },
   "iAgenda": {
-   "versao": "1.0.11",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/iAgenda-1.0.11/iAgenda-1.0.11.zip",
-   "tamanho": 24252678,
-   "sha256": "0707be30929769709c671702e21ca326359a890a829a93e06c9d99a9132f9b49",
-   "novidades": "Perfis de exames: os do ClinicoMais do médico, «Editar» com «Guardar»/«Cancelar», e cada exame num campo com a lista dos exames."
+   "versao": "1.0.12",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/iAgenda-1.0.12/iAgenda-1.0.12.zip",
+   "tamanho": 24277810,
+   "sha256": "3a29e9928213a6d933c6faefde1697dc219b8a0e56dc24eeca6f30c562095e18",
+   "novidades": "Pedir exames: o menu tem todos os exames da tabela da ACSS (março de 2026) e, quando não há dúvida, o ZClínico escreve o número do exame na pesquisa do SClínico."
   },
   "MGFTools": {
-   "versao": "1.0.2",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFTools-1.0.2/MGFTools-1.0.2.zip",
-   "tamanho": 49936164,
-   "sha256": "3d06cf3585890e53ee1cdd27413f49fda75b66e7e464c5876b753c69d3574fbf",
-   "novidades": "Modo escuro."
+   "versao": "1.0.3",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFTools-1.0.3/MGFTools-1.0.3.zip",
+   "tamanho": 50259090,
+   "sha256": "e0b57d8b99c378e804689dcf9c2f92ac5faebf9820982fb438b847e85a388b4f",
+   "novidades": "Novo separador «Exames»: onde fazer um exame comparticipado pelo SNS, do mais perto para o mais longe, com mapa e uma folha para imprimir e entregar ao utente."
   }
  }
 }
