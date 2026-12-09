@@ -1,27 +1,27 @@
 {
  "formato": 1,
- "atualizado": "2026-12-08",
+ "atualizado": "2026-12-09",
  "ferramentas": {
   "MGF+": {
-   "versao": "1.0.9",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.9/MGFMais-1.0.9.zip",
-   "tamanho": 15896499,
-   "sha256": "e5824f38724b6450dac52e50ee940f52bb86dbdc878acb91e58ce7133dd33961",
-   "novidades": "Janela ao abrir, com uma barra a encher; arraste a barra pelo logótipo; modo escuro (a lua no cimo); as janelas encostadas seguem a barra; ajuda do DocPilot atualizada."
+   "versao": "1.0.10",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.10/MGFMais-1.0.10.zip",
+   "tamanho": 15901292,
+   "sha256": "0cd8a18b3d83f79ee53e6c81df3691e6f7274b9b4c8e14633c2f02af123d7fb5",
+   "novidades": "Abre sempre encostada à direita; a lua/o sol muda logo o aspeto; «Atualizar todas» tenta outra vez e diz o que falhou; opção de abrir o MGF+ ao ligar o computador; iAgenda passa a chamar-se ZClínico."
   },
   "IDEasy": {
-   "versao": "1.0.9",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.9/IDEasy-1.0.9.zip",
-   "tamanho": 43256752,
-   "sha256": "aef15892d90e069023523f9fa9c1bb7627d2eca68e66da6b96017c7f755625f9",
-   "novidades": "Menu «Mais…» novo; diz o que falta ir buscar; percentagem e tempo que falta na atualização."
+   "versao": "1.0.10",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.10/IDEasy-1.0.10.zip",
+   "tamanho": 43258022,
+   "sha256": "dea5e4ae6c9138487d700e5bc6c681392e887e970528a389c594d16543772df2",
+   "novidades": "Já não mostra «Sem Médico de Família por opção» nem «enfermeiro desconhecido»."
   },
   "PopUpDoc": {
-   "versao": "1.0.7",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.7/PopUpDoc-1.0.7.zip",
-   "tamanho": 36663195,
-   "sha256": "3f062870bbb3f35f5fcf88412e938ce7dca1226ce60121374b0f03285eb3b0fc",
-   "novidades": "Janela com metade do tamanho; percentagem e tempo que falta na atualização."
+   "versao": "1.0.8",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.8/PopUpDoc-1.0.8.zip",
+   "tamanho": 36663892,
+   "sha256": "9eb3870dc0363c9df1b8c17d5858d7e2487601791829c89cfdee20f93bc75ae2",
+   "novidades": "Janela das definições mais simples."
   },
   "AjudantePEM": {
    "versao": "1.0.7",
@@ -31,18 +31,18 @@
    "novidades": "Modo escuro."
   },
   "DocPilot": {
-   "versao": "1.0.9",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.9/DocPilot-1.0.9.zip",
-   "tamanho": 50730934,
-   "sha256": "9910a1d4dd2bf95805c5b22ed339485e8284c8fb9eabc7563a4c8f414533f2ff",
-   "novidades": "Novo «Robô da noite…»: de segunda a sexta lê o processo clínico dos utentes vistos no dia útil anterior (MIM@UF) e dos marcados para o dia seguinte (agendas do SClínico) e guarda-os encriptados. Ensina-se uma vez onde estão os botões do SClínico."
+   "versao": "1.0.10",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.10/DocPilot-1.0.10.zip",
+   "tamanho": 50743569,
+   "sha256": "84ea01eaeb9d4644a7f24767c0277d925c7654643028cb27491a01c894cc1936",
+   "novidades": "Janela «Equipa…» corrigida; barra de progresso ao ler do SClínico; consultas da mais recente para a mais antiga. Robô da noite: botões do SClínico já ensinados, agendas escolhidas pelo nome."
   },
   "iAgenda": {
-   "versao": "1.0.7",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/iAgenda-1.0.7/iAgenda-1.0.7.zip",
-   "tamanho": 24183532,
-   "sha256": "f0b2ef6ebf518242607998d9dbd20757ee3971d186cfb51e694dadc1cf30fa4d",
-   "novidades": "Saúde Materna: lê só com o programa já aberto; o que se ensina serve a toda a unidade."
+   "versao": "1.0.8",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/iAgenda-1.0.8/iAgenda-1.0.8.zip",
+   "tamanho": 24219648,
+   "sha256": "ca925e07541459a2adb326fe405b4481b52cdf72a4cb4c7451fbc0615eb6b69d",
+   "novidades": "Agora chama-se ZClínico. Novo «Pedir exames»: perfis de exames pedidos no SClínico de uma só vez, também com o botão direito no pedido de MCDT, sem ensinar nada. A Saúde Materna já não precisa de ser ensinada."
   },
   "MGFTools": {
    "versao": "1.0.2",
