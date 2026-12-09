@@ -256,7 +256,6 @@ body.sem-barra { --largura-barra: 0px; }
 .cor-iagenda { --cor: #7457cc; }
 .cor-popupdoc { --cor: #9c3d8f; }
 .cor-zclinico { --cor: #e8a701; }
-.cor-cvmais { --cor: #3f4c9a; }
 .cor-mgftools { --cor: #5b7f1c; }
 /* a página em que se está, no menu do cimo */
 .topo nav a[aria-current="page"] { background: var(--marca-claro); color: var(--marca-escuro); }
