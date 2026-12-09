@@ -3,11 +3,11 @@
  "atualizado": "2026-12-09",
  "ferramentas": {
   "MGF+": {
-   "versao": "1.0.10",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.10/MGFMais-1.0.10.zip",
-   "tamanho": 15901292,
-   "sha256": "0cd8a18b3d83f79ee53e6c81df3691e6f7274b9b4c8e14633c2f02af123d7fb5",
-   "novidades": "Abre sempre encostada à direita; a lua/o sol muda logo o aspeto; «Atualizar todas» tenta outra vez e diz o que falhou; opção de abrir o MGF+ ao ligar o computador; iAgenda passa a chamar-se ZClínico."
+   "versao": "1.0.11",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.11/MGFMais-1.0.11.zip",
+   "tamanho": 15906887,
+   "sha256": "1045cabc377a60bb296338e47d4f2fc6f3a5ffe477720b32904dce6c4167430a",
+   "novidades": "O botão do meio do rato no SClínico funciona só com o MGF+ aberto: perfis de exames no pedido de MCDT e a DUM e a DPP no Programa de Saúde Materna. O robô da noite corre à hora marcada sem a janela aberta. «Sobre» novo. Sai «Renovar medicação crónica»."
   },
   "IDEasy": {
    "versao": "1.0.10",
@@ -31,18 +31,18 @@
    "novidades": "Modo escuro."
   },
   "DocPilot": {
-   "versao": "1.0.10",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.10/DocPilot-1.0.10.zip",
-   "tamanho": 50743569,
-   "sha256": "84ea01eaeb9d4644a7f24767c0277d925c7654643028cb27491a01c894cc1936",
-   "novidades": "Janela «Equipa…» corrigida; barra de progresso ao ler do SClínico; consultas da mais recente para a mais antiga. Robô da noite: botões do SClínico já ensinados, agendas escolhidas pelo nome."
+   "versao": "1.0.11",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.11/DocPilot-1.0.11.zip",
+   "tamanho": 50753484,
+   "sha256": "d9ad0279c87882985606966b37b35a624a31d9394aa84312a6be70001365b9d5",
+   "novidades": "O robô da noite corre à hora marcada só com o MGF+ aberto e salta os feriados nacionais. Os botões de cima já não ficam uns por cima dos outros."
   },
   "iAgenda": {
-   "versao": "1.0.8",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/iAgenda-1.0.8/iAgenda-1.0.8.zip",
-   "tamanho": 24219648,
-   "sha256": "ca925e07541459a2adb326fe405b4481b52cdf72a4cb4c7451fbc0615eb6b69d",
-   "novidades": "Agora chama-se ZClínico. Novo «Pedir exames»: perfis de exames pedidos no SClínico de uma só vez, também com o botão direito no pedido de MCDT, sem ensinar nada. A Saúde Materna já não precisa de ser ensinada."
+   "versao": "1.0.9",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/iAgenda-1.0.9/iAgenda-1.0.9.zip",
+   "tamanho": 24231628,
+   "sha256": "0e13090acd64ba6bcc1f97c59f5d839b531900bbc39bb72a6dd820828c3e4946",
+   "novidades": "Botão do meio (e não o direito) no pedido de MCDT, sem abrir o ZClínico. Enquanto escreve os exames, o rato fica preso e aparece uma faixa no cimo do ecrã (Esc para parar). No Programa de Saúde Materna, o botão do meio lê a DUM e a DPP e abre a Gravidez."
   },
   "MGFTools": {
    "versao": "1.0.2",
