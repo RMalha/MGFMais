@@ -99,12 +99,21 @@
     <li>O «Registo das listas», que serve para pedir ajuda, não tem dados de utentes.</li>
   </ul>
 
-  <h3>ZClínico: iAgenda</h3>
+  <h3>ZClínico</h3>
   <ul>
     <li>Saúde infantil: faz contas com a data de nascimento que escrever. Não guarda nada.</li>
     <li>Gravidez: guarda, pelo número de utente, as datas que escrever (última menstruação, ecografia, próxima consulta) e o que foi marcado na lista de cada consulta. Ficam num ficheiro desse computador, na pasta «Dados» do MGF+, e não saem dele. «Limpar dados» apaga o que está guardado dessa utente.</li>
     <li>O botão «Ler do SClínico» lê o número de utente no ecrã, como o Pop-Up Doc.</li>
     <li>O papel com as datas para a grávida (PDF) fica numa pasta temporária do computador e é substituído da vez seguinte em que se fizer outro. Não tem o nome nem o número de utente.</li>
+    <li>Pedir exames: os perfis (nomes e listas de exames) ficam num ficheiro desse computador, na pasta «Dados» do MGF+. Não têm dados de utentes. O ZClínico escreve os exames no pedido de MCDT que estiver aberto no SClínico e não lê nada do utente.</li>
+    <li>O que se ensina (onde estão no ecrã os campos do SClínico, com uma fotografia pequena do rótulo de cada um) fica também na pasta da unidade, para os colegas. Não tem dados de utentes.</li>
+  </ul>
+
+  <h3>MGFTools</h3>
+  <ul>
+    <li>Não pede nem guarda dados de utentes. Os scores fazem as contas no computador; o nome e a data da folha de exercícios escrevem-se à mão.</li>
+    <li>No primeiro folheto que pedir, descarrega o Guia Prático de Saúde do site da APMGF (apmgf.pt). Depois, ao abrir, pergunta a esse site se o Guia mudou, para avisar de uma edição nova. Estes pedidos não levam dados nenhuns; como em qualquer visita a um site, a APMGF vê o endereço de internet (IP) do computador.</li>
+    <li>O botão do FRAX abre a calculadora oficial no navegador; o que lá escrever fica com esse site.</li>
   </ul>
 
   <h3>DocPilot</h3>
@@ -167,10 +176,13 @@
         <div class="balao" id="b-ideasy" popover><strong>IDEasy</strong>O IDE da unidade e de cada médico e enfermeiro, e a lista dos utentes que não cumprem.</div></li>
     <li><a class="ir" href="ferramentas.html#zclinico"><img src="img/zclinico.svg" alt="" width="34" height="34"><span class="nome">ZClínico</span></a>
         <button class="ajuda" type="button" popovertarget="b-zclinico" aria-label="O que faz o ZClínico">?</button>
-        <div class="balao" id="b-zclinico" popover><strong>ZClínico</strong>Ferramentas para o SClínico. Para já, o iAgenda: as datas das consultas de saúde infantil e da gravidez.</div></li>
+        <div class="balao" id="b-zclinico" popover><strong>ZClínico</strong>Ferramentas para o SClínico: as datas das consultas de saúde infantil e da gravidez, e os perfis de exames, pedidos de uma só vez.</div></li>
     <li><a class="ir" href="ferramentas.html#docpilot"><img src="img/docpilot.svg" alt="" width="34" height="34"><span class="nome">DocPilot</span></a>
         <button class="ajuda" type="button" popovertarget="b-docpilot" aria-label="O que faz o DocPilot">?</button>
         <div class="balao" id="b-docpilot" popover><strong>DocPilot</strong>Procura dentro de um processo clínico em PDF.</div></li>
+    <li><a class="ir" href="ferramentas.html#mgftools"><img src="img/mgftools.svg" alt="" width="34" height="34"><span class="nome">MGFTools</span></a>
+        <button class="ajuda" type="button" popovertarget="b-mgftools" aria-label="O que faz o MGFTools">?</button>
+        <div class="balao" id="b-mgftools" popover><strong>MGFTools</strong>Para a consulta: folhetos do Guia Prático de Saúde, scores, testes de memória e exercícios para casa.</div></li>
     <li class="so-computador"><a class="ir" href="ferramentas.html#cvmais"><img src="img/cvmais.svg" alt="" width="34" height="34"><span class="nome">CV+</span><span class="breve">em breve</span></a>
         <button class="ajuda" type="button" popovertarget="b-cvmais" aria-label="O que faz o CV+">?</button>
         <div class="balao" id="b-cvmais" popover><strong>CV+</strong>Para os internos: o currículo da avaliação final, ponto a ponto pela grelha. Em breve.</div></li>

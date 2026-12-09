@@ -101,28 +101,42 @@
   </div>
 
   <div class="fonte">
-    <h3>Saúde infantil (ZClínico: iAgenda)</h3>
+    <h3>Saúde infantil (ZClínico)</h3>
     <p>As datas foram definidas pelo autor a partir das idades-chave da vigilância de saúde infantil, do Programa Nacional de Vacinação e dos indicadores de saúde infantil das unidades de saúde familiar.</p>
   </div>
 
   <div class="fonte">
-    <h3>Gravidez (ZClínico: iAgenda)</h3>
+    <h3>Gravidez (ZClínico)</h3>
     <p>As datas dos exames e das consultas e a lista do que fazer em cada consulta vêm de uma folha de cálculo do autor, feita de acordo com as Normas da Direção-Geral da Saúde n.º 23/2011 e n.º 37/2011. São um plano de orientação geral numa gravidez de baixo risco, que se ajusta ao contexto clínico.</p>
   </div>
 
+  <div class="fonte">
+    <h3>Pedir exames (ZClínico)</h3>
+    <p>Os perfis de exames que vêm à partida são os do ClinicoMais 0.8.0, de João Rodrigo Ferreira (licença Creative Commons Atribuição-NãoComercial-CompartilhaIgual 4.0), com os nomes dos exames como lá estão. Cada utilizador muda-os à vontade.</p>
+  </div>
+
+  <div class="fonte">
+    <h3>Folhetos para o utente (MGFTools)</h3>
+    <p>Guia Prático de Saúde, 2.ª edição portuguesa (2025), da Associação Portuguesa de Medicina Geral e Familiar (APMGF). O MGFTools não traz o Guia: descarrega-o do site da APMGF e separa os folhetos no computador de quem o usa.</p>
+  </div>
+  <div class="fonte">
+    <h3>Scores e testes de memória (MGFTools)</h3>
+    <p>Cada score foi escrito a partir da sua fonte original, que aparece no botão «Referências». Os questionários estão nas versões portuguesas oficiais: GAD-7 e PHQ-9 (Pfizer), GDS-15 (Apóstolo e colaboradores), Escala de Depressão Pós-Parto de Edimburgo (manual da Direção-Geral da Saúde, 2005) e AUDIT-C (Norma 030/2012 da DGS). Mini-Cog © S. Borson, reproduzido com a nota de direitos de autor. Do Epworth, do MMSE e do MoCA só há folhas de registo: as perguntas têm direitos de autor e não estão no programa.</p>
+  </div>
+
   <h2>Trabalhos que abriram caminho</h2>
-  <p>O <strong>ClinicoMais</strong>, de João Rodrigo Ferreira, com os seus atalhos, textos rápidos e automatismos para o SClínico, mostrou que isto se podia fazer. O MGF+ não usa o código dele.</p>
+  <p>O <strong>ClinicoMais</strong>, de João Rodrigo Ferreira, com os seus atalhos, textos rápidos e automatismos para o SClínico, mostrou que isto se podia fazer. O MGF+ não copia o código dele, mas refez em Python o modo como ele trabalha com o SClínico (ler e escrever em posições do ecrã, que se ensinam uma vez) na gravidez e nos pedidos de exames do ZClínico, e traz os perfis de exames dele como ponto de partida.</p>
 
   <h2>Programas e bibliotecas</h2>
   <p>O MGF+ é escrito em <a href="https://www.python.org/" rel="noopener">Python</a>, com janelas em Tkinter, e usa estas bibliotecas de código aberto, cada uma com a sua licença:</p>
   <ul>
     <li>Pillow (o desenho das janelas e dos ícones);</li>
     <li>fpdf2 (a folha dos medicamentos por levantar);</li>
-    <li>PyMuPDF (ler os PDF);</li>
+    <li>PyMuPDF (ler os PDF, separar os folhetos e fazer as folhas do MGFTools);</li>
     <li>lxml e comtypes (o Ajudante PEM);</li>
     <li>openpyxl (os ficheiros Excel das listas e do dicionário);</li>
     <li>Selenium (ir buscar as listas ao MIM@UF);</li>
-    <li>PyAutoGUI, PyGetWindow e pyperclip (ler o número do utente no SClínico);</li>
+    <li>PyAutoGUI, PyGetWindow e pyperclip (ler o número do utente no SClínico e escrever os pedidos de exames);</li>
     <li>FastEmbed (a pesquisa por significado do DocPilot, opcional);</li>
     <li>PyInstaller (fazer os ficheiros .exe).</li>
   </ul>
@@ -172,10 +186,13 @@
         <div class="balao" id="b-ideasy" popover><strong>IDEasy</strong>O IDE da unidade e de cada médico e enfermeiro, e a lista dos utentes que não cumprem.</div></li>
     <li><a class="ir" href="ferramentas.html#zclinico"><img src="img/zclinico.svg" alt="" width="34" height="34"><span class="nome">ZClínico</span></a>
         <button class="ajuda" type="button" popovertarget="b-zclinico" aria-label="O que faz o ZClínico">?</button>
-        <div class="balao" id="b-zclinico" popover><strong>ZClínico</strong>Ferramentas para o SClínico. Para já, o iAgenda: as datas das consultas de saúde infantil e da gravidez.</div></li>
+        <div class="balao" id="b-zclinico" popover><strong>ZClínico</strong>Ferramentas para o SClínico: as datas das consultas de saúde infantil e da gravidez, e os perfis de exames, pedidos de uma só vez.</div></li>
     <li><a class="ir" href="ferramentas.html#docpilot"><img src="img/docpilot.svg" alt="" width="34" height="34"><span class="nome">DocPilot</span></a>
         <button class="ajuda" type="button" popovertarget="b-docpilot" aria-label="O que faz o DocPilot">?</button>
         <div class="balao" id="b-docpilot" popover><strong>DocPilot</strong>Procura dentro de um processo clínico em PDF.</div></li>
+    <li><a class="ir" href="ferramentas.html#mgftools"><img src="img/mgftools.svg" alt="" width="34" height="34"><span class="nome">MGFTools</span></a>
+        <button class="ajuda" type="button" popovertarget="b-mgftools" aria-label="O que faz o MGFTools">?</button>
+        <div class="balao" id="b-mgftools" popover><strong>MGFTools</strong>Para a consulta: folhetos do Guia Prático de Saúde, scores, testes de memória e exercícios para casa.</div></li>
     <li class="so-computador"><a class="ir" href="ferramentas.html#cvmais"><img src="img/cvmais.svg" alt="" width="34" height="34"><span class="nome">CV+</span><span class="breve">em breve</span></a>
         <button class="ajuda" type="button" popovertarget="b-cvmais" aria-label="O que faz o CV+">?</button>
         <div class="balao" id="b-cvmais" popover><strong>CV+</strong>Para os internos: o currículo da avaliação final, ponto a ponto pela grelha. Em breve.</div></li>

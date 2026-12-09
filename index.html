@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MGF+, barra de ferramentas para médicos de família</title>
-<meta name="description" content="O MGF+ é uma barra gratuita para Windows que fica ao lado do SClínico e da PEM e junta ferramentas para o dia a dia da Medicina Geral e Familiar: medicação, indicadores, saúde infantil, gravidez, e processo clínico.">
+<meta name="description" content="O MGF+ é uma barra gratuita para Windows que fica ao lado do SClínico e da PEM e junta ferramentas para o dia a dia da Medicina Geral e Familiar: medicação, indicadores, saúde infantil, gravidez, pedidos de exames, processo clínico e folhetos para o utente.">
 <link rel="canonical" href="https://mgfmais.pt/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_PT">
 <meta property="og:site_name" content="MGF+">
 <meta property="og:title" content="MGF+, barra de ferramentas para médicos de família">
-<meta property="og:description" content="O MGF+ é uma barra gratuita para Windows que fica ao lado do SClínico e da PEM e junta ferramentas para o dia a dia da Medicina Geral e Familiar: medicação, indicadores, saúde infantil, gravidez, e processo clínico.">
+<meta property="og:description" content="O MGF+ é uma barra gratuita para Windows que fica ao lado do SClínico e da PEM e junta ferramentas para o dia a dia da Medicina Geral e Familiar: medicação, indicadores, saúde infantil, gravidez, pedidos de exames, processo clínico e folhetos para o utente.">
 <meta property="og:url" content="https://mgfmais.pt/">
 <meta property="og:image" content="https://mgfmais.pt/img/barra.png">
 <meta name="theme-color" content="#1d5c6a">
@@ -176,16 +176,13 @@
   <div class="dentro"><div class="janela">
     <div class="janela-topo"><img src="img/zclinico.svg" alt="" width="56" height="56"><h2 id="t-zclinico">ZClínico</h2><span class="estado">Disponível</span></div>
     <div class="janela-corpo">
-      <p class="faz">Ferramentas para usar ao lado do SClínico. Ao clicar, abre-se um leque; para já tem o iAgenda.</p>
-      <div>
-        <h3 id="iagenda">iAgenda</h3>
-        <ul>
-          <li>Saúde infantil: as datas das consultas a partir da data de nascimento, com as idades em que há vacinas.</li>
-          <li>Gravidez: lê a grávida aberta no SClínico, dá a data provável do parto e a idade gestacional, e faz um papel com as datas para lhe dar.</li>
-          <li>O que se escreve na gravidez fica guardado neste computador e volta a aparecer quando abrir a mesma utente.</li>
-        </ul>
-      </div>
-      <figure class="larga"><img src="img/iagenda-gravidez.png" width="1668" height="846" loading="lazy" alt="O iAgenda no separador Gravidez, com dados de exemplo: data provável do parto, exames por semanas e a lista das consultas com o que fazer em cada uma."><figcaption>O separador «Gravidez», com dados de exemplo.</figcaption></figure>
+      <p class="faz">Ferramentas para usar ao lado do SClínico. Ao clicar, abre-se um leque para escolher.</p>
+      <ul>
+        <li>Saúde infantil: as datas das consultas a partir da data de nascimento, com as idades em que há vacinas.</li>
+        <li>Gravidez: lê a grávida aberta no SClínico, dá a data provável do parto e a idade gestacional, e faz um papel com as datas para lhe dar. O que se escreve fica guardado neste computador.</li>
+        <li>Pedir exames: perfis de exames (diabetes, hipertensão, anemia…) que se pedem no SClínico de uma só vez.</li>
+      </ul>
+      <figure class="larga"><img src="img/zclinico-gravidez.png" width="1668" height="954" loading="lazy" alt="O ZClínico no separador Gravidez, com dados de exemplo: data provável do parto, exames por semanas e a lista das consultas com o que fazer em cada uma."><figcaption>O separador «Gravidez», com dados de exemplo.</figcaption></figure>
       <p class="nota">Mais tarde: atalhos de teclado e textos rápidos, para escrever menos no SClínico.</p>
     </div>
   </div></div>
@@ -199,6 +196,21 @@
       <ul>
         <li>Mostra as consultas que interessam, por ordem, com as palavras encontradas destacadas.</li>
         <li>A procura faz-se no seu computador. No fim, «Apagar» tira o processo do programa.</li>
+      </ul>
+    </div>
+  </div></div>
+</section>
+
+<section class="ferramenta cor-mgftools" id="mgftools" aria-labelledby="t-mgftools">
+  <div class="dentro"><div class="janela">
+    <div class="janela-topo"><img src="img/mgftools.svg" alt="" width="56" height="56"><h2 id="t-mgftools">MGFTools</h2><span class="estado">Disponível</span></div>
+    <div class="janela-corpo">
+      <p class="faz">Para a consulta: folhetos do Guia Prático de Saúde para dar ao utente, scores clínicos, testes de memória e folhas de exercícios para casa.</p>
+      <ul>
+        <li>Os 251 folhetos do Guia Prático de Saúde da APMGF, um a um, prontos a imprimir.</li>
+        <li>Scores como CHA₂DS₂-VA, HAS-BLED, FIB-4, PHQ-9, GAD-7 ou a Escala de Edimburgo, com uma linha para colar no processo.</li>
+        <li>Mini-Cog, e folhas de registo do MMSE e do MoCA.</li>
+        <li>Exercícios para casa, por área e por problema, com imagens, numa folha para dar ao utente.</li>
       </ul>
     </div>
   </div></div>
@@ -287,10 +299,13 @@
         <div class="balao" id="b-ideasy" popover><strong>IDEasy</strong>O IDE da unidade e de cada médico e enfermeiro, e a lista dos utentes que não cumprem.</div></li>
     <li><a class="ir" href="#zclinico"><img src="img/zclinico.svg" alt="" width="34" height="34"><span class="nome">ZClínico</span></a>
         <button class="ajuda" type="button" popovertarget="b-zclinico" aria-label="O que faz o ZClínico">?</button>
-        <div class="balao" id="b-zclinico" popover><strong>ZClínico</strong>Ferramentas para o SClínico. Para já, o iAgenda: as datas das consultas de saúde infantil e da gravidez.</div></li>
+        <div class="balao" id="b-zclinico" popover><strong>ZClínico</strong>Ferramentas para o SClínico: as datas das consultas de saúde infantil e da gravidez, e os perfis de exames, pedidos de uma só vez.</div></li>
     <li><a class="ir" href="#docpilot"><img src="img/docpilot.svg" alt="" width="34" height="34"><span class="nome">DocPilot</span></a>
         <button class="ajuda" type="button" popovertarget="b-docpilot" aria-label="O que faz o DocPilot">?</button>
         <div class="balao" id="b-docpilot" popover><strong>DocPilot</strong>Procura dentro de um processo clínico em PDF.</div></li>
+    <li><a class="ir" href="#mgftools"><img src="img/mgftools.svg" alt="" width="34" height="34"><span class="nome">MGFTools</span></a>
+        <button class="ajuda" type="button" popovertarget="b-mgftools" aria-label="O que faz o MGFTools">?</button>
+        <div class="balao" id="b-mgftools" popover><strong>MGFTools</strong>Para a consulta: folhetos do Guia Prático de Saúde, scores, testes de memória e exercícios para casa.</div></li>
     <li class="so-computador"><a class="ir" href="#cvmais"><img src="img/cvmais.svg" alt="" width="34" height="34"><span class="nome">CV+</span><span class="breve">em breve</span></a>
         <button class="ajuda" type="button" popovertarget="b-cvmais" aria-label="O que faz o CV+">?</button>
         <div class="balao" id="b-cvmais" popover><strong>CV+</strong>Para os internos: o currículo da avaliação final, ponto a ponto pela grelha. Em breve.</div></li>
