@@ -31,11 +31,11 @@
    "novidades": "Modo escuro."
   },
   "DocPilot": {
-   "versao": "1.0.11",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.11/DocPilot-1.0.11.zip",
-   "tamanho": 50753484,
-   "sha256": "d9ad0279c87882985606966b37b35a624a31d9394aa84312a6be70001365b9d5",
-   "novidades": "O robô da noite corre à hora marcada só com o MGF+ aberto e salta os feriados nacionais. Os botões de cima já não ficam uns por cima dos outros."
+   "versao": "1.0.12",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.12/DocPilot-1.0.12.zip",
+   "tamanho": 50753775,
+   "sha256": "a2b0f77739b28e4dd27708c081376e3da4e40632f6a691d4f9d5050ad8cf3af5",
+   "novidades": "O robô da noite: se uma lista vier vazia, passa sozinho ao dia útil anterior (vistos) ou seguinte (agendas)."
   },
   "iAgenda": {
    "versao": "1.0.9",
