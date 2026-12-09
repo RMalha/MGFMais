@@ -3,11 +3,11 @@
  "atualizado": "2026-12-09",
  "ferramentas": {
   "MGF+": {
-   "versao": "1.0.15",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.15/MGFMais-1.0.15.zip",
-   "tamanho": 15912629,
-   "sha256": "188e5515e249d9b0858f97f4b9d8fcf25e14e1c2532e099b65333762b447b5bf",
-   "novidades": "Programa refeito para não ser confundido com um vírus pelo antivírus de alguns computadores (tem agora nome, versão e origem nas Propriedades)."
+   "versao": "1.0.16",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.16/MGFMais-1.0.16.zip",
+   "tamanho": 16338027,
+   "sha256": "ab9e72a050130238c033f7f5729517a54a1690243445a79fca400368040c0cbb",
+   "novidades": "Abrir ao ligar o computador passa a ser um atalho na pasta Arranque; se estiver nas Transferências, o MGF+ passa para uma pasta própria (menos bloqueios do antivírus)."
   },
   "IDEasy": {
    "versao": "1.0.11",
