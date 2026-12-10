@@ -1,13 +1,13 @@
 {
  "formato": 1,
- "atualizado": "2026-12-09",
+ "atualizado": "2026-12-10",
  "ferramentas": {
   "MGF+": {
-   "versao": "1.0.16",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.16/MGFMais-1.0.16.zip",
-   "tamanho": 16338027,
-   "sha256": "ab9e72a050130238c033f7f5729517a54a1690243445a79fca400368040c0cbb",
-   "novidades": "Abrir ao ligar o computador passa a ser um atalho na pasta Arranque; se estiver nas Transferências, o MGF+ passa para uma pasta própria (menos bloqueios do antivírus)."
+   "versao": "1.0.17",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.17/MGFMais-1.0.17.zip",
+   "tamanho": 16336281,
+   "sha256": "8e4fcfcf2c4af1708c4e147d3286eb0506bc38f90bea4bc45e8319f6ed2b502b",
+   "novidades": "Sem a opção «Abrir o MGF+ quando ligo o computador» (quem a tinha fica sem ela), por causa dos antivírus."
   },
   "IDEasy": {
    "versao": "1.0.11",
@@ -31,25 +31,25 @@
    "novidades": "Programa refeito para não ser confundido com um vírus pelo antivírus de alguns computadores (tem agora nome, versão e origem nas Propriedades)."
   },
   "DocPilot": {
-   "versao": "1.0.14",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.14/DocPilot-1.0.14.zip",
-   "tamanho": 50763448,
-   "sha256": "5b67e708ed75592dda2d8f845e6fb7945281e2dea74f40dc786002932195a638",
-   "novidades": "Programa refeito para não ser confundido com um vírus pelo antivírus de alguns computadores (tem agora nome, versão e origem nas Propriedades)."
+   "versao": "1.0.15",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.15/DocPilot-1.0.15.zip",
+   "tamanho": 50760487,
+   "sha256": "4c99fc8e8a3dc81d26e97730274fae72c648f87149b1924e20e1d522a7dca980",
+   "novidades": "O «Robô da noite» fica escondido por agora: cada médico junta os utentes que quiser."
   },
   "iAgenda": {
-   "versao": "1.0.14",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/iAgenda-1.0.14/iAgenda-1.0.14.zip",
-   "tamanho": 24282577,
-   "sha256": "56929a37572eaee065f5116ad309eacb58d6bb357bd7e89c8c011bbb7295a2b6",
-   "novidades": "Programa refeito para não ser confundido com um vírus pelo antivírus de alguns computadores (tem agora nome, versão e origem nas Propriedades)."
+   "versao": "1.0.15",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/iAgenda-1.0.15/iAgenda-1.0.15.zip",
+   "tamanho": 24279721,
+   "sha256": "557b97400b4e07730aa36a5ad63cf25048e949ab600a26f78c418973e49f8f70",
+   "novidades": "Pedir exames mais rápido: espera só o tempo que o SClínico precisa, como o ClinicoMais."
   },
   "MGFTools": {
-   "versao": "1.0.4",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFTools-1.0.4/MGFTools-1.0.4.zip",
-   "tamanho": 50260301,
-   "sha256": "149f27000c3ee3afa5e8b721408634c8e7dcd0f97287f8940cea2b926b2a9201",
-   "novidades": "Programa refeito para não ser confundido com um vírus pelo antivírus de alguns computadores (tem agora nome, versão e origem nas Propriedades)."
+   "versao": "1.0.5",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFTools-1.0.5/MGFTools-1.0.5.zip",
+   "tamanho": 50257573,
+   "sha256": "e7e46680a952220a4409f26b9a1a6ee8d0a19b43a40ef63e179a1074f5ccabeb",
+   "novidades": "Exames: o mapa volta a aparecer (o fundo do mapa vem agora da Esri)."
   }
  }
 }
