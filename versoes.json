@@ -3,32 +3,32 @@
  "atualizado": "2026-12-11",
  "ferramentas": {
   "MGF+": {
-   "versao": "1.0.24",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.24/MGFMais-1.0.24.zip",
-   "tamanho": 16644562,
-   "sha256": "3bce17d3ae2bb849a85658a59075a1bbf466c917977a1e7de1a6d22cc46bb8ba",
-   "novidades": "Um só botão, «Atualizar tudo», põe o MGF+ e as ferramentas na última versão. Ajudas do «?» mais curtas."
+   "versao": "1.0.25",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.25/MGFMais-1.0.25.zip",
+   "tamanho": 16644941,
+   "sha256": "b86ce96a9f02a6e54fae9c3748bb26c066c59f8a938bc786d6fc764d264f1593",
+   "novidades": "Avisos de apoio à decisão mais claros; ajuda mais curta."
   },
   "IDEasy": {
-   "versao": "1.0.17",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.17/IDEasy-1.0.17.zip",
-   "tamanho": 43842027,
-   "sha256": "199a205e3ce71d9337642ad6491c9ac3318bb2e981453e65a764466ec2d89bcc",
-   "novidades": "Textos mais simples e avisos mais claros."
+   "versao": "1.0.18",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.18/IDEasy-1.0.18.zip",
+   "tamanho": 43842039,
+   "sha256": "5c922c6ae448229fba534c8ed8635c4709e802e31bb1a43f3a100c78b2a5da64",
+   "novidades": "O separador «Evolução» passou a chamar-se «Dois meses»; textos mais claros."
   },
   "PopUpDoc": {
-   "versao": "1.0.15",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.15/PopUpDoc-1.0.15.zip",
-   "tamanho": 37229240,
-   "sha256": "2f0be0a4cdfe1cb9fc487c780f3bd427ba93363c2d1fa7b0e6cb06064c42525a",
-   "novidades": "Textos mais simples e avisos mais claros."
+   "versao": "1.0.16",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.16/PopUpDoc-1.0.16.zip",
+   "tamanho": 37229268,
+   "sha256": "3c486cba033316bf66420788f21095429f9b940b4dfb4ad0dfac84fe22c8738b",
+   "novidades": "Listas com o que fazer atualizadas."
   },
   "AjudantePEM": {
-   "versao": "1.0.13",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-1.0.13/AjudantePEM-1.0.13.zip",
-   "tamanho": 46745860,
-   "sha256": "e14a535556b920a1c1d6f6d5da1e23c8c12a2218856a17a868318f5cb7cc460d",
-   "novidades": "Textos mais simples e avisos mais claros."
+   "versao": "1.0.14",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-1.0.14/AjudantePEM-1.0.14.zip",
+   "tamanho": 46746385,
+   "sha256": "dee5c1017bbb3f314237cd9b307225b528e6c8f4ddc6ef37ef366bb8854ba21c",
+   "novidades": "PEMPal com máximo semanal (metotrexato) e frequências «dias alternados» e «2x por semana»."
   },
   "DocPilot": {
    "versao": "1.0.22",
@@ -38,25 +38,25 @@
    "novidades": "Textos mais simples e avisos mais claros."
   },
   "ZClinico": {
-   "versao": "1.0.19",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-1.0.19/ZClinico-1.0.19.zip",
-   "tamanho": 24846189,
-   "sha256": "ed9cc95c8585a9679043661c6266c9cbb5129ac9b74cd547f0ab7266d066dafc",
-   "novidades": "Textos mais simples e avisos mais claros."
+   "versao": "1.0.20",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-1.0.20/ZClinico-1.0.20.zip",
+   "tamanho": 24851587,
+   "sha256": "d8694f1b06a351390d5a7256dc1c549b3b95576292bdd122b9ed97cf05c5c61f",
+   "novidades": "Gravidez revista; nos avisos de erro aparece o contacto mgfmais@proton.me."
   },
   "MGFTools": {
-   "versao": "1.0.8",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFTools-1.0.8/MGFTools-1.0.8.zip",
-   "tamanho": 50733403,
-   "sha256": "54aeff9f3d4ec5e65801606246855fdbba8199849f15272c01b2a9dafa739b57",
-   "novidades": "Textos mais simples e avisos mais claros."
+   "versao": "1.0.9",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFTools-1.0.9/MGFTools-1.0.9.zip",
+   "tamanho": 50733643,
+   "sha256": "4d4a89976562a5451ef31fa0a765542da31c83bd79f90a2517736a2301e64f17",
+   "novidades": "Nos avisos de erro aparece o contacto mgfmais@proton.me."
   },
   "PEMPal": {
-   "versao": "1.0.1",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PEMPal-1.0.1/PEMPal-1.0.1.zip",
-   "tamanho": 46777012,
-   "sha256": "1756ff2e3665421f89ea7fe8ca650ff5fa92e8a37ee0a4c6b802f51e47fbd01d",
-   "novidades": "Textos mais simples e avisos mais claros."
+   "versao": "1.0.2",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PEMPal-1.0.2/PEMPal-1.0.2.zip",
+   "tamanho": 46777537,
+   "sha256": "506c9408d3a80fde379b3fc120ffc317c75d917fe024b4f4f6dcf3b50a479c61",
+   "novidades": "Máximo semanal (metotrexato, alendronato, risedronato); frequências «dias alternados» e «2x por semana»."
   }
  }
 }
