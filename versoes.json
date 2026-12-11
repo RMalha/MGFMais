@@ -31,11 +31,11 @@
    "novidades": "Novo: «Histórico de receitas» (todas as receitas do utente, com as embalagens prescritas, levantadas e não levantadas). «Atualizar medicação crónica» pergunta o sentido: da PEM para a guia ou da guia para a PEM."
   },
   "DocPilot": {
-   "versao": "1.0.20",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.20/DocPilot-1.0.20.zip",
-   "tamanho": 51832421,
-   "sha256": "160334f7d509ade1d7718abd9e77c911f1456c6167d1d21a806c34f1ab1249f9",
-   "novidades": "Robô da noite: noutras ULS a janela do SClínico pode ter outro nome ou estar dentro do Edge. Passa a reconhecer o SClínico aberto no Edge e, ao ensinar, pergunta se a janela onde deixou o rato é o SClínico. O programa passa também a abrir sempre pelo mesmo ficheiro (o mesmo da barra), para os antivírus dos hospitais não o estranharem a cada atualização."
+   "versao": "1.0.21",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.21/DocPilot-1.0.21.zip",
+   "tamanho": 51838733,
+   "sha256": "5cd31a90ae29179e18e719ccb81e1b4dcde76c7f6d7ffc11c1d6b2ee833d06e0",
+   "novidades": "Atas e Gestão documental: a pasta é a da unidade. Quem a escolhe primeiro faz logo os textos na pasta partilhada (DocPilot\\Textos) e os colegas já a encontram escolhida e lida."
   },
   "ZClinico": {
    "versao": "1.0.18",
