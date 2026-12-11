@@ -3,11 +3,11 @@
  "atualizado": "2026-12-11",
  "ferramentas": {
   "MGF+": {
-   "versao": "1.0.20",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.20/MGFMais-1.0.20.zip",
-   "tamanho": 16321601,
-   "sha256": "78992646fb14696f959bc0cc79724cb7a5b831f30e0c72061c2becebfacf82f4",
-   "novidades": "Os links «Créditos», «Privacidade» e «Termos» abrem também onde o mgfmais.pt está cortado (vão para mgfmais.pages.dev)."
+   "versao": "1.0.21",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.21/MGFMais-1.0.21.zip",
+   "tamanho": 16324833,
+   "sha256": "40e76eb0ca34334f11f33bc1e66c390f40805aa19f424e58a220f9e66bcf754f",
+   "novidades": "A barra recolhida pode mudar de tamanho: arraste a pega por baixo dela (duplo clique volta ao tamanho normal). A ajuda do Ajudante PEM já não diz que é preciso o modo Internet Explorer."
   },
   "IDEasy": {
    "versao": "1.0.13",
@@ -24,11 +24,11 @@
    "novidades": "As janelas de escolher uma pasta ou um ficheiro já não ficam tapadas pela barra do MGF+."
   },
   "AjudantePEM": {
-   "versao": "1.0.9",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-1.0.9/AjudantePEM-1.0.9.zip",
-   "tamanho": 46491903,
-   "sha256": "32c729cfb127019e8dc9d6daf59a9ffdc41d9ad517fc1191c2803e1a3e77fa56",
-   "novidades": "As janelas de escolher uma pasta ou um ficheiro já não ficam tapadas pela barra do MGF+."
+   "versao": "1.0.10",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-1.0.10/AjudantePEM-1.0.10.zip",
+   "tamanho": 46495020,
+   "sha256": "c3ab74eb8e8fd4372d873c0dea9ba26a5a9f0e1670ebcd364f6cedf1fb69bd70",
+   "novidades": "Funciona também com a PEM no Edge normal (sem modo Internet Explorer): «Anular» e «Atualizar medicação crónica» deixam de precisar do modo Internet Explorer."
   },
   "DocPilot": {
    "versao": "1.0.18",
