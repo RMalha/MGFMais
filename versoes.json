@@ -10,18 +10,18 @@
    "novidades": "Se o site do PEMPal não abrir (endereço cortado ou sem internet), a barra abre uma cópia guardada no computador. O programa MGF+.exe passa a ser sempre o mesmo ficheiro em todas as versões, para os antivírus dos hospitais poderem passar a confiar nele."
   },
   "IDEasy": {
-   "versao": "1.0.14",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.14/IDEasy-1.0.14.zip",
-   "tamanho": 43249172,
-   "sha256": "83239f055bc42fc131054384c68cb152a65f8c87d0a8e51ea26eb581de5cf532",
-   "novidades": "O Edge escondido que vai ao MIM@UF passa a abrir com um perfil só seu (nalguns computadores geridos pelo hospital não abria: «user data directory is already in use»)."
+   "versao": "1.0.15",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.15/IDEasy-1.0.15.zip",
+   "tamanho": 43249727,
+   "sha256": "7661c2dc6df37761d50625b04e4a03cb7fa05ce1a87f8b08dab9790d989fa981",
+   "novidades": "Enquanto atualiza, a janela diz o passo em que vai («A entrar no MIM@UF…», «lote 2 de 9») e, se falhar, onde parou. O registo diz também porque não começou (fora da rede, sem palavra-passe…)."
   },
   "PopUpDoc": {
-   "versao": "1.0.11",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.11/PopUpDoc-1.0.11.zip",
-   "tamanho": 36651225,
-   "sha256": "3f9e2826e5e0bd37cb5e68d46f9ec8add17c5be1bc2a72028124ea00e51d96af",
-   "novidades": "O Edge escondido que vai ao MIM@UF passa a abrir com um perfil só seu (nalguns computadores geridos pelo hospital não abria: «user data directory is already in use»)."
+   "versao": "1.0.12",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.12/PopUpDoc-1.0.12.zip",
+   "tamanho": 36651325,
+   "sha256": "af7b937b1bb04eefea1c03778a4bf32f1bf4dee1bce0ce282a90ce16f0caa02d",
+   "novidades": "Enquanto atualiza, a janela diz o passo em que vai («A entrar no MIM@UF…», «lote 2 de 9») e, se falhar, onde parou. O registo diz também porque não começou (fora da rede, sem palavra-passe…)."
   },
   "AjudantePEM": {
    "versao": "1.0.10",
