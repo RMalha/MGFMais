@@ -10,18 +10,18 @@
    "novidades": "A barra recolhida pode mudar de tamanho: arraste a pega por baixo dela (duplo clique volta ao tamanho normal). A ajuda do Ajudante PEM já não diz que é preciso o modo Internet Explorer."
   },
   "IDEasy": {
-   "versao": "1.0.13",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.13/IDEasy-1.0.13.zip",
-   "tamanho": 43248123,
-   "sha256": "1c1d056c61d05938a248fd22242adc6dc39f6ec2f4f1f9c4341c80945000d2b1",
-   "novidades": "Incumpridores: escolhe primeiro a lista (todas ou uma categoria) e depois os indicadores dela, todos, um ou vários. As janelas de escolher uma pasta ou um ficheiro já não ficam tapadas pela barra do MGF+."
+   "versao": "1.0.14",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.14/IDEasy-1.0.14.zip",
+   "tamanho": 43249172,
+   "sha256": "83239f055bc42fc131054384c68cb152a65f8c87d0a8e51ea26eb581de5cf532",
+   "novidades": "O Edge escondido que vai ao MIM@UF passa a abrir com um perfil só seu (nalguns computadores geridos pelo hospital não abria: «user data directory is already in use»)."
   },
   "PopUpDoc": {
-   "versao": "1.0.10",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.10/PopUpDoc-1.0.10.zip",
-   "tamanho": 36649887,
-   "sha256": "c1e04452544f04aa22943e5046f74b32b0afd633bda609d8c82e64e91bee6e0f",
-   "novidades": "As janelas de escolher uma pasta ou um ficheiro já não ficam tapadas pela barra do MGF+."
+   "versao": "1.0.11",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.11/PopUpDoc-1.0.11.zip",
+   "tamanho": 36651225,
+   "sha256": "3f9e2826e5e0bd37cb5e68d46f9ec8add17c5be1bc2a72028124ea00e51d96af",
+   "novidades": "O Edge escondido que vai ao MIM@UF passa a abrir com um perfil só seu (nalguns computadores geridos pelo hospital não abria: «user data directory is already in use»)."
   },
   "AjudantePEM": {
    "versao": "1.0.10",
