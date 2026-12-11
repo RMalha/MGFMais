@@ -3,11 +3,11 @@
  "atualizado": "2026-12-11",
  "ferramentas": {
   "MGF+": {
-   "versao": "1.0.21",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.21/MGFMais-1.0.21.zip",
-   "tamanho": 16324833,
-   "sha256": "40e76eb0ca34334f11f33bc1e66c390f40805aa19f424e58a220f9e66bcf754f",
-   "novidades": "A barra recolhida pode mudar de tamanho: arraste a pega por baixo dela (duplo clique volta ao tamanho normal). A ajuda do Ajudante PEM já não diz que é preciso o modo Internet Explorer."
+   "versao": "1.0.22",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.22/MGFMais-1.0.22.zip",
+   "tamanho": 16534864,
+   "sha256": "82d8cc5b2427797456b24343c7e5c35da1ab14b71fce82eaa809139719ed3e11",
+   "novidades": "Se o site do PEMPal não abrir (endereço cortado ou sem internet), a barra abre uma cópia guardada no computador. O programa MGF+.exe passa a ser sempre o mesmo ficheiro em todas as versões, para os antivírus dos hospitais poderem passar a confiar nele."
   },
   "IDEasy": {
    "versao": "1.0.14",
