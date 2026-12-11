@@ -17,11 +17,11 @@
    "novidades": "Enquanto atualiza, a janela diz o passo em que vai («A entrar no MIM@UF…», «lote 2 de 9») e, se falhar, onde parou. O registo diz também porque não começou (fora da rede, sem palavra-passe…)."
   },
   "PopUpDoc": {
-   "versao": "1.0.12",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.12/PopUpDoc-1.0.12.zip",
-   "tamanho": 36651325,
-   "sha256": "af7b937b1bb04eefea1c03778a4bf32f1bf4dee1bce0ce282a90ce16f0caa02d",
-   "novidades": "Enquanto atualiza, a janela diz o passo em que vai («A entrar no MIM@UF…», «lote 2 de 9») e, se falhar, onde parou. O registo diz também porque não começou (fora da rede, sem palavra-passe…)."
+   "versao": "1.0.13",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.13/PopUpDoc-1.0.13.zip",
+   "tamanho": 37042738,
+   "sha256": "c979eea002c86c8f59b92e4e821ac0559d340bb198891e719072e346b577f653",
+   "novidades": "Noutras ULS a janela do SClínico pode ter outro nome ou estar dentro do Edge (como na ULS Região de Aveiro). O Pop-Up Doc passa a reconhecer o SClínico aberto no Edge e, se mesmo assim não o encontrar, pergunta uma vez qual é a janela; fica a saber para as outras vezes."
   },
   "AjudantePEM": {
    "versao": "1.0.10",
@@ -31,18 +31,18 @@
    "novidades": "Funciona também com a PEM no Edge normal (sem modo Internet Explorer): «Anular» e «Atualizar medicação crónica» deixam de precisar do modo Internet Explorer."
   },
   "DocPilot": {
-   "versao": "1.0.18",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.18/DocPilot-1.0.18.zip",
-   "tamanho": 51615619,
-   "sha256": "e6aaa4ccaffcc5d5a31765019a533e1800a90b82ff80b29c5209799cc1fdd4ac",
-   "novidades": "Atas: antes de contar as presenças, o DocPilot abre uma ata e pede que lhe mostre onde estão a lista dos convocados e a dos ausentes (atas de outros modelos ensinam-se também). Processos clínicos: separador novo «Análises e exames», com os valores das análises tirados das consultas, um gráfico de cada uma ao longo dos anos (por exemplo a HbA1c) e os exames com resultado."
+   "versao": "1.0.19",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.19/DocPilot-1.0.19.zip",
+   "tamanho": 51629620,
+   "sha256": "0d5d7fd82c3697b2c8977e4a36c409773c0a9b30a8d37a407442d2ee7628c9d6",
+   "novidades": "Robô da noite: noutras ULS a janela do SClínico pode ter outro nome ou estar dentro do Edge. Passa a reconhecer o SClínico aberto no Edge e, ao ensinar, pergunta se a janela onde deixou o rato é o SClínico."
   },
   "ZClinico": {
-   "versao": "1.0.16",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-1.0.16/ZClinico-1.0.16.zip",
-   "tamanho": 24266879,
-   "sha256": "77dbb63599b64a26aeb202c82be26b12db643606fe7cd13414c3de9d544fd4d1",
-   "novidades": "Passa a chamar-se só ZClínico também nas pastas; os dados vêm atrás sozinhos. As janelas de escolher uma pasta ou um ficheiro já não ficam tapadas pela barra do MGF+."
+   "versao": "1.0.17",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-1.0.17/ZClinico-1.0.17.zip",
+   "tamanho": 24656901,
+   "sha256": "7d64e1c8d426706a466623488e5f495a6e094047437fd143d283cac8994c1fad",
+   "novidades": "Noutras ULS a janela do SClínico pode ter outro nome ou estar dentro do Edge (como na ULS Região de Aveiro). O ZClínico passa a reconhecer o SClínico aberto no Edge (também com o botão do meio) e, se mesmo assim não o encontrar, pede para clicar uma vez na janela; fica a saber para as outras vezes."
   },
   "MGFTools": {
    "versao": "1.0.6",
