@@ -3,18 +3,18 @@
  "atualizado": "2026-12-11",
  "ferramentas": {
   "MGF+": {
-   "versao": "1.0.17",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.17/MGFMais-1.0.17.zip",
-   "tamanho": 16336281,
-   "sha256": "8e4fcfcf2c4af1708c4e147d3286eb0506bc38f90bea4bc45e8319f6ed2b502b",
-   "novidades": "Sem a opção «Abrir o MGF+ quando ligo o computador» (quem a tinha fica sem ela), por causa dos antivírus."
+   "versao": "1.0.18",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.18/MGFMais-1.0.18.zip",
+   "tamanho": 16338448,
+   "sha256": "fcdd25725d666ac11024336141329869a52e1dbdaf33650bdad93f6753c344d2",
+   "novidades": "Janela «Ferramentas» mais curta (só o nome e a versão de cada uma). Ajuda do DocPilot com as três secções novas."
   },
   "IDEasy": {
-   "versao": "1.0.11",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.11/IDEasy-1.0.11.zip",
-   "tamanho": 43263193,
-   "sha256": "bbc7adf2b4291ee17d0b19b1fcd2395e32e0174cd3385e30299f1ee35b98584d",
-   "novidades": "Programa refeito para não ser confundido com um vírus pelo antivírus de alguns computadores (tem agora nome, versão e origem nas Propriedades)."
+   "versao": "1.0.12",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.12/IDEasy-1.0.12.zip",
+   "tamanho": 43262937,
+   "sha256": "fe5fd5a441851d491a160e453b60d12a81413612b6a122606e31d634a2e06784",
+   "novidades": "Incumpridores: pode escolher todas as listas de uma categoria ou uma só. Utentes sem médico de família reconhecidos em mais maneiras de escrever."
   },
   "PopUpDoc": {
    "versao": "1.0.9",
