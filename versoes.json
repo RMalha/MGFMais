@@ -3,11 +3,11 @@
  "atualizado": "2026-12-11",
  "ferramentas": {
   "MGF+": {
-   "versao": "1.0.19",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.19/MGFMais-1.0.19.zip",
-   "tamanho": 16321165,
-   "sha256": "4c97916f262afc410cb0df88a3ce0b63f4d425c6841255aff751e9d07b084800",
-   "novidades": "O ZClínico passa a chamar-se só ZClínico também nas pastas (muda sozinho ao atualizar, com os dados). As janelas de escolher uma pasta ou um ficheiro já não ficam tapadas pela barra do MGF+."
+   "versao": "1.0.20",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.20/MGFMais-1.0.20.zip",
+   "tamanho": 16321601,
+   "sha256": "78992646fb14696f959bc0cc79724cb7a5b831f30e0c72061c2becebfacf82f4",
+   "novidades": "Os links «Créditos», «Privacidade» e «Termos» abrem também onde o mgfmais.pt está cortado (vão para mgfmais.pages.dev)."
   },
   "IDEasy": {
    "versao": "1.0.13",
@@ -31,11 +31,11 @@
    "novidades": "As janelas de escolher uma pasta ou um ficheiro já não ficam tapadas pela barra do MGF+."
   },
   "DocPilot": {
-   "versao": "1.0.17",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.17/DocPilot-1.0.17.zip",
-   "tamanho": 51554787,
-   "sha256": "87d2e45147910b0066f08b5f6cb4d68222b0edf1f878504155e88648b5639cb4",
-   "novidades": "Atas e Gestão documental: botão «Parar» e escolher outra pasta a meio da leitura; mostra a página em que vai; um ficheiro em que a leitura encravou não se volta a tentar. As janelas de escolher uma pasta ou um ficheiro já não ficam tapadas pela barra do MGF+."
+   "versao": "1.0.18",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.18/DocPilot-1.0.18.zip",
+   "tamanho": 51615619,
+   "sha256": "e6aaa4ccaffcc5d5a31765019a533e1800a90b82ff80b29c5209799cc1fdd4ac",
+   "novidades": "Atas: antes de contar as presenças, o DocPilot abre uma ata e pede que lhe mostre onde estão a lista dos convocados e a dos ausentes (atas de outros modelos ensinam-se também). Processos clínicos: separador novo «Análises e exames», com os valores das análises tirados das consultas, um gráfico de cada uma ao longo dos anos (por exemplo a HbA1c) e os exames com resultado."
   },
   "ZClinico": {
    "versao": "1.0.16",
