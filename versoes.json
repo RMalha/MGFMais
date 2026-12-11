@@ -3,60 +3,60 @@
  "atualizado": "2026-12-11",
  "ferramentas": {
   "MGF+": {
-   "versao": "1.0.23",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.23/MGFMais-1.0.23.zip",
-   "tamanho": 16644994,
-   "sha256": "f8fa9c4a58a69dcc71b156615ea854516f067ec3d06768c38f967bcc2be9a703",
-   "novidades": "No PEMPal: «Histórico de receitas», e a medicação crónica passa a poder ir também da guia para a PEM."
+   "versao": "1.0.24",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.24/MGFMais-1.0.24.zip",
+   "tamanho": 16644562,
+   "sha256": "3bce17d3ae2bb849a85658a59075a1bbf466c917977a1e7de1a6d22cc46bb8ba",
+   "novidades": "Um só botão, «Atualizar tudo», põe o MGF+ e as ferramentas na última versão. Ajudas do «?» mais curtas."
   },
   "IDEasy": {
-   "versao": "1.0.16",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.16/IDEasy-1.0.16.zip",
-   "tamanho": 43842023,
-   "sha256": "78fde48aeb4f8c669abb2c2407cdd1a0f9de02d41492049ae67bbf6dac43c9cb",
-   "novidades": "Enquanto atualiza, a janela diz o passo em que vai («A entrar no MIM@UF…», «lote 2 de 9») e, se falhar, onde parou. O registo diz também porque não começou (fora da rede, sem palavra-passe…). O programa passa também a abrir sempre pelo mesmo ficheiro (o mesmo da barra), para os antivírus dos hospitais não o estranharem a cada atualização."
+   "versao": "1.0.17",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.17/IDEasy-1.0.17.zip",
+   "tamanho": 43842027,
+   "sha256": "199a205e3ce71d9337642ad6491c9ac3318bb2e981453e65a764466ec2d89bcc",
+   "novidades": "Textos mais simples e avisos mais claros."
   },
   "PopUpDoc": {
-   "versao": "1.0.14",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.14/PopUpDoc-1.0.14.zip",
-   "tamanho": 37229224,
-   "sha256": "58e922fa3eb685cadc5e389b92a55883a40685a7b0e679ab9bb0143d41bd7535",
-   "novidades": "Noutras ULS a janela do SClínico pode ter outro nome ou estar dentro do Edge (como na ULS Região de Aveiro). O Pop-Up Doc passa a reconhecer o SClínico aberto no Edge e, se mesmo assim não o encontrar, pergunta uma vez qual é a janela; fica a saber para as outras vezes. O programa passa também a abrir sempre pelo mesmo ficheiro (o mesmo da barra), para os antivírus dos hospitais não o estranharem a cada atualização."
+   "versao": "1.0.15",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.15/PopUpDoc-1.0.15.zip",
+   "tamanho": 37229240,
+   "sha256": "2f0be0a4cdfe1cb9fc487c780f3bd427ba93363c2d1fa7b0e6cb06064c42525a",
+   "novidades": "Textos mais simples e avisos mais claros."
   },
   "AjudantePEM": {
-   "versao": "1.0.12",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-1.0.12/AjudantePEM-1.0.12.zip",
-   "tamanho": 46745827,
-   "sha256": "71d135856596160371e8f2cc3d8fefbbb91f1dcd6c3e38b851ad4f23415e4d48",
-   "novidades": "Novo: «Histórico de receitas» (todas as receitas do utente, com as embalagens prescritas, levantadas e não levantadas). «Atualizar medicação crónica» pergunta o sentido: da PEM para a guia ou da guia para a PEM."
+   "versao": "1.0.13",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-1.0.13/AjudantePEM-1.0.13.zip",
+   "tamanho": 46745860,
+   "sha256": "e14a535556b920a1c1d6f6d5da1e23c8c12a2218856a17a868318f5cb7cc460d",
+   "novidades": "Textos mais simples e avisos mais claros."
   },
   "DocPilot": {
-   "versao": "1.0.21",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.21/DocPilot-1.0.21.zip",
-   "tamanho": 51838733,
-   "sha256": "5cd31a90ae29179e18e719ccb81e1b4dcde76c7f6d7ffc11c1d6b2ee833d06e0",
-   "novidades": "Atas e Gestão documental: a pasta é a da unidade. Quem a escolhe primeiro faz logo os textos na pasta partilhada (DocPilot\\Textos) e os colegas já a encontram escolhida e lida."
+   "versao": "1.0.22",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.22/DocPilot-1.0.22.zip",
+   "tamanho": 51838852,
+   "sha256": "5e6d21c9240b64242f2f062a41ccd79c946d5172622244bad030ab46aa97bbeb",
+   "novidades": "Textos mais simples e avisos mais claros."
   },
   "ZClinico": {
-   "versao": "1.0.18",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-1.0.18/ZClinico-1.0.18.zip",
-   "tamanho": 24846286,
-   "sha256": "e7cde69fb8d93883b9d1d143e0eeabc01580d46669ea9533424fd5e4320babb9",
-   "novidades": "Noutras ULS a janela do SClínico pode ter outro nome ou estar dentro do Edge (como na ULS Região de Aveiro). O ZClínico passa a reconhecer o SClínico aberto no Edge (também com o botão do meio) e, se mesmo assim não o encontrar, pede para clicar uma vez na janela; fica a saber para as outras vezes. O programa passa também a abrir sempre pelo mesmo ficheiro (o mesmo da barra), para os antivírus dos hospitais não o estranharem a cada atualização."
+   "versao": "1.0.19",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-1.0.19/ZClinico-1.0.19.zip",
+   "tamanho": 24846189,
+   "sha256": "ed9cc95c8585a9679043661c6266c9cbb5129ac9b74cd547f0ab7266d066dafc",
+   "novidades": "Textos mais simples e avisos mais claros."
   },
   "MGFTools": {
-   "versao": "1.0.7",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFTools-1.0.7/MGFTools-1.0.7.zip",
-   "tamanho": 50733418,
-   "sha256": "1a56cc390d9fbe2f332374004522e762738b6406ef79ad10cf844900f426ab82",
-   "novidades": "Exames: o botão «Imprimir para o utente» já não aparece cortado. As janelas de escolher uma pasta ou um ficheiro já não ficam tapadas pela barra do MGF+. O programa passa também a abrir sempre pelo mesmo ficheiro (o mesmo da barra), para os antivírus dos hospitais não o estranharem a cada atualização."
+   "versao": "1.0.8",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFTools-1.0.8/MGFTools-1.0.8.zip",
+   "tamanho": 50733403,
+   "sha256": "54aeff9f3d4ec5e65801606246855fdbba8199849f15272c01b2a9dafa739b57",
+   "novidades": "Textos mais simples e avisos mais claros."
   },
   "PEMPal": {
-   "versao": "1.0.0",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PEMPal-1.0.0/PEMPal-1.0.0.zip",
-   "tamanho": 46776965,
-   "sha256": "ad2e1364300694a47937571a13cfd69cb4467882bdca38dca7ec28c14c688b99",
-   "novidades": ""
+   "versao": "1.0.1",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PEMPal-1.0.1/PEMPal-1.0.1.zip",
+   "tamanho": 46777012,
+   "sha256": "1756ff2e3665421f89ea7fe8ca650ff5fa92e8a37ee0a4c6b802f51e47fbd01d",
+   "novidades": "Textos mais simples e avisos mais claros."
   }
  }
 }
