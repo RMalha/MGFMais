@@ -3,11 +3,11 @@
  "atualizado": "2026-12-11",
  "ferramentas": {
   "MGF+": {
-   "versao": "1.0.22",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.22/MGFMais-1.0.22.zip",
-   "tamanho": 16534864,
-   "sha256": "82d8cc5b2427797456b24343c7e5c35da1ab14b71fce82eaa809139719ed3e11",
-   "novidades": "Se o site do PEMPal não abrir (endereço cortado ou sem internet), a barra abre uma cópia guardada no computador. O programa MGF+.exe passa a ser sempre o mesmo ficheiro em todas as versões, para os antivírus dos hospitais poderem passar a confiar nele."
+   "versao": "1.0.23",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.23/MGFMais-1.0.23.zip",
+   "tamanho": 16644994,
+   "sha256": "f8fa9c4a58a69dcc71b156615ea854516f067ec3d06768c38f967bcc2be9a703",
+   "novidades": "No PEMPal: «Histórico de receitas», e a medicação crónica passa a poder ir também da guia para a PEM."
   },
   "IDEasy": {
    "versao": "1.0.16",
@@ -24,11 +24,11 @@
    "novidades": "Noutras ULS a janela do SClínico pode ter outro nome ou estar dentro do Edge (como na ULS Região de Aveiro). O Pop-Up Doc passa a reconhecer o SClínico aberto no Edge e, se mesmo assim não o encontrar, pergunta uma vez qual é a janela; fica a saber para as outras vezes. O programa passa também a abrir sempre pelo mesmo ficheiro (o mesmo da barra), para os antivírus dos hospitais não o estranharem a cada atualização."
   },
   "AjudantePEM": {
-   "versao": "1.0.11",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-1.0.11/AjudantePEM-1.0.11.zip",
-   "tamanho": 46679291,
-   "sha256": "d91b4a11acea87cd3aa4641d9cff67705e0e329555297e204a541bc0cce2ae1b",
-   "novidades": "Funciona também com a PEM no Edge normal (sem modo Internet Explorer): «Anular» e «Atualizar medicação crónica» deixam de precisar do modo Internet Explorer. O programa passa também a abrir sempre pelo mesmo ficheiro (o mesmo da barra), para os antivírus dos hospitais não o estranharem a cada atualização."
+   "versao": "1.0.12",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-1.0.12/AjudantePEM-1.0.12.zip",
+   "tamanho": 46745827,
+   "sha256": "71d135856596160371e8f2cc3d8fefbbb91f1dcd6c3e38b851ad4f23415e4d48",
+   "novidades": "Novo: «Histórico de receitas» (todas as receitas do utente, com as embalagens prescritas, levantadas e não levantadas). «Atualizar medicação crónica» pergunta o sentido: da PEM para a guia ou da guia para a PEM."
   },
   "DocPilot": {
    "versao": "1.0.20",
@@ -50,6 +50,13 @@
    "tamanho": 50733418,
    "sha256": "1a56cc390d9fbe2f332374004522e762738b6406ef79ad10cf844900f426ab82",
    "novidades": "Exames: o botão «Imprimir para o utente» já não aparece cortado. As janelas de escolher uma pasta ou um ficheiro já não ficam tapadas pela barra do MGF+. O programa passa também a abrir sempre pelo mesmo ficheiro (o mesmo da barra), para os antivírus dos hospitais não o estranharem a cada atualização."
+  },
+  "PEMPal": {
+   "versao": "1.0.0",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PEMPal-1.0.0/PEMPal-1.0.0.zip",
+   "tamanho": 46776965,
+   "sha256": "ad2e1364300694a47937571a13cfd69cb4467882bdca38dca7ec28c14c688b99",
+   "novidades": ""
   }
  }
 }
