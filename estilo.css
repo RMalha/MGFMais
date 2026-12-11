@@ -42,9 +42,10 @@
 
 /* passos (uma sequência verdadeira: 1, 2, 3) */
 .passos { list-style: none; counter-reset: passo; margin: 1rem 0 0; padding: 0 !important; display: grid; gap: .8rem; max-width: 42rem; }
-.passos li { counter-increment: passo; display: grid; grid-template-columns: 2.4rem minmax(0, 1fr); gap: .9rem; align-items: baseline; margin: 0; }
+.passos li { counter-increment: passo; position: relative; min-height: 2.4rem; padding: .35rem 0 0 3.3rem; margin: 0; }
 .passos li::before {
-  content: counter(passo); display: grid; place-items: center; width: 2.4rem; height: 2.4rem; border-radius: 50%;
+  content: counter(passo); position: absolute; left: 0; top: 0;
+  display: grid; place-items: center; width: 2.4rem; height: 2.4rem; border-radius: 50%;
   background: var(--marca-claro); color: var(--marca); font-weight: 700; font-size: 1.05rem;
 }
 .passos + p { margin-top: 1.1rem; }

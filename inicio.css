@@ -59,8 +59,8 @@
 .parte h2 { font-size: clamp(1.9rem, 3.6vw, 2.6rem); font-weight: 800; letter-spacing: -.02em; }
 .parte > .dentro > p { color: var(--suave); margin-top: .8rem; max-width: 40rem; }
 .passos { list-style: none; counter-reset: passo; margin: 2rem 0 0; padding: 0; display: grid; gap: 1rem; }
-.passos li { counter-increment: passo; display: grid; grid-template-columns: 2.6rem minmax(0, 1fr); gap: 1rem; align-items: baseline; max-width: 42rem; }
-.passos li::before { content: counter(passo); display: grid; place-items: center; width: 2.6rem; height: 2.6rem; border-radius: 50%; background: var(--branco); color: var(--marca); font-weight: 800; font-size: 1.15rem; }
+.passos li { counter-increment: passo; position: relative; min-height: 2.6rem; padding: .4rem 0 0 3.6rem; max-width: 42rem; }
+.passos li::before { content: counter(passo); position: absolute; left: 0; top: 0; display: grid; place-items: center; width: 2.6rem; height: 2.6rem; border-radius: 50%; background: var(--branco); color: var(--marca); font-weight: 800; font-size: 1.15rem; }
 .parte .acoes { margin-top: 2rem; }
 .principios { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1.8rem 2.5rem; margin-top: 2rem; }
 .principios h3 { font-size: 1.25rem; font-weight: 800; }
