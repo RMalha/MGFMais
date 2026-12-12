@@ -38,11 +38,11 @@
    "novidades": "Nas atas, «vacinas» encontra também vacina e vacinação; as presenças só se contam quando se sabe quem faltou. Quadradinhos de visto maiores e mais fáceis de ver."
   },
   "ZClinico": {
-   "versao": "1.0.22",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-1.0.22/ZClinico-1.0.22.zip",
-   "tamanho": 24854583,
-   "sha256": "28dd0eeb00928a8314a9d2a68b5c88091b15f309e5c05ff9f6f9f0d7f1683270",
-   "novidades": "Quadradinhos de visto maiores e mais fáceis de ver."
+   "versao": "1.0.23",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-1.0.23/ZClinico-1.0.23.zip",
+   "tamanho": 24854733,
+   "sha256": "578057c06e1a254da828ea45c1c5ddbac50f507265950e9a66eb3a3741726f60",
+   "novidades": "Gravidez: ecografias do 2.º e do 3.º trimestre até às 22 e 32 semanas + 6 dias, e «imunoglobulina anti-D» no papel da grávida. Saúde infantil: o diagnóstico precoce começa no 3.º dia."
   },
   "MGFTools": {
    "versao": "1.0.11",
