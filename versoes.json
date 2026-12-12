@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "atualizado": "2026-12-11",
+ "atualizado": "2026-12-12",
  "ferramentas": {
   "MGF+": {
    "versao": "1.0.25",
@@ -10,18 +10,18 @@
    "novidades": "Avisos de apoio à decisão mais claros; ajuda mais curta."
   },
   "IDEasy": {
-   "versao": "1.0.18",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.18/IDEasy-1.0.18.zip",
-   "tamanho": 43842039,
-   "sha256": "5c922c6ae448229fba534c8ed8635c4709e802e31bb1a43f3a100c78b2a5da64",
-   "novidades": "O separador «Evolução» passou a chamar-se «Dois meses»; textos mais claros."
+   "versao": "1.0.19",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.19/IDEasy-1.0.19.zip",
+   "tamanho": 43857021,
+   "sha256": "33a16fdb073a1b7e212814e875261b5d6f46aeb0ea8704f6f3950bbe840cc235",
+   "novidades": "Serve todas as regiões: escolhe-se a região do MIM@UF ao entrar. Se o MIM@UF não aceitar a palavra-passe, o programa pede-a outra vez."
   },
   "PopUpDoc": {
-   "versao": "1.0.16",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.16/PopUpDoc-1.0.16.zip",
-   "tamanho": 37229268,
-   "sha256": "3c486cba033316bf66420788f21095429f9b940b4dfb4ad0dfac84fe22c8738b",
-   "novidades": "Listas com o que fazer atualizadas."
+   "versao": "1.0.17",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.17/PopUpDoc-1.0.17.zip",
+   "tamanho": 37244332,
+   "sha256": "ff90d69f837172028483f5170bb9ae95b6280933cf8fe794ae286ba64378935b",
+   "novidades": "Serve todas as regiões: escolhe-se a região do MIM@UF ao entrar. Se o MIM@UF não aceitar a palavra-passe, o programa pede-a outra vez."
   },
   "AjudantePEM": {
    "versao": "1.0.14",
@@ -31,11 +31,11 @@
    "novidades": "PEMPal com máximo semanal (metotrexato) e frequências «dias alternados» e «2x por semana»."
   },
   "DocPilot": {
-   "versao": "1.0.22",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.22/DocPilot-1.0.22.zip",
-   "tamanho": 51838852,
-   "sha256": "5e6d21c9240b64242f2f062a41ccd79c946d5172622244bad030ab46aa97bbeb",
-   "novidades": "Textos mais simples e avisos mais claros."
+   "versao": "1.0.23",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.23/DocPilot-1.0.23.zip",
+   "tamanho": 51852072,
+   "sha256": "9ba0664f9b383a4fe1511f0da2926e1be80c629895b6c2f86fc89fae43372675",
+   "novidades": "Robô da noite: serve todas as regiões (escolhe-se a região do MIM@UF ao entrar)."
   },
   "ZClinico": {
    "versao": "1.0.20",
