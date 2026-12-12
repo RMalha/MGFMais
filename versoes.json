@@ -10,18 +10,18 @@
    "novidades": "Avisos de apoio à decisão mais claros; ajuda mais curta."
   },
   "IDEasy": {
-   "versao": "1.0.19",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.19/IDEasy-1.0.19.zip",
-   "tamanho": 43857021,
-   "sha256": "33a16fdb073a1b7e212814e875261b5d6f46aeb0ea8704f6f3950bbe840cc235",
-   "novidades": "Serve todas as regiões: escolhe-se a região do MIM@UF ao entrar. Se o MIM@UF não aceitar a palavra-passe, o programa pede-a outra vez."
+   "versao": "1.0.20",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.20/IDEasy-1.0.20.zip",
+   "tamanho": 43855774,
+   "sha256": "f79f95d13edf65106b92e83705f3e7a3d9c9943c26e0a17aed5ae660dc336f31",
+   "novidades": "A região do MIM@UF escolhe-se só da lista; já não se cola o endereço."
   },
   "PopUpDoc": {
-   "versao": "1.0.17",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.17/PopUpDoc-1.0.17.zip",
-   "tamanho": 37244332,
-   "sha256": "ff90d69f837172028483f5170bb9ae95b6280933cf8fe794ae286ba64378935b",
-   "novidades": "Serve todas as regiões: escolhe-se a região do MIM@UF ao entrar. Se o MIM@UF não aceitar a palavra-passe, o programa pede-a outra vez."
+   "versao": "1.0.18",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.18/PopUpDoc-1.0.18.zip",
+   "tamanho": 37243082,
+   "sha256": "ece72edc37653324fac4396922b03953e497362629342d3bb0a55f2571fb7e5a",
+   "novidades": "A região do MIM@UF escolhe-se só da lista; já não se cola o endereço."
   },
   "AjudantePEM": {
    "versao": "1.0.14",
@@ -31,11 +31,11 @@
    "novidades": "PEMPal com máximo semanal (metotrexato) e frequências «dias alternados» e «2x por semana»."
   },
   "DocPilot": {
-   "versao": "1.0.23",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.23/DocPilot-1.0.23.zip",
-   "tamanho": 51852072,
-   "sha256": "9ba0664f9b383a4fe1511f0da2926e1be80c629895b6c2f86fc89fae43372675",
-   "novidades": "Robô da noite: serve todas as regiões (escolhe-se a região do MIM@UF ao entrar)."
+   "versao": "1.0.24",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.24/DocPilot-1.0.24.zip",
+   "tamanho": 51850819,
+   "sha256": "ed9f1c27e8e246e5b45fddfc13cc72e50f1a7eb8ce3f13c2903241143ca73c24",
+   "novidades": "Robô da noite: a região do MIM@UF escolhe-se só da lista."
   },
   "ZClinico": {
    "versao": "1.0.20",
