@@ -10,53 +10,53 @@
    "novidades": "Avisos de apoio à decisão mais claros; ajuda mais curta."
   },
   "IDEasy": {
-   "versao": "1.0.20",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.20/IDEasy-1.0.20.zip",
-   "tamanho": 43855774,
-   "sha256": "f79f95d13edf65106b92e83705f3e7a3d9c9943c26e0a17aed5ae660dc336f31",
-   "novidades": "A região do MIM@UF escolhe-se só da lista; já não se cola o endereço."
+   "versao": "1.0.21",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.21/IDEasy-1.0.21.zip",
+   "tamanho": 43855863,
+   "sha256": "04b89afeb2c4ad398b324e776e3859976c9aa86a409e3c990d5d576fe38c2b10",
+   "novidades": "A roda do rato já não muda as listas de escolha sem querer."
   },
   "PopUpDoc": {
-   "versao": "1.0.18",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.18/PopUpDoc-1.0.18.zip",
-   "tamanho": 37243082,
-   "sha256": "ece72edc37653324fac4396922b03953e497362629342d3bb0a55f2571fb7e5a",
-   "novidades": "A região do MIM@UF escolhe-se só da lista; já não se cola o endereço."
+   "versao": "1.0.19",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.19/PopUpDoc-1.0.19.zip",
+   "tamanho": 37243416,
+   "sha256": "dc82c4a0a2f05b80ab96073ac451099f0a0d026c71eb1ba4003fe0ac646ca98b",
+   "novidades": "Em vez de «Cumpridor» diz «Sem faltas nas listas», e pede para confirmar o número escrito à mão."
   },
   "AjudantePEM": {
-   "versao": "1.0.14",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-1.0.14/AjudantePEM-1.0.14.zip",
-   "tamanho": 46746385,
-   "sha256": "dee5c1017bbb3f314237cd9b307225b528e6c8f4ddc6ef37ef366bb8854ba21c",
-   "novidades": "PEMPal com máximo semanal (metotrexato) e frequências «dias alternados» e «2x por semana»."
+   "versao": "1.0.15",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-1.0.15/AjudantePEM-1.0.15.zip",
+   "tamanho": 46747272,
+   "sha256": "4b4558ecbbbe945d38825552e1c06f767e5c4069309ad138079803cf3be267fe",
+   "novidades": "A roda do rato já não muda o motivo de anular sem querer."
   },
   "DocPilot": {
-   "versao": "1.0.24",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.24/DocPilot-1.0.24.zip",
-   "tamanho": 51850819,
-   "sha256": "ed9f1c27e8e246e5b45fddfc13cc72e50f1a7eb8ce3f13c2903241143ca73c24",
-   "novidades": "Robô da noite: a região do MIM@UF escolhe-se só da lista."
+   "versao": "1.0.25",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.25/DocPilot-1.0.25.zip",
+   "tamanho": 51850908,
+   "sha256": "975d24606eaebb588f832b734dbdd27723b7ab58c86c70d1c8639bd9cdfe7cb9",
+   "novidades": "A roda do rato já não muda as listas de escolha sem querer."
   },
   "ZClinico": {
-   "versao": "1.0.20",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-1.0.20/ZClinico-1.0.20.zip",
-   "tamanho": 24851587,
-   "sha256": "d8694f1b06a351390d5a7256dc1c549b3b95576292bdd122b9ed97cf05c5c61f",
-   "novidades": "Gravidez revista; nos avisos de erro aparece o contacto mgfmais@proton.me."
+   "versao": "1.0.21",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-1.0.21/ZClinico-1.0.21.zip",
+   "tamanho": 24852613,
+   "sha256": "3a2fa34999a4a1074bd48e6ab4988abf9917b10d95e2c027feb2b0abee77b240",
+   "novidades": "A roda do rato já não troca exames nos perfis. Gravidez: pergunta de quem são as datas antes de as guardar."
   },
   "MGFTools": {
-   "versao": "1.0.9",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFTools-1.0.9/MGFTools-1.0.9.zip",
-   "tamanho": 50733643,
-   "sha256": "4d4a89976562a5451ef31fa0a765542da31c83bd79f90a2517736a2301e64f17",
-   "novidades": "Nos avisos de erro aparece o contacto mgfmais@proton.me."
+   "versao": "1.0.10",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFTools-1.0.10/MGFTools-1.0.10.zip",
+   "tamanho": 50734531,
+   "sha256": "4c29ae6d6e42906e4800cf937c855587cbe2384e93652304e0c32da5a94239d3",
+   "novidades": "A roda do rato já não muda as listas de escolha sem querer."
   },
   "PEMPal": {
-   "versao": "1.0.2",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PEMPal-1.0.2/PEMPal-1.0.2.zip",
-   "tamanho": 46777537,
-   "sha256": "506c9408d3a80fde379b3fc120ffc317c75d917fe024b4f4f6dcf3b50a479c61",
-   "novidades": "Máximo semanal (metotrexato, alendronato, risedronato); frequências «dias alternados» e «2x por semana»."
+   "versao": "1.0.3",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PEMPal-1.0.3/PEMPal-1.0.3.zip",
+   "tamanho": 46778424,
+   "sha256": "98d7e954f54cbeba6655128fd3e81b3a721da0f646384ba055cf06ab994c0965",
+   "novidades": "A roda do rato já não muda o motivo de anular sem querer."
   }
  }
 }
