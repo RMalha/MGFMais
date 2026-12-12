@@ -10,18 +10,18 @@
    "novidades": "Avisos de apoio à decisão mais claros; ajuda mais curta."
   },
   "IDEasy": {
-   "versao": "1.0.21",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.21/IDEasy-1.0.21.zip",
-   "tamanho": 43855863,
-   "sha256": "04b89afeb2c4ad398b324e776e3859976c9aa86a409e3c990d5d576fe38c2b10",
-   "novidades": "A roda do rato já não muda as listas de escolha sem querer."
+   "versao": "1.0.22",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.22/IDEasy-1.0.22.zip",
+   "tamanho": 43867127,
+   "sha256": "ca500557dc25dd2087882317e6eb1fff03d720b6954dbd92bb4e50816950c4b6",
+   "novidades": "Quando o MIM@UF mostra mais do que uma unidade, o programa pergunta qual é a sua."
   },
   "PopUpDoc": {
-   "versao": "1.0.19",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.19/PopUpDoc-1.0.19.zip",
-   "tamanho": 37243416,
-   "sha256": "dc82c4a0a2f05b80ab96073ac451099f0a0d026c71eb1ba4003fe0ac646ca98b",
-   "novidades": "Em vez de «Cumpridor» diz «Sem faltas nas listas», e pede para confirmar o número escrito à mão."
+   "versao": "1.0.20",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.20/PopUpDoc-1.0.20.zip",
+   "tamanho": 37252175,
+   "sha256": "084a542aa4959b387f8cbbc7ccc293b64512f0f4fdd618abbe3075708238ec49",
+   "novidades": "Quando o MIM@UF mostra mais do que uma unidade, o programa pergunta qual é a sua."
   },
   "AjudantePEM": {
    "versao": "1.0.15",
