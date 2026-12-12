@@ -45,11 +45,11 @@
    "novidades": "Encontra os exames pelos nomes do dia a dia (microalbuminúria, glicemia, TGO) e avisa se um exame não está na lista. Na gravidez, explica a coluna «Pedir já?»."
   },
   "MGFTools": {
-   "versao": "1.0.12",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFTools-1.0.12/MGFTools-1.0.12.zip",
-   "tamanho": 50740649,
-   "sha256": "9cf33686d314d6560802a24c51a781b1828e5eeee25aef55ab9f668aa405170a",
-   "novidades": "Exercícios: 0 nas séries tira o exercício da folha. Os folhetos encontram-se também por palavras do dia a dia. Os scores dizem que pergunta falta. Nos exames, os nomes compridos já não ficam cortados."
+   "versao": "1.0.13",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFTools-1.0.13/MGFTools-1.0.13.zip",
+   "tamanho": 50741158,
+   "sha256": "0530e185ca262f7097fbcc409f7f9a2889c264a09e210069577554a5f3d52840",
+   "novidades": "Nos Scores há um botão para abrir o SCORE2 no site U-Prevent."
   },
   "PEMPal": {
    "versao": "1.0.4",
