@@ -17,11 +17,11 @@
    "novidades": "Quando o MIM@UF mostra mais do que uma unidade, o programa pergunta qual é a sua."
   },
   "PopUpDoc": {
-   "versao": "1.0.20",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.20/PopUpDoc-1.0.20.zip",
-   "tamanho": 37252175,
-   "sha256": "084a542aa4959b387f8cbbc7ccc293b64512f0f4fdd618abbe3075708238ec49",
-   "novidades": "Quando o MIM@UF mostra mais do que uma unidade, o programa pergunta qual é a sua."
+   "versao": "1.0.21",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.21/PopUpDoc-1.0.21.zip",
+   "tamanho": 37252548,
+   "sha256": "114ded28d47da92fdc26e115df4d23f34e4be8210d37741e33c43111d9c40e14",
+   "novidades": "Em «Escolher listas», o botão «Fechar» fica sempre à vista."
   },
   "AjudantePEM": {
    "versao": "1.0.16",
