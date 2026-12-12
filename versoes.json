@@ -3,11 +3,11 @@
  "atualizado": "2026-12-12",
  "ferramentas": {
   "MGF+": {
-   "versao": "1.0.26",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.26/MGFMais-1.0.26.zip",
-   "tamanho": 16647943,
-   "sha256": "201e1fb3e5169f864ba81291d5b45af2b0c5de0f7df215c9389c77033484c1e7",
-   "novidades": "A janela «Ferramentas» diz para que serve cada uma. Quadradinhos de visto maiores e mais fáceis de ver."
+   "versao": "1.0.27",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.27/MGFMais-1.0.27.zip",
+   "tamanho": 16650186,
+   "sha256": "2a46f848749a92316a3a43f11e73a485a33c884d1ad64e3595acf39413a71f96",
+   "novidades": "A barra encolhe duas vezes: primeiro ficam só os logótipos, depois ficam mais pequenos."
   },
   "IDEasy": {
    "versao": "1.0.23",
@@ -38,11 +38,11 @@
    "novidades": "Sem o SClínico aberto, a mensagem diz logo o que fazer. Se se enganar a criar a palavra-passe, as duas caixas ficam limpas. Aviso em português quando a data não existe."
   },
   "ZClinico": {
-   "versao": "1.0.24",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-1.0.24/ZClinico-1.0.24.zip",
-   "tamanho": 24859085,
-   "sha256": "25c62659f045d01d062a1789d75808a575ddfb1312b451d86f097c43897db145",
-   "novidades": "Encontra os exames pelos nomes do dia a dia (microalbuminúria, glicemia, TGO) e avisa se um exame não está na lista. Na gravidez, explica a coluna «Pedir já?»."
+   "versao": "1.0.25",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-1.0.25/ZClinico-1.0.25.zip",
+   "tamanho": 24860519,
+   "sha256": "e07717daf8ca2cd18b5c201c7435b17b2695a1619f12c3899187a6340f9362b4",
+   "novidades": "Em «Pedir exames» pode escolher o atalho que usa no SClínico: botão do meio, Ctrl + botão direito, ou qualquer um dos dois."
   },
   "MGFTools": {
    "versao": "1.0.13",
