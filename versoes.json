@@ -10,18 +10,18 @@
    "novidades": "A janela «Ferramentas» diz para que serve cada uma. Quadradinhos de visto maiores e mais fáceis de ver."
   },
   "IDEasy": {
-   "versao": "1.0.22",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.22/IDEasy-1.0.22.zip",
-   "tamanho": 43867127,
-   "sha256": "ca500557dc25dd2087882317e6eb1fff03d720b6954dbd92bb4e50816950c4b6",
-   "novidades": "Quando o MIM@UF mostra mais do que uma unidade, o programa pergunta qual é a sua."
+   "versao": "1.0.23",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.23/IDEasy-1.0.23.zip",
+   "tamanho": 43869408,
+   "sha256": "a531063048c95571d289849a11b6b228d4d3dc4dcf4e7b878feaae0d959021ab",
+   "novidades": "Sem rede, diz que não chegou ao MIM@UF e deixa tentar outra vez. A folha dos incumpridores diz de que indicador é."
   },
   "PopUpDoc": {
-   "versao": "1.0.21",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.21/PopUpDoc-1.0.21.zip",
-   "tamanho": 37252548,
-   "sha256": "114ded28d47da92fdc26e115df4d23f34e4be8210d37741e33c43111d9c40e14",
-   "novidades": "Em «Escolher listas», o botão «Fechar» fica sempre à vista."
+   "versao": "1.0.22",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.22/PopUpDoc-1.0.22.zip",
+   "tamanho": 37254258,
+   "sha256": "8f761ef26876b6c57415748f308ba9d0a59eeee389a1fcf9e5bcbf7240954a92",
+   "novidades": "Sem o SClínico aberto, a mensagem diz logo o que fazer. A caixa do n.º de utente tem nome. Sem rede, pode tentar outra vez. Explica porque está um utente na lista da HbA1c."
   },
   "AjudantePEM": {
    "versao": "1.0.16",
@@ -31,25 +31,25 @@
    "novidades": "Mostra o nome do utente antes de juntar medicamentos à PEM e antes de anular. Quadradinhos de visto maiores e mais fáceis de ver."
   },
   "DocPilot": {
-   "versao": "1.0.26",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.26/DocPilot-1.0.26.zip",
-   "tamanho": 51858212,
-   "sha256": "fb65ee07f2b5ca7f933eb49c6ed3aa6d1249d2d7e90fb1ae4a5c21676b582441",
-   "novidades": "Nas atas, «vacinas» encontra também vacina e vacinação; as presenças só se contam quando se sabe quem faltou. Quadradinhos de visto maiores e mais fáceis de ver."
+   "versao": "1.0.27",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.27/DocPilot-1.0.27.zip",
+   "tamanho": 51860468,
+   "sha256": "fef83ad9fccc34b64e2cdb67d38993cbf8f171bf0863fc98fd5b415ca66f3dfc",
+   "novidades": "Sem o SClínico aberto, a mensagem diz logo o que fazer. Se se enganar a criar a palavra-passe, as duas caixas ficam limpas. Aviso em português quando a data não existe."
   },
   "ZClinico": {
-   "versao": "1.0.23",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-1.0.23/ZClinico-1.0.23.zip",
-   "tamanho": 24854733,
-   "sha256": "578057c06e1a254da828ea45c1c5ddbac50f507265950e9a66eb3a3741726f60",
-   "novidades": "Gravidez: ecografias do 2.º e do 3.º trimestre até às 22 e 32 semanas + 6 dias, e «imunoglobulina anti-D» no papel da grávida. Saúde infantil: o diagnóstico precoce começa no 3.º dia."
+   "versao": "1.0.24",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-1.0.24/ZClinico-1.0.24.zip",
+   "tamanho": 24859085,
+   "sha256": "25c62659f045d01d062a1789d75808a575ddfb1312b451d86f097c43897db145",
+   "novidades": "Encontra os exames pelos nomes do dia a dia (microalbuminúria, glicemia, TGO) e avisa se um exame não está na lista. Na gravidez, explica a coluna «Pedir já?»."
   },
   "MGFTools": {
-   "versao": "1.0.11",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFTools-1.0.11/MGFTools-1.0.11.zip",
-   "tamanho": 50736305,
-   "sha256": "c625925616ab05534b1db7650ce7bd07c4e89b5d7576ab46b09969d7fe883f05",
-   "novidades": "Quadradinhos de visto maiores e mais fáceis de ver."
+   "versao": "1.0.12",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFTools-1.0.12/MGFTools-1.0.12.zip",
+   "tamanho": 50740649,
+   "sha256": "9cf33686d314d6560802a24c51a781b1828e5eeee25aef55ab9f668aa405170a",
+   "novidades": "Exercícios: 0 nas séries tira o exercício da folha. Os folhetos encontram-se também por palavras do dia a dia. Os scores dizem que pergunta falta. Nos exames, os nomes compridos já não ficam cortados."
   },
   "PEMPal": {
    "versao": "1.0.4",
