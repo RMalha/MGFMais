@@ -3,11 +3,11 @@
  "atualizado": "2026-12-12",
  "ferramentas": {
   "MGF+": {
-   "versao": "1.0.25",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.25/MGFMais-1.0.25.zip",
-   "tamanho": 16644941,
-   "sha256": "b86ce96a9f02a6e54fae9c3748bb26c066c59f8a938bc786d6fc764d264f1593",
-   "novidades": "Avisos de apoio à decisão mais claros; ajuda mais curta."
+   "versao": "1.0.26",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.26/MGFMais-1.0.26.zip",
+   "tamanho": 16647943,
+   "sha256": "201e1fb3e5169f864ba81291d5b45af2b0c5de0f7df215c9389c77033484c1e7",
+   "novidades": "A janela «Ferramentas» diz para que serve cada uma. Quadradinhos de visto maiores e mais fáceis de ver."
   },
   "IDEasy": {
    "versao": "1.0.22",
@@ -24,39 +24,39 @@
    "novidades": "Quando o MIM@UF mostra mais do que uma unidade, o programa pergunta qual é a sua."
   },
   "AjudantePEM": {
-   "versao": "1.0.15",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-1.0.15/AjudantePEM-1.0.15.zip",
-   "tamanho": 46747272,
-   "sha256": "4b4558ecbbbe945d38825552e1c06f767e5c4069309ad138079803cf3be267fe",
-   "novidades": "A roda do rato já não muda o motivo de anular sem querer."
+   "versao": "1.0.16",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-1.0.16/AjudantePEM-1.0.16.zip",
+   "tamanho": 46749922,
+   "sha256": "179d406e39f13aed6010ba9b426ee2407c7668362f5edfe49f84daefbaf67e66",
+   "novidades": "Mostra o nome do utente antes de juntar medicamentos à PEM e antes de anular. Quadradinhos de visto maiores e mais fáceis de ver."
   },
   "DocPilot": {
-   "versao": "1.0.25",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.25/DocPilot-1.0.25.zip",
-   "tamanho": 51850908,
-   "sha256": "975d24606eaebb588f832b734dbdd27723b7ab58c86c70d1c8639bd9cdfe7cb9",
-   "novidades": "A roda do rato já não muda as listas de escolha sem querer."
+   "versao": "1.0.26",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.26/DocPilot-1.0.26.zip",
+   "tamanho": 51858212,
+   "sha256": "fb65ee07f2b5ca7f933eb49c6ed3aa6d1249d2d7e90fb1ae4a5c21676b582441",
+   "novidades": "Nas atas, «vacinas» encontra também vacina e vacinação; as presenças só se contam quando se sabe quem faltou. Quadradinhos de visto maiores e mais fáceis de ver."
   },
   "ZClinico": {
-   "versao": "1.0.21",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-1.0.21/ZClinico-1.0.21.zip",
-   "tamanho": 24852613,
-   "sha256": "3a2fa34999a4a1074bd48e6ab4988abf9917b10d95e2c027feb2b0abee77b240",
-   "novidades": "A roda do rato já não troca exames nos perfis. Gravidez: pergunta de quem são as datas antes de as guardar."
+   "versao": "1.0.22",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-1.0.22/ZClinico-1.0.22.zip",
+   "tamanho": 24854583,
+   "sha256": "28dd0eeb00928a8314a9d2a68b5c88091b15f309e5c05ff9f6f9f0d7f1683270",
+   "novidades": "Quadradinhos de visto maiores e mais fáceis de ver."
   },
   "MGFTools": {
-   "versao": "1.0.10",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFTools-1.0.10/MGFTools-1.0.10.zip",
-   "tamanho": 50734531,
-   "sha256": "4c29ae6d6e42906e4800cf937c855587cbe2384e93652304e0c32da5a94239d3",
-   "novidades": "A roda do rato já não muda as listas de escolha sem querer."
+   "versao": "1.0.11",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFTools-1.0.11/MGFTools-1.0.11.zip",
+   "tamanho": 50736305,
+   "sha256": "c625925616ab05534b1db7650ce7bd07c4e89b5d7576ab46b09969d7fe883f05",
+   "novidades": "Quadradinhos de visto maiores e mais fáceis de ver."
   },
   "PEMPal": {
-   "versao": "1.0.3",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PEMPal-1.0.3/PEMPal-1.0.3.zip",
-   "tamanho": 46778424,
-   "sha256": "98d7e954f54cbeba6655128fd3e81b3a721da0f646384ba055cf06ab994c0965",
-   "novidades": "A roda do rato já não muda o motivo de anular sem querer."
+   "versao": "1.0.4",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PEMPal-1.0.4/PEMPal-1.0.4.zip",
+   "tamanho": 46781074,
+   "sha256": "c5d929b33fef0bfb7f01ca4c94b639bb70578aa3cfe3a86ca29b8a2b8fe11fab",
+   "novidades": "Mostra o nome do utente antes de juntar medicamentos à PEM e antes de anular. Quadradinhos de visto maiores e mais fáceis de ver."
   }
  }
 }
