@@ -351,7 +351,7 @@
         <h2>ZClínico</h2>
         <span class="estado">Disponível</span>
       </header>
-      <p class="resumo">Ferramentas para usar ao lado do SClínico: as datas das consultas de saúde infantil e as da gravidez, e os perfis de exames, que se pedem no SClínico de uma só vez. Ao clicar no ZClínico abre-se um leque para escolher.</p>
+      <p class="resumo">Ferramentas para usar ao lado do SClínico: as datas das consultas de saúde infantil e as da gravidez, os perfis de exames, que se pedem no SClínico de uma só vez, os textos rápidos e a baixa em papel. Ao clicar no ZClínico abre-se um leque para escolher.</p>
       <p>Trabalha ao lado do SClínico, mas não é um programa da SPMS.</p>
 
       <div class="sub" id="saude-infantil">
@@ -431,6 +431,65 @@
           <p>Também pode pedir a partir do ZClínico: no leque, clique em «Pedir exames», escolha o perfil e carregue em «Pedir no SClínico».</p>
           <p>Vem com 16 perfis prontos (básico, diabetes, hipertensão, anemia e outros). Para mudar um, escolha-o e carregue em «Editar»; para fazer um novo, «Novo perfil». Em cada campo, escreva parte do nome do exame e escolha-o na lista. Os perfis ficam neste computador.</p>
           <p>Antes de escrever, o ZClínico confirma que o pedido de MCDT está à vista. Se não estiver, não escreve nada.</p>
+        </div>
+      </div>
+
+      <div class="sub" id="registo-clinico">
+        <header>
+          <img src="img/zclinico.svg" alt="" width="52" height="52">
+          <div class="titulos"><span class="de">ZClínico</span><h3>Registo Clínico</h3></div>
+          <span class="estado">Disponível</span>
+        </header>
+        <p>Um menu para escrever menos no SClínico: textos rápidos, códigos ICPC-2, textos da gravidez e os dados do utente prontos a colar.</p>
+        <h4>Como se usa</h4>
+        <ol class="passos">
+          <li>No Registo Clínico do utente, clique no campo onde quer escrever.</li>
+          <li>Com o MGF+ aberto, carregue com o botão do meio do rato. Num portátil sem botão do meio: Ctrl + botão direito.</li>
+          <li>Escolha «Textos rápidos», escreva a abreviatura (por exemplo «hta.s») e carregue em Enter. O texto aparece no SClínico.</li>
+          <li>No mesmo menu pode procurar um código ICPC-2, escrever os textos da gravidez, copiar os dados do utente ou abrir uma página da internet.</li>
+          <li>Confira o que ficou escrito antes de gravar.</li>
+        </ol>
+        <div class="a-saber">
+          <p>Para mudar os textos ou fazer os seus, clique em «Textos» no leque do ZClínico.</p>
+          <p>Os textos da gravidez usam as datas guardadas para essa utente em «Gravidez». Sem datas guardadas, o ZClínico avisa.</p>
+          <p>No registo de resultados de MCDT, o mesmo menu mostra os perfis de exames: escolha um, ponha a data e escreva depois os valores.</p>
+        </div>
+      </div>
+
+      <div class="sub" id="baixa-em-papel">
+        <header>
+          <img src="img/zclinico.svg" alt="" width="52" height="52">
+          <div class="titulos"><span class="de">ZClínico</span><h3>Baixa em papel</h3></div>
+          <span class="estado">Disponível</span>
+        </header>
+        <p>Preenche o Certificado de Incapacidade Temporária em papel (Mod. 141.10), para quando não se consegue passar a baixa no computador. Também serve para a assistência a familiares.</p>
+        <h4>Como se usa</h4>
+        <ol class="passos">
+          <li>Com o Registo Clínico do utente aberto, clique em «Baixa em papel» no leque do ZClínico e carregue em «Ler do SClínico». Também pode escrever os dados à mão.</li>
+          <li>Na primeira vez, escreva o seu nome e o número da cédula. Ficam guardados.</li>
+          <li>Escolha o motivo, a data de início e os dias. A data do fim aparece logo.</li>
+          <li>Carregue em «Fazer o papel (PDF)». Confira, imprima e assine.</li>
+        </ol>
+        <div class="a-saber">
+          <p>Se faltar alguma coisa, o ZClínico diz o quê antes de fazer o papel.</p>
+        </div>
+      </div>
+
+      <div class="sub" id="atalhos">
+        <header>
+          <img src="img/zclinico.svg" alt="" width="52" height="52">
+          <div class="titulos"><span class="de">ZClínico</span><h3>Atalhos</h3></div>
+          <span class="estado">Disponível</span>
+        </header>
+        <p>Teclas para o SClínico, por exemplo Ctrl+S para guardar ou Ctrl+1 para ir para o S. Vêm desligadas.</p>
+        <h4>Como se usa</h4>
+        <ol class="passos">
+          <li>No leque do ZClínico, clique em «Atalhos» e marque «Usar teclas de atalho no SClínico».</li>
+          <li>Para mudar uma tecla, clique nela e carregue na tecla nova.</li>
+        </ol>
+        <div class="a-saber">
+          <p>Quem já usa o ClinicoMais pode trazer os seus textos, teclas e ligações em «Trazer do ClinicoMais…».</p>
+          <p>Também pode pedir que a agenda do SClínico se atualize sozinha, de minuto a minuto. Só o faz com a agenda à vista e o rato e o teclado parados.</p>
         </div>
       </div>
     </section>
@@ -535,7 +594,7 @@
         <div class="balao" id="b-ideasy" popover><strong>IDEasy</strong>O IDE da unidade e de cada médico e enfermeiro, e a lista dos utentes que não cumprem.</div></li>
     <li><a class="ir" href="#zclinico"><img src="img/zclinico.svg" alt="" width="34" height="34"><span class="nome">ZClínico</span></a>
         <button class="ajuda" type="button" popovertarget="b-zclinico" aria-label="O que faz o ZClínico">?</button>
-        <div class="balao" id="b-zclinico" popover><strong>ZClínico</strong>Ferramentas para o SClínico: as datas das consultas de saúde infantil e da gravidez, e os perfis de exames, pedidos de uma só vez.</div></li>
+        <div class="balao" id="b-zclinico" popover><strong>ZClínico</strong>Ferramentas para o SClínico: as datas das consultas de saúde infantil e da gravidez, os perfis de exames, os textos rápidos e a baixa em papel.</div></li>
     <li><a class="ir" href="#docpilot"><img src="img/docpilot.svg" alt="" width="34" height="34"><span class="nome">DocPilot</span></a>
         <button class="ajuda" type="button" popovertarget="b-docpilot" aria-label="O que faz o DocPilot">?</button>
         <div class="balao" id="b-docpilot" popover><strong>DocPilot</strong>Procura dentro de um processo clínico em PDF.</div></li>
