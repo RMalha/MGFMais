@@ -174,12 +174,16 @@
    ]
   },
   "AjudantePEM": {
-   "versao": "1.0.17",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-1.0.17/AjudantePEM-1.0.17.zip",
-   "tamanho": 31405806,
-   "sha256": "bf9d16e6b7cd0662953911531e21ae73cac47c5130f8ff43f6610626a37c8027",
-   "novidades": "A medicação crónica aparece a verde e já com visto. «Renovar a medicação crónica» calcula as caixas que faltam para 6 meses ou 1 ano e passa-as para a receita, que continua a ser emitida por si. «Reenviar» dá ordem à PEM para voltar a mandar a receita ao utente, por SMS ou e-mail. Confirma melhor que o utente é o mesmo. Na primeira vez, explica o que vai fazer antes de ler a PEM.",
+   "versao": "1.0.18",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-1.0.18/AjudantePEM-1.0.18.zip",
+   "tamanho": 31407058,
+   "sha256": "2936cf71831bc61814c938f526354c5b2f877cd1b5c609fc2cef4219e3b37849",
+   "novidades": "«Reenviar» já encontra o telemóvel e o e-mail do utente: antes dizia que a PEM não os tinha, mesmo quando lá estavam. Antes de enviar, pede para confirmar os contactos com o utente. Se a PEM mostrar dois telemóveis diferentes para o mesmo utente, avisa e não usa nenhum.",
    "historico": [
+    [
+     "1.0.18",
+     "«Reenviar» já encontra o telemóvel e o e-mail do utente: antes dizia que a PEM não os tinha, mesmo quando lá estavam. Antes de enviar, pede para confirmar os contactos com o utente. Se a PEM mostrar dois telemóveis diferentes para o mesmo utente, avisa e não usa nenhum."
+    ],
     [
      "1.0.17",
      "A medicação crónica aparece a verde e já com visto. «Renovar a medicação crónica» calcula as caixas que faltam para 6 meses ou 1 ano e passa-as para a receita, que continua a ser emitida por si. «Reenviar» dá ordem à PEM para voltar a mandar a receita ao utente, por SMS ou e-mail. Confirma melhor que o utente é o mesmo. Na primeira vez, explica o que vai fazer antes de ler a PEM."
@@ -223,10 +227,6 @@
     [
      "1.0.7",
      "Modo escuro."
-    ],
-    [
-     "1.0.6",
-     "Aspeto igual às outras ferramentas."
     ]
    ]
   },
@@ -402,12 +402,16 @@
    ]
   },
   "PEMPal": {
-   "versao": "1.0.5",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PEMPal-1.0.5/PEMPal-1.0.5.zip",
-   "tamanho": 31448576,
-   "sha256": "cd482ef336e6ec0c32579d41e17afa834cb6904e4a32b5a1a0589a318a0998af",
-   "novidades": "A medicação crónica aparece a verde e já com visto. «Renovar a medicação crónica» calcula as caixas que faltam para 6 meses ou 1 ano e passa-as para a receita, que continua a ser emitida por si. «Reenviar» dá ordem à PEM para voltar a mandar a receita ao utente, por SMS ou e-mail. Confirma melhor que o utente é o mesmo. Na primeira vez, explica o que vai fazer antes de ler a PEM.",
+   "versao": "1.0.6",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PEMPal-1.0.6/PEMPal-1.0.6.zip",
+   "tamanho": 31450672,
+   "sha256": "72dbd685dcf778b262eccbdece7ebfe8f4540f56f6aec8b7090327f49fefaa5d",
+   "novidades": "«Reenviar» já encontra o telemóvel e o e-mail do utente: antes dizia que a PEM não os tinha, mesmo quando lá estavam. Antes de enviar, pede para confirmar os contactos com o utente. Se a PEM mostrar dois telemóveis diferentes para o mesmo utente, avisa e não usa nenhum.",
    "historico": [
+    [
+     "1.0.6",
+     "«Reenviar» já encontra o telemóvel e o e-mail do utente: antes dizia que a PEM não os tinha, mesmo quando lá estavam. Antes de enviar, pede para confirmar os contactos com o utente. Se a PEM mostrar dois telemóveis diferentes para o mesmo utente, avisa e não usa nenhum."
+    ],
     [
      "1.0.5",
      "A medicação crónica aparece a verde e já com visto. «Renovar a medicação crónica» calcula as caixas que faltam para 6 meses ou 1 ano e passa-as para a receita, que continua a ser emitida por si. «Reenviar» dá ordem à PEM para voltar a mandar a receita ao utente, por SMS ou e-mail. Confirma melhor que o utente é o mesmo. Na primeira vez, explica o que vai fazer antes de ler a PEM."
@@ -444,6 +448,6 @@
    ]
   }
  },
- "numero": 1797223934,
- "assinatura": "/EjLkpfNeqWpokW4dbO6WKqS1SCIdlhk/S5l+WvaVmuc1QtJKVJjw+XjwfFbRBDJ4yeR2kI++6Tqje+1ufuFCw=="
+ "numero": 1797242080,
+ "assinatura": "cydLPW2+dpQ73+WGrWBYYyFmNZRxVBSIffpeXd3Gb3ZIvzHdP89NZd3jc15OWObZdaahb/sBZZxlzW/8J2keCQ=="
 }
