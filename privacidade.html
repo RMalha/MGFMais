@@ -56,7 +56,7 @@
 </div>
 
 <div class="dentro prosa">
-  <p class="data">Última atualização: 13 de dezembro de 2026</p>
+  <p class="data">Última atualização: 14 de dezembro de 2026</p>
 
   <h2>Quem é o responsável</h2>
   <p>O MGF+ e este site são de Rui Malha, que os faz de forma independente. Para qualquer assunto de privacidade, use o <a href="contacto.html">contacto</a>.</p>
@@ -86,17 +86,19 @@
   <h3>PEMPal: Ajudante PEM</h3>
   <ul>
     <li>Trabalha na página da PEM que o médico tem aberta no Edge, dentro da sessão dele. Não sabe, não pede e não guarda a palavra-passe de ninguém.</li>
-    <li>Lê as receitas do utente que está aberto e pede as guias à PEM, só em papel. Não envia SMS nem e-mail ao utente. Não emite nem assina receitas; só anula na PEM as embalagens que faltam levantar se o médico o pedir e confirmar.</li>
+    <li>Lê as receitas do utente que está aberto e pede as guias à PEM, só em papel. Se o médico marcar «Reenviar» e confirmar, pede à PEM que volte a enviar a receita ao utente, por SMS ou e-mail. Quem envia é a PEM, e só para os contactos que já tem do utente. Esses contactos aparecem na janela para confirmar e não ficam guardados. Não emite nem assina receitas; só anula na PEM as embalagens que faltam levantar se o médico o pedir e confirmar.</li>
     <li>Na medicação crónica, só junta medicamentos à medicação habitual da PEM se o médico os escolher e confirmar; não substitui nem apaga nada. Entre a PEM e o PEMPal passam só os medicamentos, sem o nome nem o número do utente.</li>
-    <li>Para passar os dados da PEM para o programa, fica um ficheiro na pasta das Transferências durante uns segundos; o programa lê-o e apaga-o logo. Um ficheiro que tenha ficado esquecido é apagado, sem ser lido, da próxima vez que o Ajudante PEM for aberto.</li>
-    <li>A folha em PDF e a página do histórico de receitas ficam numa pasta temporária do computador e são apagadas ao fim de 12 horas, da vez seguinte em que se fizer uma folha ou um histórico. O nome dos ficheiros não tem o número do utente.</li>
+    <li>Para passar os dados da PEM para o programa, fica um ficheiro na pasta das Transferências durante uns segundos; o programa lê-o e apaga-o logo. Um ficheiro que tenha ficado esquecido é apagado, sem ser lido, antes do pedido seguinte, ao abrir ou fechar o Ajudante PEM, ou pela barra do MGF+ ao fim de 15 minutos. Se não o conseguir apagar, o programa avisa.</li>
+    <li>A folha em PDF e a página do histórico de receitas ficam numa pasta temporária do computador e são apagadas ao fim de 2 horas, se o MGF+ estiver aberto, ou da vez seguinte em que o abrir. O nome dos ficheiros não tem o número do utente.</li>
   </ul>
 
   <h3>Pop-Up Doc</h3>
   <ul>
     <li>Lê o número do utente que está aberto no SClínico e procura-o nas listas. Não guarda os utentes que foram verificados.</li>
-    <li>As listas são um ficheiro Excel com números de utente, nomes e o médico de família de cada um. O ficheiro fica na pasta que se escolheu na primeira vez que se abriu o MGF+ (o computador ou a pasta partilhada da unidade) e não sai de lá.</li>
-    <li>Quando abre, o Pop-Up Doc (e o IDEasy) vê se as listas estão em dia e se o MIM@UF está ao alcance, sem enviar dados nenhuns. Se faltar um mês e estiver na rede da unidade, entra no MIM@UF e vai buscar só o que falta. Para isso usa o utilizador e a palavra-passe de quem as atualiza. Só ficam gravados se essa pessoa marcar «Guardar», e ficam num ficheiro desse computador, na pasta «Dados» do MGF+. Por isso o MGF+ não se instala na pasta partilhada.</li>
+    <li>As listas são um ficheiro Excel com números de utente, nomes e o médico de família de cada um. O ficheiro fica na pasta que se escolheu na primeira vez que se abriu o MGF+ (o computador, a pasta partilhada da unidade ou uma pasta do OneDrive do trabalho) e o MGF+ não o envia para mais lado nenhum. No OneDrive, o ficheiro fica também na nuvem da Microsoft, na conta do trabalho, e vê-o quem tiver acesso à pasta.</li>
+    <li>Ao lado das listas fica outro ficheiro, «Internamentos evitáveis», com o número, o nome, o médico de família e a causa do internamento de cada utente. É um dado de saúde: guarde as listas só onde a unidade as pode ver.</li>
+    <li>Quando abre, o Pop-Up Doc (e o IDEasy) vê se as listas estão em dia e se o MIM@UF está ao alcance, sem enviar dados nenhuns. Se faltar um mês e estiver na rede da unidade, entra no MIM@UF e vai buscar só o que falta. Para isso usa o utilizador e a palavra-passe de quem as atualiza. Só ficam gravados se essa pessoa marcar «Guardar», e ficam num ficheiro desse computador, na pasta «Dados» do MGF+. A palavra-passe fica encriptada: só a mesma conta do Windows a consegue abrir. Pode apagá-la quando quiser em «Esquecer». Por isso o MGF+ não se instala na pasta partilhada.</li>
+    <li>Para ir buscar as listas, abre o Edge às escondidas. As páginas que ele guarda apagam-se quando acaba. Se a atualização ficar a meio, o que já veio fica ao lado das listas para continuar depois; ao fim de 3 dias apaga-se, da vez seguinte em que abrir a ferramenta.</li>
     <li>O «Registo das listas», que serve para pedir ajuda, não tem dados de utentes.</li>
   </ul>
 
@@ -108,8 +110,9 @@
     <li>O papel com as datas para a grávida (PDF) fica numa pasta temporária do computador e é substituído da vez seguinte em que se fizer outro. Não tem o nome nem o número de utente.</li>
     <li>Pedir exames: os perfis (nomes e listas de exames) ficam num ficheiro desse computador, na pasta «Dados» do MGF+. Não têm dados de utentes. O ZClínico escreve os exames no pedido de MCDT que estiver aberto no SClínico e não lê nada do utente.</li>
     <li>Textos, teclas e ligações: ficam num ficheiro desse computador, na pasta «Dados» do MGF+. Não escreva neles dados de utentes.</li>
-    <li>Copiar dados do utente e baixa em papel: só quando o pede, o ZClínico lê no SClínico o nome, a data de nascimento, o número da Segurança Social, o número do processo ou a lista de problemas. O que se copia fica pronto a colar, como em qualquer «Copiar».</li>
-    <li>O papel da baixa (PDF) tem o nome e o número da Segurança Social do utente. Fica numa pasta temporária do computador e é apagado quando se faz outro. O nome e a cédula do médico ficam guardados nesse computador.</li>
+    <li>Antes de escrever um texto, o ZClínico confirma no ecrã que o utente ainda é o mesmo. Não guarda essa imagem.</li>
+    <li>Copiar dados do utente e baixa em papel: só quando o pede, o ZClínico lê no SClínico o nome, a data de nascimento, o número da Segurança Social, o número do processo ou a lista de problemas. O que fica pronto a colar não entra no histórico do Windows (tecla Windows + V) nem na nuvem. Mas, se esse histórico estiver ligado no computador, o que o ZClínico lê no SClínico para isso pode lá ficar.</li>
+    <li>O papel da baixa (PDF) tem o nome e o número da Segurança Social do utente. Fica numa pasta temporária do computador e é apagado ao fim de 2 horas, ou da vez seguinte em que abrir o MGF+. O nome e a cédula do médico ficam guardados nesse computador.</li>
     <li>As teclas de atalho: o ZClínico só dá pelas combinações que estão em «Atalhos». Não lê nem guarda o que se escreve.</li>
     <li>O que se ensina (onde estão no ecrã os campos do SClínico, com uma fotografia pequena do rótulo de cada um) fica também na pasta da unidade, para os colegas. Não tem dados de utentes.</li>
   </ul>
@@ -118,17 +121,30 @@
   <ul>
     <li>Não pede nem guarda dados de utentes. Os scores fazem as contas no computador; o nome e a data da folha de exercícios escrevem-se à mão.</li>
     <li>No primeiro folheto que pedir, descarrega o Guia Prático de Saúde do site da APMGF (apmgf.pt). Depois, ao abrir, pergunta a esse site se o Guia mudou, para avisar de uma edição nova. Estes pedidos não levam dados nenhuns; como em qualquer visita a um site, a APMGF vê o endereço de internet (IP) do computador.</li>
-    <li>Os botões do FRAX e do SCORE2 abrem no navegador o site que faz a conta (fraxplus.org e u-prevent.com); o que lá escrever fica com esse site.</li>
+    <li>Os botões do FRAX, do SCORE2 e do STOP-Bang abrem no navegador o site que faz a conta (fraxplus.org, u-prevent.com e stopbang.ca); o que lá escrever fica com esse site. As perguntas do STOP-Bang em português abrem no site da revista onde foram publicadas (tandfonline.com).</li>
     <li>Exames: o sítio escrito em «Perto de» procura-se no computador, na lista que vem com o programa, e não sai dele. Uma vez por semana o programa descarrega a lista nova dos locais convencionados dos sites da ACSS e do SNS (acss.min-saude.pt e sdm.min-saude.pt), sem levar dados nenhuns. A folha para o utente fica na pasta «Dados» do MGF+ e é substituída da vez seguinte; não tem nome nem número de utente.</li>
     <li>O mapa dos exames abre no navegador e vai buscar os desenhos do mapa à Esri; «Como lá chegar» abre o Google Maps com a morada do local (não a do utente). Como em qualquer visita a um site, esses sites veem o endereço de internet (IP) do computador.</li>
   </ul>
 
   <h3>DocPilot</h3>
   <ul>
-    <li>Os processos ficam guardados encriptados, na pasta da unidade (ou, se não houver, na pasta «Dados» do MGF+), até alguém os apagar. Só os abre quem tem uma palavra-passe da equipa; cada médico tem a sua.</li>
-    <li>Fica um registo, também encriptado, de quem entrou e de que processos abriu, guardou ou apagou, e quando.</li>
+    <li>Os processos ficam guardados encriptados, na pasta da unidade (ou, se não houver, na pasta «Dados» do MGF+), até alguém os apagar. Se a equipa o escolher, ficam antes numa pasta do OneDrive do trabalho, e por isso também na nuvem da Microsoft, sempre encriptados. Só os abrem os médicos e enfermeiros da equipa, cada um com a sua palavra-passe. Ao fim de 10 minutos sem uso, o DocPilot fecha os processos e volta a pedi-la.</li>
+    <li>O texto das atas e dos documentos que a unidade mandar ler fica na mesma pasta, mas sem encriptação, para toda a unidade poder procurar. Antes da primeira leitura, o DocPilot pergunta. Não escolha uma pasta com dados de utentes.</li>
+    <li>Nada se apaga sozinho. A equipa pode apagar de uma vez os processos que ninguém abre há 12 meses.</li>
+    <li>Quem sai da equipa deixa de entrar no DocPilot. Mas, se guardou uma cópia dos ficheiros ou ainda abre a pasta, pode conseguir ler os processos: peça à informática que lhe tire o acesso.</li>
+    <li>Fica um registo, também encriptado, de quem entrou e de que processos abriu, guardou ou apagou, e quando. Em cada computador ficam os nomes de quem está na equipa e a data da última entrada, para avisar se a equipa mudar.</li>
     <li>«Ler do SClínico» lê o processo que está aberto no Proc. Cli, dentro do próprio Edge, só nas páginas do processo clínico. Não escreve nada no SClínico.</li>
-    <li>A procura faz-se no computador. Nada sai dele.</li>
+    <li>«Juntar do RSE…» lê o Mapa do RSE e os processos dos sítios que escolher. Só lê. O que lê fica guardado com o processo, encriptado. No Edge normal, a resposta passa por um ficheiro nas Transferências, que o programa apaga logo a seguir. Se ficar algum esquecido, apaga-se ao abrir ou ao fechar o DocPilot, ou pela barra do MGF+.</li>
+    <li>A procura faz-se no computador.</li>
+  </ul>
+
+  <h3>CV+</h3>
+  <ul>
+    <li>Só vai ao MIM@UF quando o pede. Lê as listas, as consultas, os problemas de saúde, os domicílios e as receitas da unidade, faz as contas no computador e apaga os ficheiros que descarregou.</li>
+    <li>Guarda só contagens, sem nomes nem números de utentes, na pasta «Dados» do MGF+. São de todos os médicos da unidade, com o nome de cada um: quantas consultas fez, por exemplo, ou que medicamentos mais receita.</li>
+    <li>O currículo fica onde o guardar (o programa sugere a pasta «CV+», nos Documentos), até o apagar. Nos quadros pode haver grupos com um ou dois utentes: veja-os antes de o entregar.</li>
+    <li>Os certificados são lidos no próprio computador e não são enviados para lado nenhum.</li>
+    <li>No Volume II, o programa tapa o número do cartão de cidadão, o NIF e a data de nascimento que encontrar. Pode falhar algum, e não tapa telefones, moradas nem e-mails: veja as páginas antes de o entregar.</li>
   </ul>
 
   <h2>A sua parte</h2>
