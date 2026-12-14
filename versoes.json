@@ -288,12 +288,16 @@
    ]
   },
   "ZClinico": {
-   "versao": "1.0.27",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-1.0.27/ZClinico-1.0.27.zip",
-   "tamanho": 25245764,
-   "sha256": "f97a91fd0ff5d029cf7ffe1aa0a76f52a409574ff0c6a441815f91f0f9bc4853",
-   "novidades": "Na primeira vez, mostra os primeiros passos: atalho, exames, gravidez e textos rápidos. Antes de escrever um texto, confirma que o utente ainda é o mesmo. Pára de pedir exames se mudar de janela a meio. Apaga sozinho o papel da baixa ao fim de 2 horas. Corrige o registo das grávidas que só tinham a data do parto corrigida.",
+   "versao": "1.0.28",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-1.0.28/ZClinico-1.0.28.zip",
+   "tamanho": 25248759,
+   "sha256": "d3ae3a2ee9b7baf79cefbe3e4af2abb7897c7b17dae22b00876a19a42a69a804",
+   "novidades": "Num computador mais lento, já não diz logo que o pedido de MCDT não está à vista: procura-o durante 3 segundos. Se estiver aberto o registo de resultados em vez do pedido, avisa e não escreve nada. Um toque no Esc pára sempre o pedido de exames, mesmo enquanto o procura.",
    "historico": [
+    [
+     "1.0.28",
+     "Num computador mais lento, já não diz logo que o pedido de MCDT não está à vista: procura-o durante 3 segundos. Se estiver aberto o registo de resultados em vez do pedido, avisa e não escreve nada. Um toque no Esc pára sempre o pedido de exames, mesmo enquanto o procura."
+    ],
     [
      "1.0.27",
      "Na primeira vez, mostra os primeiros passos: atalho, exames, gravidez e textos rápidos. Antes de escrever um texto, confirma que o utente ainda é o mesmo. Pára de pedir exames se mudar de janela a meio. Apaga sozinho o papel da baixa ao fim de 2 horas. Corrige o registo das grávidas que só tinham a data do parto corrigida."
@@ -337,10 +341,6 @@
     [
      "1.0.17",
      "Noutras ULS a janela do SClínico pode ter outro nome ou estar dentro do Edge (como na ULS Região de Aveiro). O ZClínico passa a reconhecer o SClínico aberto no Edge (também com o botão do meio) e, se mesmo assim não o encontrar, pede para clicar uma vez na janela; fica a saber para as outras vezes."
-    ],
-    [
-     "1.0.16",
-     "Passa a chamar-se só ZClínico também nas pastas; os dados vêm atrás sozinhos. As janelas de escolher uma pasta ou um ficheiro já não ficam tapadas pela barra do MGF+."
     ]
    ]
   },
@@ -448,6 +448,6 @@
    ]
   }
  },
- "numero": 1797250116,
- "assinatura": "ujymPC90oxpamplEXRh6lF+H+8i2+yZsnq3q0Yv7RLLQ70rqsVdY9rX0Lq2B6NjYX8a7Am5lyvTGDRdlc5yaAw=="
+ "numero": 1797268018,
+ "assinatura": "QRHYKaXKfKwJawASPkgjlcWjZ5AHLO5BFDZ+5hUtpIpk/sTfQ4cYfR31yn6trqVfDG4xTso3KHrvDIo8Mm+yAA=="
 }
