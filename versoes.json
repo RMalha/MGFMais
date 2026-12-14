@@ -3,12 +3,16 @@
  "atualizado": "2026-12-14",
  "ferramentas": {
   "MGF+": {
-   "versao": "1.0.29",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.29/MGFMais-1.0.29.zip",
-   "tamanho": 16697293,
-   "sha256": "b91eae540078d9e7c5b3995b21daa16990b04aeac90cdd62f9e8e27fcf431a96",
-   "novidades": "Há uma ferramenta nova: o CV+, para escrever o currículo do internato. Depois de atualizar, mostra o que mudou em cada ferramenta. No «?» de quatro ferramentas há um botão para ver o passo a passo. Só aceita versões novas assinadas pelo autor. As listas do MIM@UF podem ficar no OneDrive do trabalho. Apaga sozinho os ficheiros temporários com dados de utentes.",
+   "versao": "1.0.30",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.30/MGFMais-1.0.30.zip",
+   "tamanho": 16698136,
+   "sha256": "b5bd5d30c41e421252d40fd02e812fdc51497b857222252b069d658c9e750962",
+   "novidades": "A atualização do MGF+ já não fica presa quando uma barra antiga ficou aberta às escondidas. Se a atualização falhar a meio, volta a versão que tinha.",
    "historico": [
+    [
+     "1.0.30",
+     "A atualização do MGF+ já não fica presa quando uma barra antiga ficou aberta às escondidas. Se a atualização falhar a meio, volta a versão que tinha."
+    ],
     [
      "1.0.29",
      "Há uma ferramenta nova: o CV+, para escrever o currículo do internato. Depois de atualizar, mostra o que mudou em cada ferramenta. No «?» de quatro ferramentas há um botão para ver o passo a passo. Só aceita versões novas assinadas pelo autor. As listas do MIM@UF podem ficar no OneDrive do trabalho. Apaga sozinho os ficheiros temporários com dados de utentes."
@@ -52,10 +56,6 @@
     [
      "1.0.19",
      "O ZClínico passa a chamar-se só ZClínico também nas pastas (muda sozinho ao atualizar, com os dados). As janelas de escolher uma pasta ou um ficheiro já não ficam tapadas pela barra do MGF+."
-    ],
-    [
-     "1.0.18",
-     "Janela «Ferramentas» mais curta (só o nome e a versão de cada uma). Ajuda do DocPilot com as três secções novas."
     ]
    ]
   },
@@ -64,11 +64,11 @@
    "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.24/IDEasy-1.0.24.zip",
    "tamanho": 43837746,
    "sha256": "6257e7310055642f4c54752407fceb29e36d55947f5a127175c4d5de48236f20",
-   "novidades": "Conta os internamentos evitáveis no IDE e mostra quem são os utentes, com a causa. A lista de incumpridores pode sair por número de falhas. Se a atualização das listas for interrompida, continua de onde ficou. Na primeira vez, mostra os primeiros passos. Pergunta se um colega já tem as listas, para não as ir buscar outra vez. A palavra-passe do MIM@UF fica encriptada.",
+   "novidades": "Conta os internamentos evitáveis no IDE. O Excel e o PDF dizem quem são os utentes, com a causa. A lista de incumpridores pode sair por número de falhas. Se a atualização das listas for interrompida, continua de onde ficou. Na primeira vez, mostra os primeiros passos. Pergunta se um colega já tem as listas, para não as ir buscar outra vez. A palavra-passe do MIM@UF fica encriptada.",
    "historico": [
     [
      "1.0.24",
-     "Conta os internamentos evitáveis no IDE e mostra quem são os utentes, com a causa. A lista de incumpridores pode sair por número de falhas. Se a atualização das listas for interrompida, continua de onde ficou. Na primeira vez, mostra os primeiros passos. Pergunta se um colega já tem as listas, para não as ir buscar outra vez. A palavra-passe do MIM@UF fica encriptada."
+     "Conta os internamentos evitáveis no IDE. O Excel e o PDF dizem quem são os utentes, com a causa. A lista de incumpridores pode sair por número de falhas. Se a atualização das listas for interrompida, continua de onde ficou. Na primeira vez, mostra os primeiros passos. Pergunta se um colega já tem as listas, para não as ir buscar outra vez. A palavra-passe do MIM@UF fica encriptada."
     ],
     [
      "1.0.23",
@@ -444,6 +444,6 @@
    ]
   }
  },
- "numero": 1797216596,
- "assinatura": "HSCcu6750NPppRIKNkQ5gZ9W90LMbaQ6JwgTVPvn7oaZCqbgtUEabYbCMimDym7UCni05pDO/FpI3V9z57WYCA=="
+ "numero": 1797220422,
+ "assinatura": "15rTpgAB/YvphJD73U92M7veQkrnihZJI7hqTTOPuR8K3RnxElBaEV1kMuhb7lGVKreCRkHugn5Z5s2ESVEWCQ=="
 }
