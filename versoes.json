@@ -231,12 +231,16 @@
    ]
   },
   "DocPilot": {
-   "versao": "1.0.28",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.28/DocPilot-1.0.28.zip",
-   "tamanho": 34743541,
-   "sha256": "f97b5d0b98cdb21b1c205d33de4ee56c5936e8a14287cdbd3ae63e6ef5a049a7",
-   "novidades": "«Juntar do RSE…» junta ao processo o que o utente tem nos hospitais e noutras ULS. Os enfermeiros da equipa também podem entrar, com a sua palavra-passe. Em «Equipa…», pode escolher guardar os processos no OneDrive do trabalho. Na primeira vez, mostra os primeiros passos. Pergunta se um colega já usa o DocPilot, para ficarem na mesma equipa. Fecha-se sozinho ao fim de 10 minutos sem uso.",
+   "versao": "1.0.29",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.29/DocPilot-1.0.29.zip",
+   "tamanho": 34754592,
+   "sha256": "3a69e74e8020939ecb0fcbd2ae0b3044d209af1722ba99035d9aa3ac2489df64",
+   "novidades": "«Ler do SClínico» e «Juntar do RSE…» funcionam mesmo com as páginas em separadores diferentes do Edge. Se o processo clínico estiver num separador de trás, pergunta primeiro se é esse o utente. Dos centros de saúde de outras ULS traz também as análises. Se um hospital disser que o utente não existe lá, passa logo ao seguinte.",
    "historico": [
+    [
+     "1.0.29",
+     "«Ler do SClínico» e «Juntar do RSE…» funcionam mesmo com as páginas em separadores diferentes do Edge. Se o processo clínico estiver num separador de trás, pergunta primeiro se é esse o utente. Dos centros de saúde de outras ULS traz também as análises. Se um hospital disser que o utente não existe lá, passa logo ao seguinte."
+    ],
     [
      "1.0.28",
      "«Juntar do RSE…» junta ao processo o que o utente tem nos hospitais e noutras ULS. Os enfermeiros da equipa também podem entrar, com a sua palavra-passe. Em «Equipa…», pode escolher guardar os processos no OneDrive do trabalho. Na primeira vez, mostra os primeiros passos. Pergunta se um colega já usa o DocPilot, para ficarem na mesma equipa. Fecha-se sozinho ao fim de 10 minutos sem uso."
@@ -280,10 +284,6 @@
     [
      "1.0.18",
      "Atas: antes de contar as presenças, o DocPilot abre uma ata e pede que lhe mostre onde estão a lista dos convocados e a dos ausentes (atas de outros modelos ensinam-se também). Processos clínicos: separador novo «Análises e exames», com os valores das análises tirados das consultas, um gráfico de cada uma ao longo dos anos (por exemplo a HbA1c) e os exames com resultado."
-    ],
-    [
-     "1.0.17",
-     "Atas e Gestão documental: botão «Parar» e escolher outra pasta a meio da leitura; mostra a página em que vai; um ficheiro em que a leitura encravou não se volta a tentar. As janelas de escolher uma pasta ou um ficheiro já não ficam tapadas pela barra do MGF+."
     ]
    ]
   },
@@ -444,6 +444,6 @@
    ]
   }
  },
- "numero": 1797220422,
- "assinatura": "15rTpgAB/YvphJD73U92M7veQkrnihZJI7hqTTOPuR8K3RnxElBaEV1kMuhb7lGVKreCRkHugn5Z5s2ESVEWCQ=="
+ "numero": 1797223934,
+ "assinatura": "/EjLkpfNeqWpokW4dbO6WKqS1SCIdlhk/S5l+WvaVmuc1QtJKVJjw+XjwfFbRBDJ4yeR2kI++6Tqje+1ufuFCw=="
 }
