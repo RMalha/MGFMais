@@ -244,7 +244,7 @@ body.sem-barra { --largura-barra: 0px; }
   .topo nav li.so-computador { display: none; }
   .balao { inset: auto 1rem 5.5rem 1rem; width: auto; }
 }
-@media (max-width: 360px) {
+@media (max-width: 380px) {
   .barra .ir img { width: 30px; height: 30px; }
   .barra .ir { min-width: 44px; min-height: 44px; }
 }
@@ -256,6 +256,7 @@ body.sem-barra { --largura-barra: 0px; }
 .cor-popupdoc { --cor: #9c3d8f; }
 .cor-zclinico { --cor: #e8a701; }
 .cor-mgftools { --cor: #5b7f1c; }
+.cor-cvmais { --cor: #3f4c9a; }
 /* a página em que se está, no menu do cimo */
 .topo nav a[aria-current="page"] { background: var(--marca-claro); color: var(--marca-escuro); }
 .topo nav a[aria-current="page"]:hover { background: var(--marca-claro-2); }
