@@ -3,12 +3,16 @@
  "atualizado": "2026-12-14",
  "ferramentas": {
   "MGF+": {
-   "versao": "1.0.30",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.30/MGFMais-1.0.30.zip",
-   "tamanho": 16698136,
-   "sha256": "b5bd5d30c41e421252d40fd02e812fdc51497b857222252b069d658c9e750962",
-   "novidades": "A atualização do MGF+ já não fica presa quando uma barra antiga ficou aberta às escondidas. Se a atualização falhar a meio, volta a versão que tinha.",
+   "versao": "1.0.31",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.31/MGFMais-1.0.31.zip",
+   "tamanho": 16714094,
+   "sha256": "b37824bc56735c222e3ad6b12ae3d749c6cc3b43919673f26add1a20a83099a9",
+   "novidades": "Cada ferramenta aberta leva uma bola com um ✕ no logótipo: verde se tem janela, laranja se está a correr sem janela. Carregue no ✕ para a fechar. Se não encontra a janela de uma ferramenta, carregue nela na barra: vem para a frente. O MGF+ já não diz que uma ferramenta está aberta quando ela ainda está a abrir.",
    "historico": [
+    [
+     "1.0.31",
+     "Cada ferramenta aberta leva uma bola com um ✕ no logótipo: verde se tem janela, laranja se está a correr sem janela. Carregue no ✕ para a fechar. Se não encontra a janela de uma ferramenta, carregue nela na barra: vem para a frente. O MGF+ já não diz que uma ferramenta está aberta quando ela ainda está a abrir."
+    ],
     [
      "1.0.30",
      "A atualização do MGF+ já não fica presa quando uma barra antiga ficou aberta às escondidas. Se a atualização falhar a meio, volta a versão que tinha."
@@ -52,10 +56,6 @@
     [
      "1.0.20",
      "Os links «Créditos», «Privacidade» e «Termos» abrem também onde o mgfmais.pt está cortado (vão para mgfmais.pages.dev)."
-    ],
-    [
-     "1.0.19",
-     "O ZClínico passa a chamar-se só ZClínico também nas pastas (muda sozinho ao atualizar, com os dados). As janelas de escolher uma pasta ou um ficheiro já não ficam tapadas pela barra do MGF+."
     ]
    ]
   },
@@ -448,6 +448,6 @@
    ]
   }
  },
- "numero": 1797242080,
- "assinatura": "cydLPW2+dpQ73+WGrWBYYyFmNZRxVBSIffpeXd3Gb3ZIvzHdP89NZd3jc15OWObZdaahb/sBZZxlzW/8J2keCQ=="
+ "numero": 1797250116,
+ "assinatura": "ujymPC90oxpamplEXRh6lF+H+8i2+yZsnq3q0Yv7RLLQ70rqsVdY9rX0Lq2B6NjYX8a7Am5lyvTGDRdlc5yaAw=="
 }
