@@ -65,6 +65,7 @@
 .principios { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1.8rem 2.5rem; margin-top: 2rem; }
 .principios h3 { font-size: 1.25rem; font-weight: 800; }
 .principios p { margin-top: .4rem; color: var(--suave); }
+.principios + p { margin-top: 2.2rem; }
 
 @media (max-width: 700px) {
   .ficha .opcional { display: none; }
