@@ -288,12 +288,16 @@
    ]
   },
   "ZClinico": {
-   "versao": "1.0.32",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-1.0.32/ZClinico-1.0.32.zip",
-   "tamanho": 25291877,
-   "sha256": "4cd28a2b9408acacdaaf5333a99bdf74c1bbb46c80312ee8627ba711ddde69d1",
-   "novidades": "Pedir exames: perfil novo «Demência (norma DGS)», com as análises e a TAC da Norma 053/2011 da DGS. O hemograma, o ácido fólico e a glicose passam a ir pelo código, que é mais rápido.",
+   "versao": "1.0.33",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-1.0.33/ZClinico-1.0.33.zip",
+   "tamanho": 25297858,
+   "sha256": "79d48a6ae1ee50786f3b1ab9b94801e8f099450a816472f9bdfd894e21043777",
+   "novidades": "O botão do meio já não fica preso na Gravidez: no Registo Clínico volta a abrir o menu de sempre, mesmo depois de ter usado a Saúde Materna. Se o ZClínico achar que está na Saúde Materna sem estar, escolha «Não estou na Saúde Materna». As abreviaturas podem ter «/» (por exemplo «r/»). O PIN da PEM aceita letras e até 16 caracteres, e avisa se o Caps Lock estiver ligado.",
    "historico": [
+    [
+     "1.0.33",
+     "O botão do meio já não fica preso na Gravidez: no Registo Clínico volta a abrir o menu de sempre, mesmo depois de ter usado a Saúde Materna. Se o ZClínico achar que está na Saúde Materna sem estar, escolha «Não estou na Saúde Materna». As abreviaturas podem ter «/» (por exemplo «r/»). O PIN da PEM aceita letras e até 16 caracteres, e avisa se o Caps Lock estiver ligado."
+    ],
     [
      "1.0.32",
      "Pedir exames: perfil novo «Demência (norma DGS)», com as análises e a TAC da Norma 053/2011 da DGS. O hemograma, o ácido fólico e a glicose passam a ir pelo código, que é mais rápido."
@@ -337,10 +341,6 @@
     [
      "1.0.22",
      "Quadradinhos de visto maiores e mais fáceis de ver."
-    ],
-    [
-     "1.0.21",
-     "A roda do rato já não troca exames nos perfis. Gravidez: pergunta de quem são as datas antes de as guardar."
     ]
    ]
   },
@@ -452,6 +452,6 @@
    ]
   }
  },
- "numero": 1797382850,
- "assinatura": "3Bln/4m7T4jzaE3hKae/m9rrM73qw0ZT+JGgr5c/X6eLVLsALDxHeuJfTTVtv+m6pvD1hQ2+Q++IzW8QmrDfCA=="
+ "numero": 1797431431,
+ "assinatura": "cE85IHw50g3VCd6p+R00PSXvngij2EwEWvbhempuJJKwL74yYnAjiyxypY2xgQ+CutCQuLhS/Po+FVcn0JqKCQ=="
 }
