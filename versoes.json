@@ -1,14 +1,22 @@
 {
  "formato": 1,
- "atualizado": "2026-12-14",
+ "atualizado": "2026-12-16",
  "ferramentas": {
   "MGF+": {
-   "versao": "1.0.31",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.31/MGFMais-1.0.31.zip",
-   "tamanho": 16714094,
-   "sha256": "b37824bc56735c222e3ad6b12ae3d749c6cc3b43919673f26add1a20a83099a9",
-   "novidades": "Cada ferramenta aberta leva uma bola com um ✕ no logótipo: verde se tem janela, laranja se está a correr sem janela. Carregue no ✕ para a fechar. Se não encontra a janela de uma ferramenta, carregue nela na barra: vem para a frente. O MGF+ já não diz que uma ferramenta está aberta quando ela ainda está a abrir.",
+   "versao": "1.0.33",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.33/MGFMais-1.0.33.zip",
+   "tamanho": 16724387,
+   "sha256": "ca30f0cb5b7f07f2d0a5bdf6e8be280e098146179a18e852cc86caee6b6038e8",
+   "novidades": "Se o Windows bloquear um ficheiro ao descompactar o MGF+, o MGF+ já abre na mesma e repõe sozinho o que faltou.",
    "historico": [
+    [
+     "1.0.33",
+     "Se o Windows bloquear um ficheiro ao descompactar o MGF+, o MGF+ já abre na mesma e repõe sozinho o que faltou."
+    ],
+    [
+     "1.0.32",
+     "Em algumas redes de hospital a barra não conseguia ver se havia versões novas («certificado do site»). Agora consegue, e só aceita a lista de versões assinada pelo autor."
+    ],
     [
      "1.0.31",
      "Cada ferramenta aberta leva uma bola com um ✕ no logótipo: verde se tem janela, laranja se está a correr sem janela. Carregue no ✕ para a fechar. Se não encontra a janela de uma ferramenta, carregue nela na barra: vem para a frente. O MGF+ já não diz que uma ferramenta está aberta quando ela ainda está a abrir."
@@ -48,24 +56,20 @@
     [
      "1.0.22",
      "Se o site do PEMPal não abrir (endereço cortado ou sem internet), a barra abre uma cópia guardada no computador. O programa MGF+.exe passa a ser sempre o mesmo ficheiro em todas as versões, para os antivírus dos hospitais poderem passar a confiar nele."
-    ],
-    [
-     "1.0.21",
-     "A barra recolhida pode mudar de tamanho: arraste a pega por baixo dela (duplo clique volta ao tamanho normal). A ajuda do Ajudante PEM já não diz que é preciso o modo Internet Explorer."
-    ],
-    [
-     "1.0.20",
-     "Os links «Créditos», «Privacidade» e «Termos» abrem também onde o mgfmais.pt está cortado (vão para mgfmais.pages.dev)."
     ]
    ]
   },
   "IDEasy": {
-   "versao": "1.0.24",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.24/IDEasy-1.0.24.zip",
-   "tamanho": 43837746,
-   "sha256": "6257e7310055642f4c54752407fceb29e36d55947f5a127175c4d5de48236f20",
-   "novidades": "Conta os internamentos evitáveis no IDE. O Excel e o PDF dizem quem são os utentes, com a causa. A lista de incumpridores pode sair por número de falhas. Se a atualização das listas for interrompida, continua de onde ficou. Na primeira vez, mostra os primeiros passos. Pergunta se um colega já tem as listas, para não as ir buscar outra vez. A palavra-passe do MIM@UF fica encriptada.",
+   "versao": "1.0.25",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.25/IDEasy-1.0.25.zip",
+   "tamanho": 43843375,
+   "sha256": "ba81b8a0c9e241c322014f5aeed0570e75462f268517d0a7f4078e9089fc1f31",
+   "novidades": "Os relatórios do MIM@UF abrem mais depressa: o mês, a unidade e o ano vão logo no endereço, sem escolher um a um. Se não der, escolhe-os como antes.",
    "historico": [
+    [
+     "1.0.25",
+     "Os relatórios do MIM@UF abrem mais depressa: o mês, a unidade e o ano vão logo no endereço, sem escolher um a um. Se não der, escolhe-os como antes."
+    ],
     [
      "1.0.24",
      "Conta os internamentos evitáveis no IDE. O Excel e o PDF dizem quem são os utentes, com a causa. A lista de incumpridores pode sair por número de falhas. Se a atualização das listas for interrompida, continua de onde ficou. Na primeira vez, mostra os primeiros passos. Pergunta se um colega já tem as listas, para não as ir buscar outra vez. A palavra-passe do MIM@UF fica encriptada."
@@ -109,20 +113,20 @@
     [
      "1.0.14",
      "O Edge escondido que vai ao MIM@UF passa a abrir com um perfil só seu (nalguns computadores geridos pelo hospital não abria: «user data directory is already in use»)."
-    ],
-    [
-     "1.0.13",
-     "Incumpridores: escolhe primeiro a lista (todas ou uma categoria) e depois os indicadores dela, todos, um ou vários. As janelas de escolher uma pasta ou um ficheiro já não ficam tapadas pela barra do MGF+."
     ]
    ]
   },
   "PopUpDoc": {
-   "versao": "1.0.23",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.23/PopUpDoc-1.0.23.zip",
-   "tamanho": 37225765,
-   "sha256": "77e92b767418ce1864deb07ab8928f59d6f24a38f1b87f735dd0fc50b54dd1ae",
-   "novidades": "Separa os indicadores que contam para o IDE dos que não contam. Se a atualização das listas for interrompida, continua de onde ficou. Na primeira vez, mostra os primeiros passos. Pergunta se um colega já tem as listas, para não as ir buscar outra vez. A palavra-passe do MIM@UF fica encriptada.",
+   "versao": "1.0.24",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.24/PopUpDoc-1.0.24.zip",
+   "tamanho": 37231393,
+   "sha256": "1953e6d2d2a062cb4ef67ad013de5cf2b277da6602dabad7fd16225b7b9ad334",
+   "novidades": "As listas do MIM@UF abrem mais depressa: o mês, a unidade e o ano vão logo no endereço, sem escolher um a um. Se não der, escolhe-os como antes.",
    "historico": [
+    [
+     "1.0.24",
+     "As listas do MIM@UF abrem mais depressa: o mês, a unidade e o ano vão logo no endereço, sem escolher um a um. Se não der, escolhe-os como antes."
+    ],
     [
      "1.0.23",
      "Separa os indicadores que contam para o IDE dos que não contam. Se a atualização das listas for interrompida, continua de onde ficou. Na primeira vez, mostra os primeiros passos. Pergunta se um colega já tem as listas, para não as ir buscar outra vez. A palavra-passe do MIM@UF fica encriptada."
@@ -166,20 +170,20 @@
     [
      "1.0.13",
      "Noutras ULS a janela do SClínico pode ter outro nome ou estar dentro do Edge (como na ULS Região de Aveiro). O Pop-Up Doc passa a reconhecer o SClínico aberto no Edge e, se mesmo assim não o encontrar, pergunta uma vez qual é a janela; fica a saber para as outras vezes."
-    ],
-    [
-     "1.0.12",
-     "Enquanto atualiza, a janela diz o passo em que vai («A entrar no MIM@UF…», «lote 2 de 9») e, se falhar, onde parou. O registo diz também porque não começou (fora da rede, sem palavra-passe…)."
     ]
    ]
   },
   "AjudantePEM": {
-   "versao": "1.0.18",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-1.0.18/AjudantePEM-1.0.18.zip",
-   "tamanho": 31407058,
-   "sha256": "2936cf71831bc61814c938f526354c5b2f877cd1b5c609fc2cef4219e3b37849",
-   "novidades": "«Reenviar» já encontra o telemóvel e o e-mail do utente: antes dizia que a PEM não os tinha, mesmo quando lá estavam. Antes de enviar, pede para confirmar os contactos com o utente. Se a PEM mostrar dois telemóveis diferentes para o mesmo utente, avisa e não usa nenhum.",
+   "versao": "1.0.19",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-1.0.19/AjudantePEM-1.0.19.zip",
+   "tamanho": 31409018,
+   "sha256": "cd6de5c928caf3a9846d3c8fe0edcb780b852c11ef0096b0aa743b8399e4f678",
+   "novidades": "Na folha «Medicamentos por levantar», as receitas aparecem pela validade que acaba primeiro.",
    "historico": [
+    [
+     "1.0.19",
+     "Na folha «Medicamentos por levantar», as receitas aparecem pela validade que acaba primeiro."
+    ],
     [
      "1.0.18",
      "«Reenviar» já encontra o telemóvel e o e-mail do utente: antes dizia que a PEM não os tinha, mesmo quando lá estavam. Antes de enviar, pede para confirmar os contactos com o utente. Se a PEM mostrar dois telemóveis diferentes para o mesmo utente, avisa e não usa nenhum."
@@ -223,20 +227,28 @@
     [
      "1.0.8",
      "Programa refeito para não ser confundido com um vírus pelo antivírus de alguns computadores (tem agora nome, versão e origem nas Propriedades)."
-    ],
-    [
-     "1.0.7",
-     "Modo escuro."
     ]
    ]
   },
   "DocPilot": {
-   "versao": "1.0.29",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.29/DocPilot-1.0.29.zip",
-   "tamanho": 34754592,
-   "sha256": "3a69e74e8020939ecb0fcbd2ae0b3044d209af1722ba99035d9aa3ac2489df64",
-   "novidades": "«Ler do SClínico» e «Juntar do RSE…» funcionam mesmo com as páginas em separadores diferentes do Edge. Se o processo clínico estiver num separador de trás, pergunta primeiro se é esse o utente. Dos centros de saúde de outras ULS traz também as análises. Se um hospital disser que o utente não existe lá, passa logo ao seguinte.",
+   "versao": "1.0.32",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.32/DocPilot-1.0.32.zip",
+   "tamanho": 34852890,
+   "sha256": "b6596847b9aecc293d2d92ae23dfb4c3f65dd939f8b338ba434d3f8bdda1dbfc",
+   "novidades": "Novo separador «Resumo»: ao abrir um utente, mostra a medicação, os problemas ativos, onde é seguido e as próximas consultas, e diz de onde veio cada coisa. «Ler da PEM» traz a Medicação Habitual da PEM aberta; sem ela, mostra o que foi receitado nos últimos 12 meses. Nos utentes já guardados, carregue outra vez em «Ler do SClínico» para ver as receitas e os problemas. «Juntar do RSE» guarda também as consultas marcadas nos hospitais. Atas: também aprende as listas que estão numa tabela (por exemplo «Equipa | Ausências»), com um nome por linha. Tira «Dra.», «Enfª» e «Secret.» dos nomes. Lê datas mal escritas, como «07//01 / 2026». Se não houver data no início da ata, avisa em vez de usar outra data do texto. Não é preciso ter a lista dos presentes: bastam os convocados e os ausentes. As Atas já não ficam presas com uma ata muito grande ou estranha, e um ficheiro da equipa estragado já não as impede de abrir.",
    "historico": [
+    [
+     "1.0.32",
+     "Novo separador «Resumo»: ao abrir um utente, mostra a medicação, os problemas ativos, onde é seguido e as próximas consultas, e diz de onde veio cada coisa. «Ler da PEM» traz a Medicação Habitual da PEM aberta; sem ela, mostra o que foi receitado nos últimos 12 meses. Nos utentes já guardados, carregue outra vez em «Ler do SClínico» para ver as receitas e os problemas. «Juntar do RSE» guarda também as consultas marcadas nos hospitais. Atas: também aprende as listas que estão numa tabela (por exemplo «Equipa | Ausências»), com um nome por linha. Tira «Dra.», «Enfª» e «Secret.» dos nomes. Lê datas mal escritas, como «07//01 / 2026». Se não houver data no início da ata, avisa em vez de usar outra data do texto. Não é preciso ter a lista dos presentes: bastam os convocados e os ausentes. As Atas já não ficam presas com uma ata muito grande ou estranha, e um ficheiro da equipa estragado já não as impede de abrir."
+    ],
+    [
+     "1.0.31",
+     "Novo separador «Resumo»: ao abrir um utente, mostra a medicação, os problemas ativos, onde é seguido e as próximas consultas, e diz de onde veio cada coisa. «Ler da PEM» traz a Medicação Habitual da PEM aberta; sem ela, mostra o que foi receitado nos últimos 12 meses. Nos utentes já guardados, carregue outra vez em «Ler do SClínico» para ver as receitas e os problemas. «Juntar do RSE» guarda também as consultas marcadas nos hospitais. Atas: também aprende as listas que estão numa tabela (por exemplo «Equipa | Ausências»), com um nome por linha. Tira «Dra.», «Enfª» e «Secret.» dos nomes. Lê datas mal escritas, como «07//01 / 2026». Se não houver data no início da ata, avisa em vez de usar outra data do texto. Não é preciso ter a lista dos presentes: bastam os convocados e os ausentes."
+    ],
+    [
+     "1.0.30",
+     "Atas: também aprende as listas que estão numa tabela (por exemplo «Equipa | Ausências»), com um nome por linha. Tira «Dra.», «Enfª» e «Secret.» dos nomes. Lê datas mal escritas, como «07//01 / 2026». Se não houver data no início da ata, avisa em vez de usar outra data do texto. Não é preciso ter a lista dos presentes: bastam os convocados e os ausentes."
+    ],
     [
      "1.0.29",
      "«Ler do SClínico» e «Juntar do RSE…» funcionam mesmo com as páginas em separadores diferentes do Edge. Se o processo clínico estiver num separador de trás, pergunta primeiro se é esse o utente. Dos centros de saúde de outras ULS traz também as análises. Se um hospital disser que o utente não existe lá, passa logo ao seguinte."
@@ -272,28 +284,32 @@
     [
      "1.0.21",
      "Atas e Gestão documental: a pasta é a da unidade. Quem a escolhe primeiro faz logo os textos na pasta partilhada (DocPilot\\Textos) e os colegas já a encontram escolhida e lida."
-    ],
-    [
-     "1.0.20",
-     "Robô da noite: noutras ULS a janela do SClínico pode ter outro nome ou estar dentro do Edge. Passa a reconhecer o SClínico aberto no Edge e, ao ensinar, pergunta se a janela onde deixou o rato é o SClínico. O programa passa também a abrir sempre pelo mesmo ficheiro (o mesmo da barra), para os antivírus dos hospitais não o estranharem a cada atualização."
-    ],
-    [
-     "1.0.19",
-     "Robô da noite: noutras ULS a janela do SClínico pode ter outro nome ou estar dentro do Edge. Passa a reconhecer o SClínico aberto no Edge e, ao ensinar, pergunta se a janela onde deixou o rato é o SClínico."
-    ],
-    [
-     "1.0.18",
-     "Atas: antes de contar as presenças, o DocPilot abre uma ata e pede que lhe mostre onde estão a lista dos convocados e a dos ausentes (atas de outros modelos ensinam-se também). Processos clínicos: separador novo «Análises e exames», com os valores das análises tirados das consultas, um gráfico de cada uma ao longo dos anos (por exemplo a HbA1c) e os exames com resultado."
     ]
    ]
   },
   "ZClinico": {
-   "versao": "1.0.28",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-1.0.28/ZClinico-1.0.28.zip",
-   "tamanho": 25248759,
-   "sha256": "d3ae3a2ee9b7baf79cefbe3e4af2abb7897c7b17dae22b00876a19a42a69a804",
-   "novidades": "Num computador mais lento, já não diz logo que o pedido de MCDT não está à vista: procura-o durante 3 segundos. Se estiver aberto o registo de resultados em vez do pedido, avisa e não escreve nada. Um toque no Esc pára sempre o pedido de exames, mesmo enquanto o procura.",
+   "versao": "1.0.32",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-1.0.32/ZClinico-1.0.32.zip",
+   "tamanho": 25291877,
+   "sha256": "4cd28a2b9408acacdaaf5333a99bdf74c1bbb46c80312ee8627ba711ddde69d1",
+   "novidades": "Pedir exames: perfil novo «Demência (norma DGS)», com as análises e a TAC da Norma 053/2011 da DGS. O hemograma, o ácido fólico e a glicose passam a ir pelo código, que é mais rápido.",
    "historico": [
+    [
+     "1.0.32",
+     "Pedir exames: perfil novo «Demência (norma DGS)», com as análises e a TAC da Norma 053/2011 da DGS. O hemograma, o ácido fólico e a glicose passam a ir pelo código, que é mais rápido."
+    ],
+    [
+     "1.0.31",
+     "Textos rápidos escritos no próprio SClínico, como no ClinicoMais: ligue o visto em «Textos», escreva a abreviatura (por exemplo hta.s) e carregue em Espaço ou Enter. Vem desligado. Pode escrever o PIN da assinatura das receitas com Ctrl + F9. Vem desligado: ligue-o em «Atalhos». O PIN fica só na memória, no máximo 10 minutos, e esquece-se ao bloquear o ecrã ou com 3 minutos sem mexer no computador. Os modelos SOAP, os códigos ICPC-2 e «Copiar dados do utente» já não dizem que o Registo Clínico está fechado quando está aberto. Antes de escrever, o ZClínico volta a confirmar que o utente é o mesmo. Um toque no Esc pára sempre."
+    ],
+    [
+     "1.0.30",
+     "No SClínico, escreva a abreviatura de um texto rápido (por exemplo hta.s) e carregue em Espaço ou Enter: aparece o texto, como no ClinicoMais. Pode desligar em «Textos». Pode escrever o PIN da assinatura das receitas com Ctrl + F9. Vem desligado: ligue-o em «Atalhos». O PIN fica só na memória, no máximo 10 minutos, e esquece-se ao bloquear o ecrã ou com 3 minutos sem mexer no computador. Os modelos SOAP, os códigos ICPC-2 e «Copiar dados do utente» já não dizem que o Registo Clínico está fechado quando está aberto. Antes de escrever, o ZClínico volta a confirmar que o utente é o mesmo. Um toque no Esc pára sempre."
+    ],
+    [
+     "1.0.29",
+     "Os modelos SOAP, os códigos ICPC-2 e «Copiar dados do utente» já não dizem que o Registo Clínico está fechado quando está aberto: o ZClínico procura-o durante 3 segundos. Antes de escrever, volta a confirmar que o utente é o mesmo. Um toque no Esc pára sempre."
+    ],
     [
      "1.0.28",
      "Num computador mais lento, já não diz logo que o pedido de MCDT não está à vista: procura-o durante 3 segundos. Se estiver aberto o registo de resultados em vez do pedido, avisa e não escreve nada. Um toque no Esc pára sempre o pedido de exames, mesmo enquanto o procura."
@@ -325,22 +341,6 @@
     [
      "1.0.21",
      "A roda do rato já não troca exames nos perfis. Gravidez: pergunta de quem são as datas antes de as guardar."
-    ],
-    [
-     "1.0.20",
-     "Gravidez revista; nos avisos de erro aparece o contacto mgfmais@proton.me."
-    ],
-    [
-     "1.0.19",
-     "Textos mais simples e avisos mais claros."
-    ],
-    [
-     "1.0.18",
-     "Noutras ULS a janela do SClínico pode ter outro nome ou estar dentro do Edge (como na ULS Região de Aveiro). O ZClínico passa a reconhecer o SClínico aberto no Edge (também com o botão do meio) e, se mesmo assim não o encontrar, pede para clicar uma vez na janela; fica a saber para as outras vezes. O programa passa também a abrir sempre pelo mesmo ficheiro (o mesmo da barra), para os antivírus dos hospitais não o estranharem a cada atualização."
-    ],
-    [
-     "1.0.17",
-     "Noutras ULS a janela do SClínico pode ter outro nome ou estar dentro do Edge (como na ULS Região de Aveiro). O ZClínico passa a reconhecer o SClínico aberto no Edge (também com o botão do meio) e, se mesmo assim não o encontrar, pede para clicar uma vez na janela; fica a saber para as outras vezes."
     ]
    ]
   },
@@ -402,12 +402,16 @@
    ]
   },
   "PEMPal": {
-   "versao": "1.0.6",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PEMPal-1.0.6/PEMPal-1.0.6.zip",
-   "tamanho": 31450672,
-   "sha256": "72dbd685dcf778b262eccbdece7ebfe8f4540f56f6aec8b7090327f49fefaa5d",
-   "novidades": "«Reenviar» já encontra o telemóvel e o e-mail do utente: antes dizia que a PEM não os tinha, mesmo quando lá estavam. Antes de enviar, pede para confirmar os contactos com o utente. Se a PEM mostrar dois telemóveis diferentes para o mesmo utente, avisa e não usa nenhum.",
+   "versao": "1.0.7",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PEMPal-1.0.7/PEMPal-1.0.7.zip",
+   "tamanho": 31453685,
+   "sha256": "6adf70dfa262e0d3a2a8254da55000eef0704ec072e847306eee4a606a66fc17",
+   "novidades": "Na folha «Medicamentos por levantar», as receitas aparecem pela validade que acaba primeiro.",
    "historico": [
+    [
+     "1.0.7",
+     "Na folha «Medicamentos por levantar», as receitas aparecem pela validade que acaba primeiro."
+    ],
     [
      "1.0.6",
      "«Reenviar» já encontra o telemóvel e o e-mail do utente: antes dizia que a PEM não os tinha, mesmo quando lá estavam. Antes de enviar, pede para confirmar os contactos com o utente. Se a PEM mostrar dois telemóveis diferentes para o mesmo utente, avisa e não usa nenhum."
@@ -448,6 +452,6 @@
    ]
   }
  },
- "numero": 1797268018,
- "assinatura": "QRHYKaXKfKwJawASPkgjlcWjZ5AHLO5BFDZ+5hUtpIpk/sTfQ4cYfR31yn6trqVfDG4xTso3KHrvDIo8Mm+yAA=="
+ "numero": 1797382850,
+ "assinatura": "3Bln/4m7T4jzaE3hKae/m9rrM73qw0ZT+JGgr5c/X6eLVLsALDxHeuJfTTVtv+m6pvD1hQ2+Q++IzW8QmrDfCA=="
 }
