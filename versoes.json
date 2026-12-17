@@ -231,12 +231,16 @@
    ]
   },
   "DocPilot": {
-   "versao": "1.0.37",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.37/DocPilot-1.0.37.zip",
-   "tamanho": 38650516,
-   "sha256": "1ca879a620a35cd7ed43dbc6e4f0a6087dd0ed903c536a16c9221621b56a56c8",
-   "novidades": "O último peso, a TA e o IMC aparecem com a data certa. O mesmo valor repetido em menos de 30 dias conta uma vez.\nUma consulta sem data já não impede o processo de abrir: fica de fora e o DocPilot diz quantas ficaram, até voltar a ler do SClínico.\nOs avisos de erro e o registo do robô já não mostram texto das consultas.\n«Abrir» com a caixa vazia pede o n.º de utente; «Procurar» sem processo diz para abrir primeiro um utente.\nAtas: mensagens mais claras quando ainda não há atas lidas, «1 ausente» no singular e a data impossível a vermelho, junto à caixa.\nResumo: diz «Li o processo, mas não encontrei receitas» quando o processo foi lido e não tem receitas.\n«Copiar para o PEMPal» diz o que copia (a medicação não vai daqui).\nGráficos com a linha e os pontos mais grossos.",
+   "versao": "1.0.38",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.38/DocPilot-1.0.38.zip",
+   "tamanho": 38652661,
+   "sha256": "d8e27d49073a925c2222c42335e9cbcb99aead26c4d199f7a7ffc3fd830bd7d8",
+   "novidades": "Análises e exames: o gráfico ficou maior e lê-se melhor. Quando a janela é pequena, é a tabela que encolhe.\nNovo: «Ampliar o gráfico» abre o gráfico numa janela grande. Esc fecha.\nO gráfico já não corta os valores mais altos.\nOs cartões do topo mostram «▲ alto» ao lado do valor.",
    "historico": [
+    [
+     "1.0.38",
+     "Análises e exames: o gráfico ficou maior e lê-se melhor. Quando a janela é pequena, é a tabela que encolhe.\nNovo: «Ampliar o gráfico» abre o gráfico numa janela grande. Esc fecha.\nO gráfico já não corta os valores mais altos.\nOs cartões do topo mostram «▲ alto» ao lado do valor."
+    ],
     [
      "1.0.37",
      "O último peso, a TA e o IMC aparecem com a data certa. O mesmo valor repetido em menos de 30 dias conta uma vez.\nUma consulta sem data já não impede o processo de abrir: fica de fora e o DocPilot diz quantas ficaram, até voltar a ler do SClínico.\nOs avisos de erro e o registo do robô já não mostram texto das consultas.\n«Abrir» com a caixa vazia pede o n.º de utente; «Procurar» sem processo diz para abrir primeiro um utente.\nAtas: mensagens mais claras quando ainda não há atas lidas, «1 ausente» no singular e a data impossível a vermelho, junto à caixa.\nResumo: diz «Li o processo, mas não encontrei receitas» quando o processo foi lido e não tem receitas.\n«Copiar para o PEMPal» diz o que copia (a medicação não vai daqui).\nGráficos com a linha e os pontos mais grossos."
@@ -280,10 +284,6 @@
     [
      "1.0.26",
      "Nas atas, «vacinas» encontra também vacina e vacinação; as presenças só se contam quando se sabe quem faltou. Quadradinhos de visto maiores e mais fáceis de ver."
-    ],
-    [
-     "1.0.25",
-     "A roda do rato já não muda as listas de escolha sem querer."
     ]
    ]
   },
@@ -480,6 +480,6 @@
    ]
   }
  },
- "numero": 1797505097,
- "assinatura": "9F/k7t/OPmuMAxwOFqdsd4SPNzxzGCgxYgqq1uz0bPp2+lh1+PNdH6CZ5kEeJQK7QtfYDsDKIyaYcwzFO9MjCg=="
+ "numero": 1797507802,
+ "assinatura": "8mWgynqM0hnj017UgAUZ4GkrVU7kcYAZRyrRIYypQkL1prA4caTZHE5kaNndqlGQARHUY1XuvN5BSH7F5iwHAg=="
 }
