@@ -3,12 +3,16 @@
  "atualizado": "2026-12-17",
  "ferramentas": {
   "MGF+": {
-   "versao": "1.0.34",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.34/MGFMais-1.0.34.zip",
-   "tamanho": 16724614,
-   "sha256": "fb4978b8804049653e5f9d5f53e096654a7b7c29750cb3debe45e6fc2be5318d",
-   "novidades": "A ajuda do DocPilot (o «?») explica o «Ler da PEM» e os botões em âmbar.",
+   "versao": "1.0.35",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.35/MGFMais-1.0.35.zip",
+   "tamanho": 16806855,
+   "sha256": "388b1ef3aac44f6b49072f5775746cfd914e8793db54c9e9fd7d081b1dbd7432",
+   "novidades": "Na primeira vez, a pergunta da pasta da unidade diz o que fazer se não souber.\nSe a pasta do MGF+ estiver no OneDrive, a pergunta da pasta diz-o. No OneDrive pessoal, as listas não podem ficar lá.\nBarra encolhida: as explicações já não tapam os botões, e os «•••» explicam que servem para mudar o tamanho.\nDepois de instalar uma ferramenta aparece «Instalado ✓».\nOs «Primeiros passos» de todas as ferramentas abrem onde tapam menos.",
    "historico": [
+    [
+     "1.0.35",
+     "Na primeira vez, a pergunta da pasta da unidade diz o que fazer se não souber.\nSe a pasta do MGF+ estiver no OneDrive, a pergunta da pasta diz-o. No OneDrive pessoal, as listas não podem ficar lá.\nBarra encolhida: as explicações já não tapam os botões, e os «•••» explicam que servem para mudar o tamanho.\nDepois de instalar uma ferramenta aparece «Instalado ✓».\nOs «Primeiros passos» de todas as ferramentas abrem onde tapam menos."
+    ],
     [
      "1.0.34",
      "A ajuda do DocPilot (o «?») explica o «Ler da PEM» e os botões em âmbar."
@@ -52,20 +56,20 @@
     [
      "1.0.24",
      "Um só botão, «Atualizar tudo», põe o MGF+ e as ferramentas na última versão. Ajudas do «?» mais curtas."
-    ],
-    [
-     "1.0.23",
-     "No PEMPal: «Histórico de receitas», e a medicação crónica passa a poder ir também da guia para a PEM."
     ]
    ]
   },
   "IDEasy": {
-   "versao": "1.0.28",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.28/IDEasy-1.0.28.zip",
-   "tamanho": 43942658,
-   "sha256": "d99d6e7c65b30ed63a7908df56af399a0955ed2e0d2a06adfcdc8de0cc1eeee2",
-   "novidades": "Quando uma exportação do MIM@UF com dados de utentes fica presa nas Transferências, o IDEasy lembra-se dela, volta a tentar apagá-la e avisa para a apagar à mão.",
+   "versao": "1.0.29",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.29/IDEasy-1.0.29.zip",
+   "tamanho": 43945730,
+   "sha256": "246e7f415dc19ce2b6df17fa4dbddbde4103d693eedaf79415b968702442089c",
+   "novidades": "Incumpridores: explica que a ordem vale para o Excel e o PDF.\nPlano de melhoria: diz por que ordem está e o que são os «utentes em falta».\nA abstinência tabágica mostra «por 10 000 inscritos».",
    "historico": [
+    [
+     "1.0.29",
+     "Incumpridores: explica que a ordem vale para o Excel e o PDF.\nPlano de melhoria: diz por que ordem está e o que são os «utentes em falta».\nA abstinência tabágica mostra «por 10 000 inscritos»."
+    ],
     [
      "1.0.28",
      "Quando uma exportação do MIM@UF com dados de utentes fica presa nas Transferências, o IDEasy lembra-se dela, volta a tentar apagá-la e avisa para a apagar à mão."
@@ -109,20 +113,20 @@
     [
      "1.0.18",
      "O separador «Evolução» passou a chamar-se «Dois meses»; textos mais claros."
-    ],
-    [
-     "1.0.17",
-     "Textos mais simples e avisos mais claros."
     ]
    ]
   },
   "PopUpDoc": {
-   "versao": "1.0.27",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.27/PopUpDoc-1.0.27.zip",
-   "tamanho": 37330659,
-   "sha256": "9ca963d1001e4e6f3afa4d1783918d2e882d4393a306b12d54da5e43873de70a",
-   "novidades": "Quando uma exportação do MIM@UF com dados de utentes fica presa nas Transferências, o Pop-Up Doc lembra-se dela, volta a tentar apagá-la e avisa para a apagar à mão.",
+   "versao": "1.0.28",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.28/PopUpDoc-1.0.28.zip",
+   "tamanho": 37335074,
+   "sha256": "876c4ce70d83a71d36655f82fdd4e10ded9223986869e975cd04ffbb0d677833",
+   "novidades": "«Outras definições» em palavras simples, com «Abrir a pasta» das listas e o registo para pedir ajuda.\nSe as listas estiverem no OneDrive, o Pop-Up Doc diz-o.\nA janela «Que listas quer ver?» já não abre por cima dos «Primeiros passos».",
    "historico": [
+    [
+     "1.0.28",
+     "«Outras definições» em palavras simples, com «Abrir a pasta» das listas e o registo para pedir ajuda.\nSe as listas estiverem no OneDrive, o Pop-Up Doc diz-o.\nA janela «Que listas quer ver?» já não abre por cima dos «Primeiros passos»."
+    ],
     [
      "1.0.27",
      "Quando uma exportação do MIM@UF com dados de utentes fica presa nas Transferências, o Pop-Up Doc lembra-se dela, volta a tentar apagá-la e avisa para a apagar à mão."
@@ -166,20 +170,20 @@
     [
      "1.0.17",
      "Serve todas as regiões: escolhe-se a região do MIM@UF ao entrar. Se o MIM@UF não aceitar a palavra-passe, o programa pede-a outra vez."
-    ],
-    [
-     "1.0.16",
-     "Listas com o que fazer atualizadas."
     ]
    ]
   },
   "AjudantePEM": {
-   "versao": "1.0.21",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-1.0.21/AjudantePEM-1.0.21.zip",
-   "tamanho": 31424385,
-   "sha256": "d9defe1fb0926735afe1af6ed288f7055b732559c44cc654d0ca4293001c8e12",
-   "novidades": "«Da Guia para a PEM»: a guia pode ter o mesmo medicamento em duas doses (por exemplo, levotiroxina 0,05 e 0,075). A 2.ª dose só entra ao lado da 1.ª se a 1.ª tiver entrado; se a PEM já tiver outra dose desse medicamento, não junta e avisa. Quando um medicamento entra ao lado de outra dose, o fim diz «Junto ao lado de: …» a cor de laranja. Com duas doses na PEM, o aviso nomeia a que não está na guia.",
+   "versao": "1.0.22",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-1.0.22/AjudantePEM-1.0.22.zip",
+   "tamanho": 31510077,
+   "sha256": "c26ddc9615dd29a9144e0f99aa9a8f8b1abaa8b47b325007ae681db17a31ebd5",
+   "novidades": "Renovar: caixas escritas em letras («dez») ficam assinaladas a vermelho e não passam para a receita.\nDa Guia para a PEM: avisa quando junta um medicamento da mesma família de outro que já está na PEM (por exemplo, duas estatinas), e esse vem sem visto.\nEnquanto lê a PEM aparece «A ler a PEM…».\nO botão do PEMPal chama-se agora «Copiar da PEM para uma guia do PEMPal».\nLigações para o Histórico de receitas e para Atualizar medicação crónica na janela principal.\nReenviar: diz onde se corrige um contacto errado e porque é que o botão está cinzento.\nTirar o «Anular» volta a pôr o medicamento como estava.",
    "historico": [
+    [
+     "1.0.22",
+     "Renovar: caixas escritas em letras («dez») ficam assinaladas a vermelho e não passam para a receita.\nDa Guia para a PEM: avisa quando junta um medicamento da mesma família de outro que já está na PEM (por exemplo, duas estatinas), e esse vem sem visto.\nEnquanto lê a PEM aparece «A ler a PEM…».\nO botão do PEMPal chama-se agora «Copiar da PEM para uma guia do PEMPal».\nLigações para o Histórico de receitas e para Atualizar medicação crónica na janela principal.\nReenviar: diz onde se corrige um contacto errado e porque é que o botão está cinzento.\nTirar o «Anular» volta a pôr o medicamento como estava."
+    ],
     [
      "1.0.21",
      "«Da Guia para a PEM»: a guia pode ter o mesmo medicamento em duas doses (por exemplo, levotiroxina 0,05 e 0,075). A 2.ª dose só entra ao lado da 1.ª se a 1.ª tiver entrado; se a PEM já tiver outra dose desse medicamento, não junta e avisa. Quando um medicamento entra ao lado de outra dose, o fim diz «Junto ao lado de: …» a cor de laranja. Com duas doses na PEM, o aviso nomeia a que não está na guia."
@@ -223,20 +227,20 @@
     [
      "1.0.11",
      "Funciona também com a PEM no Edge normal (sem modo Internet Explorer): «Anular» e «Atualizar medicação crónica» deixam de precisar do modo Internet Explorer. O programa passa também a abrir sempre pelo mesmo ficheiro (o mesmo da barra), para os antivírus dos hospitais não o estranharem a cada atualização."
-    ],
-    [
-     "1.0.10",
-     "Funciona também com a PEM no Edge normal (sem modo Internet Explorer): «Anular» e «Atualizar medicação crónica» deixam de precisar do modo Internet Explorer."
     ]
    ]
   },
   "DocPilot": {
-   "versao": "1.0.36",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.36/DocPilot-1.0.36.zip",
-   "tamanho": 38638708,
-   "sha256": "86be658860e54426720138170700d24c143fa6425918ac540a527ee3c5f0f927",
-   "novidades": "Resumo: novo botão «Informação médica (SVI 7)…» (em teste). Preenche o impresso da Segurança Social para a avaliação da incapacidade, com as doenças da Tabela Nacional de Incapacidades e os exames que ela pede. Confira tudo antes de assinar.\nResumo: novo botão «Atestado…», para fazer o atestado de doença crónica com as doenças e a medicação que escolher.",
+   "versao": "1.0.37",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.37/DocPilot-1.0.37.zip",
+   "tamanho": 38650516,
+   "sha256": "1ca879a620a35cd7ed43dbc6e4f0a6087dd0ed903c536a16c9221621b56a56c8",
+   "novidades": "O último peso, a TA e o IMC aparecem com a data certa. O mesmo valor repetido em menos de 30 dias conta uma vez.\nUma consulta sem data já não impede o processo de abrir: fica de fora e o DocPilot diz quantas ficaram, até voltar a ler do SClínico.\nOs avisos de erro e o registo do robô já não mostram texto das consultas.\n«Abrir» com a caixa vazia pede o n.º de utente; «Procurar» sem processo diz para abrir primeiro um utente.\nAtas: mensagens mais claras quando ainda não há atas lidas, «1 ausente» no singular e a data impossível a vermelho, junto à caixa.\nResumo: diz «Li o processo, mas não encontrei receitas» quando o processo foi lido e não tem receitas.\n«Copiar para o PEMPal» diz o que copia (a medicação não vai daqui).\nGráficos com a linha e os pontos mais grossos.",
    "historico": [
+    [
+     "1.0.37",
+     "O último peso, a TA e o IMC aparecem com a data certa. O mesmo valor repetido em menos de 30 dias conta uma vez.\nUma consulta sem data já não impede o processo de abrir: fica de fora e o DocPilot diz quantas ficaram, até voltar a ler do SClínico.\nOs avisos de erro e o registo do robô já não mostram texto das consultas.\n«Abrir» com a caixa vazia pede o n.º de utente; «Procurar» sem processo diz para abrir primeiro um utente.\nAtas: mensagens mais claras quando ainda não há atas lidas, «1 ausente» no singular e a data impossível a vermelho, junto à caixa.\nResumo: diz «Li o processo, mas não encontrei receitas» quando o processo foi lido e não tem receitas.\n«Copiar para o PEMPal» diz o que copia (a medicação não vai daqui).\nGráficos com a linha e os pontos mais grossos."
+    ],
     [
      "1.0.36",
      "Resumo: novo botão «Informação médica (SVI 7)…» (em teste). Preenche o impresso da Segurança Social para a avaliação da incapacidade, com as doenças da Tabela Nacional de Incapacidades e os exames que ela pede. Confira tudo antes de assinar.\nResumo: novo botão «Atestado…», para fazer o atestado de doença crónica com as doenças e a medicação que escolher."
@@ -280,20 +284,20 @@
     [
      "1.0.25",
      "A roda do rato já não muda as listas de escolha sem querer."
-    ],
-    [
-     "1.0.24",
-     "Robô da noite: a região do MIM@UF escolhe-se só da lista."
     ]
    ]
   },
   "ZClinico": {
-   "versao": "1.0.35",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-1.0.35/ZClinico-1.0.35.zip",
-   "tamanho": 25524842,
-   "sha256": "4a0bf6afd57281ce156fa3feb9d1f497ea6aec9a375bb851c65ad6f5f16e636a",
-   "novidades": "Gravidez: novo botão «Medicamentos na gravidez». Escreva o nome ou a marca e veja o que se sabe dele na gravidez: base australiana TGA, apresentação de 2020 e o aviso da EMA de 2022 sobre os AINE. Só tem os medicamentos que se vendem nas farmácias em Portugal. Se um medicamento não aparecer, isso não quer dizer que seja seguro.\nGravidez: a Ig anti-D passa a ser às 28 – 30 semanas.\nSaúde infantil: «Folha para os pais», com as atividades que ajudam o desenvolvimento em cada idade, para imprimir. Com uma data errada, a tabela e o «Copiar as datas» esvaziam-se.\nExames: saiu o perfil de origem «Demência». Fica o «Demência (norma DGS)».",
+   "versao": "1.0.36",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-1.0.36/ZClinico-1.0.36.zip",
+   "tamanho": 25531598,
+   "sha256": "bad59e3389fa59770ca8cc592611c54a5056af2856c44c91ac98fbe1a27a4a07",
+   "novidades": "Medicamentos na gravidez: numa marca com várias substâncias, aparece primeiro a de maior risco.\nMedicamentos na gravidez: «benuron» sem hífen também encontra o paracetamol.\nDatas que não existem (por exemplo 31/02) têm uma mensagem que diz porquê.\nBaixa em papel: uma data de nascimento no futuro (por exemplo 15/03/52) não passa; escreva o ano com 4 algarismos.\nAs procuras sem resultado dizem que não encontraram (textos rápidos e ICPC-2).\nTextos rápidos: o texto escolhido lê-se inteiro por baixo da lista.\nUm Enter carregado muito depressa já não escreve o código da procura anterior.\nPedir exames: a roda do rato faz descer a lista, a mensagem do perfil anterior desaparece e explica-se o que acontece aos exames sem número.\nAtalhos: o PIN com Ctrl + F9 está no cimo e diz como funciona.\nA janela dos «Primeiros passos» já não tapa as consultas da gravidez.",
    "historico": [
+    [
+     "1.0.36",
+     "Medicamentos na gravidez: numa marca com várias substâncias, aparece primeiro a de maior risco.\nMedicamentos na gravidez: «benuron» sem hífen também encontra o paracetamol.\nDatas que não existem (por exemplo 31/02) têm uma mensagem que diz porquê.\nBaixa em papel: uma data de nascimento no futuro (por exemplo 15/03/52) não passa; escreva o ano com 4 algarismos.\nAs procuras sem resultado dizem que não encontraram (textos rápidos e ICPC-2).\nTextos rápidos: o texto escolhido lê-se inteiro por baixo da lista.\nUm Enter carregado muito depressa já não escreve o código da procura anterior.\nPedir exames: a roda do rato faz descer a lista, a mensagem do perfil anterior desaparece e explica-se o que acontece aos exames sem número.\nAtalhos: o PIN com Ctrl + F9 está no cimo e diz como funciona.\nA janela dos «Primeiros passos» já não tapa as consultas da gravidez."
+    ],
     [
      "1.0.35",
      "Gravidez: novo botão «Medicamentos na gravidez». Escreva o nome ou a marca e veja o que se sabe dele na gravidez: base australiana TGA, apresentação de 2020 e o aviso da EMA de 2022 sobre os AINE. Só tem os medicamentos que se vendem nas farmácias em Portugal. Se um medicamento não aparecer, isso não quer dizer que seja seguro.\nGravidez: a Ig anti-D passa a ser às 28 – 30 semanas.\nSaúde infantil: «Folha para os pais», com as atividades que ajudam o desenvolvimento em cada idade, para imprimir. Com uma data errada, a tabela e o «Copiar as datas» esvaziam-se.\nExames: saiu o perfil de origem «Demência». Fica o «Demência (norma DGS)»."
@@ -337,20 +341,20 @@
     [
      "1.0.25",
      "Em «Pedir exames» pode escolher o atalho que usa no SClínico: botão do meio, Ctrl + botão direito, ou qualquer um dos dois."
-    ],
-    [
-     "1.0.24",
-     "Encontra os exames pelos nomes do dia a dia (microalbuminúria, glicemia, TGO) e avisa se um exame não está na lista. Na gravidez, explica a coluna «Pedir já?»."
     ]
    ]
   },
   "MGFTools": {
-   "versao": "1.0.16",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFTools-1.0.16/MGFTools-1.0.16.zip",
-   "tamanho": 40383213,
-   "sha256": "672831c3d0072e65d9440f4a3fe955a7e72a6b67964e9a017bc0cf1267e68f52",
-   "novidades": "Separador novo «Paliativos»: o Guia Prático do Controlo Sintomático da SPMI. Escreva um sintoma, um fármaco ou uma palavra; a página abre com a palavra pintada a amarelo, e F3 vai à página seguinte onde ela está. Da primeira vez descarrega o guia do site da SPMI (5 MB). Separador novo «Amamentação»: procura um medicamento no e-lactancia.org (não escreva lá dados de utentes). Nos Exercícios, tire o visto ao que não quer na folha. Saíram as recomendações depois da prótese da anca e do joelho.",
+   "versao": "1.0.17",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFTools-1.0.17/MGFTools-1.0.17.zip",
+   "tamanho": 40383310,
+   "sha256": "346cb5593212bce66664da8200b7c01fb1e67efab20477d4e577f3af7d1958d4",
+   "novidades": "MMSE e MoCA: explica porque é que as perguntas não vêm no MGFTools (direitos de autor) e como juntar a folha oficial.\nMMSE: quando o resultado é igual ao corte de Guerreiro, di-lo.",
    "historico": [
+    [
+     "1.0.17",
+     "MMSE e MoCA: explica porque é que as perguntas não vêm no MGFTools (direitos de autor) e como juntar a folha oficial.\nMMSE: quando o resultado é igual ao corte de Guerreiro, di-lo."
+    ],
     [
      "1.0.16",
      "Separador novo «Paliativos»: o Guia Prático do Controlo Sintomático da SPMI. Escreva um sintoma, um fármaco ou uma palavra; a página abre com a palavra pintada a amarelo, e F3 vai à página seguinte onde ela está. Da primeira vez descarrega o guia do site da SPMI (5 MB). Separador novo «Amamentação»: procura um medicamento no e-lactancia.org (não escreva lá dados de utentes). Nos Exercícios, tire o visto ao que não quer na folha. Saíram as recomendações depois da prótese da anca e do joelho."
@@ -394,20 +398,20 @@
     [
      "1.0.5",
      "Exames: o mapa volta a aparecer (o fundo do mapa vem agora da Esri)."
-    ],
-    [
-     "1.0.4",
-     "Programa refeito para não ser confundido com um vírus pelo antivírus de alguns computadores (tem agora nome, versão e origem nas Propriedades)."
     ]
    ]
   },
   "PEMPal": {
-   "versao": "1.0.9",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PEMPal-1.0.9/PEMPal-1.0.9.zip",
-   "tamanho": 31469052,
-   "sha256": "59713cb84a8157bc13f00f58471c06ef4cc28b0f98b5dc544863ef6bef2c194e",
-   "novidades": "«Da Guia para a PEM»: a guia pode ter o mesmo medicamento em duas doses (por exemplo, levotiroxina 0,05 e 0,075). A 2.ª dose só entra ao lado da 1.ª se a 1.ª tiver entrado; se a PEM já tiver outra dose desse medicamento, não junta e avisa. Quando um medicamento entra ao lado de outra dose, o fim diz «Junto ao lado de: …» a cor de laranja.",
+   "versao": "1.0.10",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PEMPal-1.0.10/PEMPal-1.0.10.zip",
+   "tamanho": 31554744,
+   "sha256": "146a8d25845165de684ac73c52edb1e7a87fa0fa67a96997ab192fde2cfc0dd2",
+   "novidades": "Renovar: caixas escritas em letras («dez») ficam assinaladas a vermelho e não passam para a receita.\nDa Guia para a PEM: avisa quando junta um medicamento da mesma família de outro que já está na PEM (por exemplo, duas estatinas), e esse vem sem visto.\nEnquanto lê a PEM aparece «A ler a PEM…».\nO botão do PEMPal chama-se agora «Copiar da PEM para uma guia do PEMPal».\nLigações para o Histórico de receitas e para Atualizar medicação crónica na janela principal.\nReenviar: diz onde se corrige um contacto errado e porque é que o botão está cinzento.\nTirar o «Anular» volta a pôr o medicamento como estava.",
    "historico": [
+    [
+     "1.0.10",
+     "Renovar: caixas escritas em letras («dez») ficam assinaladas a vermelho e não passam para a receita.\nDa Guia para a PEM: avisa quando junta um medicamento da mesma família de outro que já está na PEM (por exemplo, duas estatinas), e esse vem sem visto.\nEnquanto lê a PEM aparece «A ler a PEM…».\nO botão do PEMPal chama-se agora «Copiar da PEM para uma guia do PEMPal».\nLigações para o Histórico de receitas e para Atualizar medicação crónica na janela principal.\nReenviar: diz onde se corrige um contacto errado e porque é que o botão está cinzento.\nTirar o «Anular» volta a pôr o medicamento como estava."
+    ],
     [
      "1.0.9",
      "«Da Guia para a PEM»: a guia pode ter o mesmo medicamento em duas doses (por exemplo, levotiroxina 0,05 e 0,075). A 2.ª dose só entra ao lado da 1.ª se a 1.ª tiver entrado; se a PEM já tiver outra dose desse medicamento, não junta e avisa. Quando um medicamento entra ao lado de outra dose, o fim diz «Junto ao lado de: …» a cor de laranja."
@@ -476,6 +480,6 @@
    ]
   }
  },
- "numero": 1797493521,
- "assinatura": "o0Ibhltpy2YoJnvUaI4S0eHcfXQQptTduO9eMPlY6vtm8hsiV7ZkOnKzHsj5zFX9K1LugcqmYdrgeXVGDjpkBg=="
+ "numero": 1797505097,
+ "assinatura": "9F/k7t/OPmuMAxwOFqdsd4SPNzxzGCgxYgqq1uz0bPp2+lh1+PNdH6CZ5kEeJQK7QtfYDsDKIyaYcwzFO9MjCg=="
 }
