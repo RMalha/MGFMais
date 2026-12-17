@@ -3,12 +3,16 @@
  "atualizado": "2026-12-17",
  "ferramentas": {
   "MGF+": {
-   "versao": "1.0.37",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.37/MGFMais-1.0.37.zip",
-   "tamanho": 16809488,
-   "sha256": "f466b9c6c2a13182d90b38e1d9195b8798ca5ca5e8cf5931101d51bb824a033c",
-   "novidades": "Atualização da barra mais segura com alguns antivírus.\nQuando não há espaço ao lado da ferramenta, os «Primeiros passos» abrem pequenos, com um botão «Abrir».",
+   "versao": "1.0.38",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.38/MGFMais-1.0.38.zip",
+   "tamanho": 16809478,
+   "sha256": "ee7ebb960f2f27104a7ae1eefe103114814db3e8ef7f6af1de376bd94a8b078a",
+   "novidades": "«Primeiros passos»: «Encolher» passou a ser um botão.",
    "historico": [
+    [
+     "1.0.38",
+     "«Primeiros passos»: «Encolher» passou a ser um botão."
+    ],
     [
      "1.0.37",
      "Atualização da barra mais segura com alguns antivírus.\nQuando não há espaço ao lado da ferramenta, os «Primeiros passos» abrem pequenos, com um botão «Abrir»."
@@ -52,20 +56,20 @@
     [
      "1.0.27",
      "A barra encolhe duas vezes: primeiro ficam só os logótipos, depois ficam mais pequenos."
-    ],
-    [
-     "1.0.26",
-     "A janela «Ferramentas» diz para que serve cada uma. Quadradinhos de visto maiores e mais fáceis de ver."
     ]
    ]
   },
   "IDEasy": {
-   "versao": "1.0.31",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.31/IDEasy-1.0.31.zip",
-   "tamanho": 43953762,
-   "sha256": "3ff72765baeb8735a4da2f82dab972939becc36db32e15eb3b0f561dc49d7b35",
-   "novidades": "Se o Edge do computador der erro a tudo no MIM@UF, as listas experimentam o Chrome e, se der, passam a usá-lo nesse computador.\nOs indicadores que não estão em % mostram a unidade, por exemplo «72,7 por 10 000».\nAbstinência tabágica: a barra tem uma escala que se lê e diz «a partir de 60».\nA procura encontra pelo início das palavras e diz porque aparece cada indicador.\nPlano de melhoria: o objetivo e os utentes em falta leem-se inteiros.\nQuando não há espaço ao lado da ferramenta, os «Primeiros passos» abrem pequenos, com um botão «Abrir».",
+   "versao": "1.0.32",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.32/IDEasy-1.0.32.zip",
+   "tamanho": 43955929,
+   "sha256": "f5ef4b6546abe5a0a0bf5e555762f6292bad1afad066a94bb7ee82efb0cdf276",
+   "novidades": "O registo do MIM@UF antigo apaga-se uma vez e deixa de crescer sem fim. Ao abri-lo, diz para onde o enviar (mgfmais@proton.me) e pede para ver antes que não tem nomes nem números de utentes.\n«Primeiros passos»: «Encolher» passou a ser um botão.",
    "historico": [
+    [
+     "1.0.32",
+     "O registo do MIM@UF antigo apaga-se uma vez e deixa de crescer sem fim. Ao abri-lo, diz para onde o enviar (mgfmais@proton.me) e pede para ver antes que não tem nomes nem números de utentes.\n«Primeiros passos»: «Encolher» passou a ser um botão."
+    ],
     [
      "1.0.31",
      "Se o Edge do computador der erro a tudo no MIM@UF, as listas experimentam o Chrome e, se der, passam a usá-lo nesse computador.\nOs indicadores que não estão em % mostram a unidade, por exemplo «72,7 por 10 000».\nAbstinência tabágica: a barra tem uma escala que se lê e diz «a partir de 60».\nA procura encontra pelo início das palavras e diz porque aparece cada indicador.\nPlano de melhoria: o objetivo e os utentes em falta leem-se inteiros.\nQuando não há espaço ao lado da ferramenta, os «Primeiros passos» abrem pequenos, com um botão «Abrir»."
@@ -109,20 +113,20 @@
     [
      "1.0.21",
      "A roda do rato já não muda as listas de escolha sem querer."
-    ],
-    [
-     "1.0.20",
-     "A região do MIM@UF escolhe-se só da lista; já não se cola o endereço."
     ]
    ]
   },
   "PopUpDoc": {
-   "versao": "1.0.30",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.30/PopUpDoc-1.0.30.zip",
-   "tamanho": 37342402,
-   "sha256": "dcf2de958fa86b739f961f46a02c6f0a9b295b23072f9077d5d200576e52d55d",
-   "novidades": "Se o Edge do computador der erro a tudo no MIM@UF, as listas experimentam o Chrome e, se der, passam a usá-lo nesse computador.\nO registo, para pedir ajuda, diz para onde o enviar (mgfmais@proton.me) e pede para ver antes que não tem nomes nem números de utentes.\nO registo antigo apaga-se uma vez e deixa de crescer sem fim.\nQuando não há espaço ao lado da ferramenta, os «Primeiros passos» abrem pequenos, com um botão «Abrir».",
+   "versao": "1.0.31",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.31/PopUpDoc-1.0.31.zip",
+   "tamanho": 37343646,
+   "sha256": "a2abb004cc4dd5a1eec05408a9ae6700ea2bdc0bb68a4fd6bf1640568ce292c4",
+   "novidades": "O registo do MIM@UF passa a ser limpo da mesma maneira no IDEasy e no CV+.\n«Primeiros passos»: «Encolher» passou a ser um botão.",
    "historico": [
+    [
+     "1.0.31",
+     "O registo do MIM@UF passa a ser limpo da mesma maneira no IDEasy e no CV+.\n«Primeiros passos»: «Encolher» passou a ser um botão."
+    ],
     [
      "1.0.30",
      "Se o Edge do computador der erro a tudo no MIM@UF, as listas experimentam o Chrome e, se der, passam a usá-lo nesse computador.\nO registo, para pedir ajuda, diz para onde o enviar (mgfmais@proton.me) e pede para ver antes que não tem nomes nem números de utentes.\nO registo antigo apaga-se uma vez e deixa de crescer sem fim.\nQuando não há espaço ao lado da ferramenta, os «Primeiros passos» abrem pequenos, com um botão «Abrir»."
@@ -166,20 +170,20 @@
     [
      "1.0.20",
      "Quando o MIM@UF mostra mais do que uma unidade, o programa pergunta qual é a sua."
-    ],
-    [
-     "1.0.19",
-     "Em vez de «Cumpridor» diz «Sem faltas nas listas», e pede para confirmar o número escrito à mão."
     ]
    ]
   },
   "AjudantePEM": {
-   "versao": "1.0.23",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-1.0.23/AjudantePEM-1.0.23.zip",
-   "tamanho": 31512497,
-   "sha256": "b0a08f9a422c6dc13bd1ea8a5d00a9b216e2ce293a46b0045c3aaba3450295c3",
-   "novidades": "Por baixo do nome «Ajudante PEM» aparece «parte do PEMPal».\nCom «Reenviar» marcado, uma frase diz o que acontece primeiro e quando pode fazer a folha.",
+   "versao": "1.0.24",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-1.0.24/AjudantePEM-1.0.24.zip",
+   "tamanho": 31512477,
+   "sha256": "12aeb0f8999e56db8a412887ff85095aec2b27cf126771a8eaf7e4d1fe6e53dc",
+   "novidades": "«Primeiros passos»: «Encolher» passou a ser um botão.",
    "historico": [
+    [
+     "1.0.24",
+     "«Primeiros passos»: «Encolher» passou a ser um botão."
+    ],
     [
      "1.0.23",
      "Por baixo do nome «Ajudante PEM» aparece «parte do PEMPal».\nCom «Reenviar» marcado, uma frase diz o que acontece primeiro e quando pode fazer a folha."
@@ -223,20 +227,20 @@
     [
      "1.0.13",
      "Textos mais simples e avisos mais claros."
-    ],
-    [
-     "1.0.12",
-     "Novo: «Histórico de receitas» (todas as receitas do utente, com as embalagens prescritas, levantadas e não levantadas). «Atualizar medicação crónica» pergunta o sentido: da PEM para a guia ou da guia para a PEM."
     ]
    ]
   },
   "DocPilot": {
-   "versao": "1.0.40",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.40/DocPilot-1.0.40.zip",
-   "tamanho": 38671402,
-   "sha256": "63c07321c6780d374050c0051d0391bd45e0790afd51572378daa6c75dff93c5",
-   "novidades": "Se o Edge do computador der erro a tudo no MIM@UF, os vistos e as listas passam a usar o Chrome nesse computador.\nInformação médica (SVI 7) e Atestado: o «Ler do SClínico» já não diz que o utente mudou quando é o mesmo.\nAnálises: quando o laboratório escreve noutra unidade (µmol/L, mmol/L, /µL), a referência certa passa a ser a do DocPilot, e os valores já não aparecem todos como «▼ baixo». A ureia em mmol/L passa a mg/dL.\nO gráfico das análises já não fica em branco com uma referência mal escrita.\nA dica da nota abre por cima e já não tapa a lista; com dois ecrãs, a janela cresce no ecrã onde está.\nPalavra-passe esquecida: o ecrã de entrada diz como um colega da equipa a pode trocar.\nMelhor reconhecimento do SClínico quando está aberto dentro do Edge.\nPrimeira vez: a pergunta sobre a equipa diz onde se escolhe a pasta do colega.\nResumo do utente: a explicação do «Copiar para o PEMPal» lê-se inteira.\nQuando não há espaço ao lado da ferramenta, os «Primeiros passos» abrem pequenos, com um botão «Abrir».",
+   "versao": "1.0.41",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.41/DocPilot-1.0.41.zip",
+   "tamanho": 38685662,
+   "sha256": "f69004ab2411024ed09e0bf195ca96973fecce2de850a63909bd9407a3ea41c2",
+   "novidades": "Os cliques no SClínico ficam sempre dentro da janela dele.\n«Primeiros passos»: «Encolher» passou a ser um botão.",
    "historico": [
+    [
+     "1.0.41",
+     "Os cliques no SClínico ficam sempre dentro da janela dele.\n«Primeiros passos»: «Encolher» passou a ser um botão."
+    ],
     [
      "1.0.40",
      "Se o Edge do computador der erro a tudo no MIM@UF, os vistos e as listas passam a usar o Chrome nesse computador.\nInformação médica (SVI 7) e Atestado: o «Ler do SClínico» já não diz que o utente mudou quando é o mesmo.\nAnálises: quando o laboratório escreve noutra unidade (µmol/L, mmol/L, /µL), a referência certa passa a ser a do DocPilot, e os valores já não aparecem todos como «▼ baixo». A ureia em mmol/L passa a mg/dL.\nO gráfico das análises já não fica em branco com uma referência mal escrita.\nA dica da nota abre por cima e já não tapa a lista; com dois ecrãs, a janela cresce no ecrã onde está.\nPalavra-passe esquecida: o ecrã de entrada diz como um colega da equipa a pode trocar.\nMelhor reconhecimento do SClínico quando está aberto dentro do Edge.\nPrimeira vez: a pergunta sobre a equipa diz onde se escolhe a pasta do colega.\nResumo do utente: a explicação do «Copiar para o PEMPal» lê-se inteira.\nQuando não há espaço ao lado da ferramenta, os «Primeiros passos» abrem pequenos, com um botão «Abrir»."
@@ -280,20 +284,20 @@
     [
      "1.0.29",
      "«Ler do SClínico» e «Juntar do RSE…» funcionam mesmo com as páginas em separadores diferentes do Edge. Se o processo clínico estiver num separador de trás, pergunta primeiro se é esse o utente. Dos centros de saúde de outras ULS traz também as análises. Se um hospital disser que o utente não existe lá, passa logo ao seguinte."
-    ],
-    [
-     "1.0.28",
-     "«Juntar do RSE…» junta ao processo o que o utente tem nos hospitais e noutras ULS. Os enfermeiros da equipa também podem entrar, com a sua palavra-passe. Em «Equipa…», pode escolher guardar os processos no OneDrive do trabalho. Na primeira vez, mostra os primeiros passos. Pergunta se um colega já usa o DocPilot, para ficarem na mesma equipa. Fecha-se sozinho ao fim de 10 minutos sem uso."
     ]
    ]
   },
   "ZClinico": {
-   "versao": "1.0.39",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-1.0.39/ZClinico-1.0.39.zip",
-   "tamanho": 25862370,
-   "sha256": "ba224ac869fd6e13ccb2f590ad18116be95b41d440588f75cbb15928e192f19d",
-   "novidades": "Com o SClínico aberto dentro do Edge, os atalhos de teclado (S, O, A, P, programas, botões) já funcionam.\nNo Edge, o ZClínico procura sozinho o n.º de utente e pergunta uma vez se é o do utente que tem aberto. Se não o encontrar, ensine onde está com «Ensinar posição».\nO ZClínico já não clica fora da janela do SClínico.\nPedir exames: o perfil «HTA Secundária» mostra o nome de cada exame. À direita fica o que se escreve na pesquisa do SClínico.\nTextos rápidos: «receita» encontra «receituário», e «diab» encontra os textos com «DM» (também hta, dlp, pf e sm).\nTextos rápidos: quando só há textos parecidos, nenhum vem escolhido. Escolha com a seta ↓.\nO separador «Textos» diz como se procura um texto.\nGravidez: «Sem n.º de utente…» desaparece logo que o número aparece.\nAtalhos: a página desce com a roda do rato e as teclas leem-se melhor.\nQuando não há espaço ao lado da ferramenta, os «Primeiros passos» abrem pequenos, com um botão «Abrir».",
+   "versao": "1.0.40",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-1.0.40/ZClinico-1.0.40.zip",
+   "tamanho": 25863634,
+   "sha256": "b6c2d408598ec359ffda81f9e9d6cc31b7c054e978c567b2fbd3fd84826861d0",
+   "novidades": "Textos rápidos e códigos ICPC: com a caixa vazia, nenhum vem escolhido, para um Enter sem querer não escrever nada. Escolha com a seta ↓.\nAtalhos: por baixo de «Atualizar sozinha» diz quando a agenda se atualiza.\n«Primeiros passos»: «Encolher» passou a ser um botão.",
    "historico": [
+    [
+     "1.0.40",
+     "Textos rápidos e códigos ICPC: com a caixa vazia, nenhum vem escolhido, para um Enter sem querer não escrever nada. Escolha com a seta ↓.\nAtalhos: por baixo de «Atualizar sozinha» diz quando a agenda se atualiza.\n«Primeiros passos»: «Encolher» passou a ser um botão."
+    ],
     [
      "1.0.39",
      "Com o SClínico aberto dentro do Edge, os atalhos de teclado (S, O, A, P, programas, botões) já funcionam.\nNo Edge, o ZClínico procura sozinho o n.º de utente e pergunta uma vez se é o do utente que tem aberto. Se não o encontrar, ensine onde está com «Ensinar posição».\nO ZClínico já não clica fora da janela do SClínico.\nPedir exames: o perfil «HTA Secundária» mostra o nome de cada exame. À direita fica o que se escreve na pesquisa do SClínico.\nTextos rápidos: «receita» encontra «receituário», e «diab» encontra os textos com «DM» (também hta, dlp, pf e sm).\nTextos rápidos: quando só há textos parecidos, nenhum vem escolhido. Escolha com a seta ↓.\nO separador «Textos» diz como se procura um texto.\nGravidez: «Sem n.º de utente…» desaparece logo que o número aparece.\nAtalhos: a página desce com a roda do rato e as teclas leem-se melhor.\nQuando não há espaço ao lado da ferramenta, os «Primeiros passos» abrem pequenos, com um botão «Abrir»."
@@ -337,10 +341,6 @@
     [
      "1.0.29",
      "Os modelos SOAP, os códigos ICPC-2 e «Copiar dados do utente» já não dizem que o Registo Clínico está fechado quando está aberto: o ZClínico procura-o durante 3 segundos. Antes de escrever, volta a confirmar que o utente é o mesmo. Um toque no Esc pára sempre."
-    ],
-    [
-     "1.0.28",
-     "Num computador mais lento, já não diz logo que o pedido de MCDT não está à vista: procura-o durante 3 segundos. Se estiver aberto o registo de resultados em vez do pedido, avisa e não escreve nada. Um toque no Esc pára sempre o pedido de exames, mesmo enquanto o procura."
     ]
    ]
   },
@@ -402,12 +402,16 @@
    ]
   },
   "PEMPal": {
-   "versao": "1.0.11",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PEMPal-1.0.11/PEMPal-1.0.11.zip",
-   "tamanho": 31557164,
-   "sha256": "287bd8e14fb45e1b3dcb534bd76a3305f751e69d92fcb18f42de76855554b211",
-   "novidades": "Por baixo do nome «Ajudante PEM» aparece «parte do PEMPal».\nCom «Reenviar» marcado, uma frase diz o que acontece primeiro e quando pode fazer a folha.",
+   "versao": "1.0.12",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PEMPal-1.0.12/PEMPal-1.0.12.zip",
+   "tamanho": 31558147,
+   "sha256": "bbe7a7ff7d43b0bf8c8eb9fc825d266b3e5c06743ee2f568d6e3fc629fd4c0de",
+   "novidades": "«Primeiros passos»: «Encolher» passou a ser um botão.",
    "historico": [
+    [
+     "1.0.12",
+     "«Primeiros passos»: «Encolher» passou a ser um botão."
+    ],
     [
      "1.0.11",
      "Por baixo do nome «Ajudante PEM» aparece «parte do PEMPal».\nCom «Reenviar» marcado, uma frase diz o que acontece primeiro e quando pode fazer a folha."
@@ -455,12 +459,16 @@
    ]
   },
   "CVMais": {
-   "versao": "1.0.5",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/CVMais-1.0.5/CVMais-1.0.5.zip",
-   "tamanho": 42951610,
-   "sha256": "8346f3bd96762e5c7b00e06acdd5c86ea038243a236a0e6a5c483e5383d196dd",
-   "novidades": "Quando as listas passam a usar o Chrome nesse computador (porque o Edge dá erro a tudo no MIM@UF), o CV+ também o usa.",
+   "versao": "1.0.6",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/CVMais-1.0.6/CVMais-1.0.6.zip",
+   "tamanho": 42953813,
+   "sha256": "bc2c2d426257e58f42464997c89a7619574e4a45ebee013e6051cb6894bd5a09",
+   "novidades": "O registo do MIM@UF antigo apaga-se uma vez e deixa de crescer sem fim. Ao abri-lo, diz para onde o enviar (mgfmais@proton.me) e pede para ver antes que não tem nomes nem números de utentes.",
    "historico": [
+    [
+     "1.0.6",
+     "O registo do MIM@UF antigo apaga-se uma vez e deixa de crescer sem fim. Ao abri-lo, diz para onde o enviar (mgfmais@proton.me) e pede para ver antes que não tem nomes nem números de utentes."
+    ],
     [
      "1.0.5",
      "Quando as listas passam a usar o Chrome nesse computador (porque o Edge dá erro a tudo no MIM@UF), o CV+ também o usa."
@@ -488,6 +496,6 @@
    ]
   }
  },
- "numero": 1797545723,
- "assinatura": "eqXdcABRB4zlo9zmfm0W9N+527PG92fFKB5wYyKsOCaA0Wa7qtwUHwbcl4rx5vSmTXCXwgu06s0iYHw+BQf9Cg=="
+ "numero": 1797548602,
+ "assinatura": "9kBq2ZVWlyreIhesybdnvO/lxy55yRXve99apQRWr4Gf46amCxlExS2x9PAgCyP5/xN7Oofenvln4bhvRAtTBg=="
 }
