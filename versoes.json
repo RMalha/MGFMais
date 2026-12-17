@@ -60,12 +60,16 @@
    ]
   },
   "IDEasy": {
-   "versao": "1.0.26",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.26/IDEasy-1.0.26.zip",
-   "tamanho": 43857054,
-   "sha256": "e18db2ba5ee9f49abe227ec064ec284db751629ab59e75f3dd49d0a4b9bfcc43",
-   "novidades": "Quando o MIM@UF não consegue exportar um grupo grande de indicadores, as listas passam a tirar-se uma a uma, em vez de parar. Se a exportação do MIM@UF não abrir, o programa desiste ao fim de 2 minutos, em vez de ficar 10 à espera. Corrigido no MIM@UF do Norte: parte dos utentes que não cumprem ficava de fora (quem acabou as listas com a versão anterior deve carregar em «Atualizar»). Listas guardadas a meio por versões anteriores voltam a tirar-se. Se o seu Edge guarda as exportações nas Transferências, o programa só vai lá buscar a que pediu e apaga-a depois de a ler, porque tem dados de utentes.",
+   "versao": "1.0.27",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.27/IDEasy-1.0.27.zip",
+   "tamanho": 43859452,
+   "sha256": "8d49e680bfa14fe675230c0f5ae7913a83ef817af8ab72ad629d88ece26d8dcc",
+   "novidades": "As exportações que o programa tira das Transferências são sempre apagadas depois de lidas, porque têm dados de utentes.",
    "historico": [
+    [
+     "1.0.27",
+     "As exportações que o programa tira das Transferências são sempre apagadas depois de lidas, porque têm dados de utentes."
+    ],
     [
      "1.0.26",
      "Quando o MIM@UF não consegue exportar um grupo grande de indicadores, as listas passam a tirar-se uma a uma, em vez de parar. Se a exportação do MIM@UF não abrir, o programa desiste ao fim de 2 minutos, em vez de ficar 10 à espera. Corrigido no MIM@UF do Norte: parte dos utentes que não cumprem ficava de fora (quem acabou as listas com a versão anterior deve carregar em «Atualizar»). Listas guardadas a meio por versões anteriores voltam a tirar-se. Se o seu Edge guarda as exportações nas Transferências, o programa só vai lá buscar a que pediu e apaga-a depois de a ler, porque tem dados de utentes."
@@ -109,20 +113,20 @@
     [
      "1.0.16",
      "Enquanto atualiza, a janela diz o passo em que vai («A entrar no MIM@UF…», «lote 2 de 9») e, se falhar, onde parou. O registo diz também porque não começou (fora da rede, sem palavra-passe…). O programa passa também a abrir sempre pelo mesmo ficheiro (o mesmo da barra), para os antivírus dos hospitais não o estranharem a cada atualização."
-    ],
-    [
-     "1.0.15",
-     "Enquanto atualiza, a janela diz o passo em que vai («A entrar no MIM@UF…», «lote 2 de 9») e, se falhar, onde parou. O registo diz também porque não começou (fora da rede, sem palavra-passe…)."
     ]
    ]
   },
   "PopUpDoc": {
-   "versao": "1.0.25",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.25/PopUpDoc-1.0.25.zip",
-   "tamanho": 37245072,
-   "sha256": "ddaee9589d4ac502b2c60e7565ce660a2002cb3d395f0805759bc7ed4ec80148",
-   "novidades": "Quando o MIM@UF não consegue exportar um grupo grande de indicadores, as listas passam a tirar-se uma a uma, em vez de parar. Se a exportação do MIM@UF não abrir, o programa desiste ao fim de 2 minutos, em vez de ficar 10 à espera. Corrigido no MIM@UF do Norte: parte dos utentes que não cumprem ficava de fora (quem acabou as listas com a versão anterior deve carregar em «Atualizar»). Listas guardadas a meio por versões anteriores voltam a tirar-se. Se o seu Edge guarda as exportações nas Transferências, o programa só vai lá buscar a que pediu e apaga-a depois de a ler, porque tem dados de utentes.",
+   "versao": "1.0.26",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.26/PopUpDoc-1.0.26.zip",
+   "tamanho": 37247470,
+   "sha256": "870c467e765f3243ed4109369a1447ca25684303798c7994efe0f3614983959c",
+   "novidades": "Quando um indicador é grande demais para o MIM@UF, mesmo sozinho, as outras listas gravam-se na mesma e esse indicador fica para a vez seguinte. Quando o MIM@UF está com problemas, o programa desiste mais depressa e não sobrecarrega o servidor. Se o Edge guardar as exportações nas Transferências, o programa apaga-as sempre depois de as ler; se não conseguir, o registo diz qual apagar à mão.",
    "historico": [
+    [
+     "1.0.26",
+     "Quando um indicador é grande demais para o MIM@UF, mesmo sozinho, as outras listas gravam-se na mesma e esse indicador fica para a vez seguinte. Quando o MIM@UF está com problemas, o programa desiste mais depressa e não sobrecarrega o servidor. Se o Edge guardar as exportações nas Transferências, o programa apaga-as sempre depois de as ler; se não conseguir, o registo diz qual apagar à mão."
+    ],
     [
      "1.0.25",
      "Quando o MIM@UF não consegue exportar um grupo grande de indicadores, as listas passam a tirar-se uma a uma, em vez de parar. Se a exportação do MIM@UF não abrir, o programa desiste ao fim de 2 minutos, em vez de ficar 10 à espera. Corrigido no MIM@UF do Norte: parte dos utentes que não cumprem ficava de fora (quem acabou as listas com a versão anterior deve carregar em «Atualizar»). Listas guardadas a meio por versões anteriores voltam a tirar-se. Se o seu Edge guarda as exportações nas Transferências, o programa só vai lá buscar a que pediu e apaga-a depois de a ler, porque tem dados de utentes."
@@ -166,20 +170,20 @@
     [
      "1.0.15",
      "Textos mais simples e avisos mais claros."
-    ],
-    [
-     "1.0.14",
-     "Noutras ULS a janela do SClínico pode ter outro nome ou estar dentro do Edge (como na ULS Região de Aveiro). O Pop-Up Doc passa a reconhecer o SClínico aberto no Edge e, se mesmo assim não o encontrar, pergunta uma vez qual é a janela; fica a saber para as outras vezes. O programa passa também a abrir sempre pelo mesmo ficheiro (o mesmo da barra), para os antivírus dos hospitais não o estranharem a cada atualização."
     ]
    ]
   },
   "AjudantePEM": {
-   "versao": "1.0.20",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-1.0.20/AjudantePEM-1.0.20.zip",
-   "tamanho": 31420571,
-   "sha256": "42ad2f70b4f7e4d84b4c38d9ea80c4e1a538474a5f44cb6677dcebfbe37c5e77",
-   "novidades": "Renovar a medicação crónica: já passa para a receita os medicamentos sem posologia preenchida na Medicação Habitual (a PEM pede-a ao passar). Na lista dos medicamentos por levantar, cada medicamento aparece num bloco seu, com o «Anular» e o «Reenviar» lá dentro.",
+   "versao": "1.0.21",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-1.0.21/AjudantePEM-1.0.21.zip",
+   "tamanho": 31424385,
+   "sha256": "d9defe1fb0926735afe1af6ed288f7055b732559c44cc654d0ca4293001c8e12",
+   "novidades": "«Da Guia para a PEM»: a guia pode ter o mesmo medicamento em duas doses (por exemplo, levotiroxina 0,05 e 0,075). A 2.ª dose só entra ao lado da 1.ª se a 1.ª tiver entrado; se a PEM já tiver outra dose desse medicamento, não junta e avisa. Quando um medicamento entra ao lado de outra dose, o fim diz «Junto ao lado de: …» a cor de laranja. Com duas doses na PEM, o aviso nomeia a que não está na guia.",
    "historico": [
+    [
+     "1.0.21",
+     "«Da Guia para a PEM»: a guia pode ter o mesmo medicamento em duas doses (por exemplo, levotiroxina 0,05 e 0,075). A 2.ª dose só entra ao lado da 1.ª se a 1.ª tiver entrado; se a PEM já tiver outra dose desse medicamento, não junta e avisa. Quando um medicamento entra ao lado de outra dose, o fim diz «Junto ao lado de: …» a cor de laranja. Com duas doses na PEM, o aviso nomeia a que não está na guia."
+    ],
     [
      "1.0.20",
      "Renovar a medicação crónica: já passa para a receita os medicamentos sem posologia preenchida na Medicação Habitual (a PEM pede-a ao passar). Na lista dos medicamentos por levantar, cada medicamento aparece num bloco seu, com o «Anular» e o «Reenviar» lá dentro."
@@ -223,20 +227,20 @@
     [
      "1.0.10",
      "Funciona também com a PEM no Edge normal (sem modo Internet Explorer): «Anular» e «Atualizar medicação crónica» deixam de precisar do modo Internet Explorer."
-    ],
-    [
-     "1.0.9",
-     "As janelas de escolher uma pasta ou um ficheiro já não ficam tapadas pela barra do MGF+."
     ]
    ]
   },
   "DocPilot": {
-   "versao": "1.0.33",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.33/DocPilot-1.0.33.zip",
-   "tamanho": 34888026,
-   "sha256": "d54ad09f230ac1bcced07f10ae07f81cc6109b99242eca54efe81863d6f16cbc",
-   "novidades": "«Juntar do RSE» abre cada hospital e cada ULS dentro do RSE que já tem aberto, e já não aparece «não se encontra autenticado». As janelas que o DocPilot abre no RSE fecham-se sozinhas. Enquanto junta do RSE, o rato fica preso; para parar, carregue em Esc. Os botões «Ler do SClínico», «Juntar do RSE» e «Ler da PEM» mostram a data da última vez que foram usados para esse utente, e ficam em âmbar se ainda não foram. «Ler da PEM» passa a estar no lugar de «Importar PDF». No resumo do utente, os problemas de outras ULS aparecem numa lista por ULS, com as notas de cada problema. Os valores escritos nessas notas não entram nos gráficos das análises. Se o seu Edge guarda as exportações do MIM@UF nas Transferências, o DocPilot só vai lá buscar a que pediu e apaga-a depois de a ler.",
+   "versao": "1.0.34",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.34/DocPilot-1.0.34.zip",
+   "tamanho": 38190531,
+   "sha256": "0b24be07c4098b3503c324f32e66e0c32622f86253f9cbd2e1ba7d17468b2278",
+   "novidades": "No separador «Resumo», «Codificar no A» mostra os problemas ativos do utente: marque os que quer e o DocPilot escreve os códigos no «A» do SClínico, sem repetir os que já lá estão. Antes de escrever, confirma que no SClínico está aberto o mesmo utente. Para parar, carregue em Esc. Confira no «A» antes de gravar. «Copiar para o PEMPal» copia a TFG, a tensão arterial, as análises e os diagnósticos para o STOPP/START: no PEMPal, abra «Dados clínicos» e carregue em «Colar do DocPilot» nos 10 minutos seguintes. Só se preenchem os campos vazios, e não vão o nome nem o número do utente. Os ficheiros dos utentes vistos que o programa tira das Transferências são sempre apagados depois de lidos.",
    "historico": [
+    [
+     "1.0.34",
+     "No separador «Resumo», «Codificar no A» mostra os problemas ativos do utente: marque os que quer e o DocPilot escreve os códigos no «A» do SClínico, sem repetir os que já lá estão. Antes de escrever, confirma que no SClínico está aberto o mesmo utente. Para parar, carregue em Esc. Confira no «A» antes de gravar. «Copiar para o PEMPal» copia a TFG, a tensão arterial, as análises e os diagnósticos para o STOPP/START: no PEMPal, abra «Dados clínicos» e carregue em «Colar do DocPilot» nos 10 minutos seguintes. Só se preenchem os campos vazios, e não vão o nome nem o número do utente. Os ficheiros dos utentes vistos que o programa tira das Transferências são sempre apagados depois de lidos."
+    ],
     [
      "1.0.33",
      "«Juntar do RSE» abre cada hospital e cada ULS dentro do RSE que já tem aberto, e já não aparece «não se encontra autenticado». As janelas que o DocPilot abre no RSE fecham-se sozinhas. Enquanto junta do RSE, o rato fica preso; para parar, carregue em Esc. Os botões «Ler do SClínico», «Juntar do RSE» e «Ler da PEM» mostram a data da última vez que foram usados para esse utente, e ficam em âmbar se ainda não foram. «Ler da PEM» passa a estar no lugar de «Importar PDF». No resumo do utente, os problemas de outras ULS aparecem numa lista por ULS, com as notas de cada problema. Os valores escritos nessas notas não entram nos gráficos das análises. Se o seu Edge guarda as exportações do MIM@UF nas Transferências, o DocPilot só vai lá buscar a que pediu e apaga-a depois de a ler."
@@ -280,20 +284,20 @@
     [
      "1.0.23",
      "Robô da noite: serve todas as regiões (escolhe-se a região do MIM@UF ao entrar)."
-    ],
-    [
-     "1.0.22",
-     "Textos mais simples e avisos mais claros."
     ]
    ]
   },
   "ZClinico": {
-   "versao": "1.0.33",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-1.0.33/ZClinico-1.0.33.zip",
-   "tamanho": 25297858,
-   "sha256": "79d48a6ae1ee50786f3b1ab9b94801e8f099450a816472f9bdfd894e21043777",
-   "novidades": "O botão do meio já não fica preso na Gravidez: no Registo Clínico volta a abrir o menu de sempre, mesmo depois de ter usado a Saúde Materna. Se o ZClínico achar que está na Saúde Materna sem estar, escolha «Não estou na Saúde Materna». As abreviaturas podem ter «/» (por exemplo «r/»). O PIN da PEM aceita letras e até 16 caracteres, e avisa se o Caps Lock estiver ligado.",
+   "versao": "1.0.34",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-1.0.34/ZClinico-1.0.34.zip",
+   "tamanho": 25300251,
+   "sha256": "3c1564ed5b3346f5a08ecf1285f36391043d26929a6fa93453386c3c4af20af7",
+   "novidades": "Nos modelos SOAP e no Ctrl+I, o código ICPC passa a ir para a lista de códigos do «A», e não para o texto livre. Se a lista não estiver à vista, não escreve nada e diz que código escrever à mão. Ainda não foi experimentado no SClínico de todas as unidades: confira no «A» antes de gravar e diga-nos se falhar.",
    "historico": [
+    [
+     "1.0.34",
+     "Nos modelos SOAP e no Ctrl+I, o código ICPC passa a ir para a lista de códigos do «A», e não para o texto livre. Se a lista não estiver à vista, não escreve nada e diz que código escrever à mão. Ainda não foi experimentado no SClínico de todas as unidades: confira no «A» antes de gravar e diga-nos se falhar."
+    ],
     [
      "1.0.33",
      "O botão do meio já não fica preso na Gravidez: no Registo Clínico volta a abrir o menu de sempre, mesmo depois de ter usado a Saúde Materna. Se o ZClínico achar que está na Saúde Materna sem estar, escolha «Não estou na Saúde Materna». As abreviaturas podem ter «/» (por exemplo «r/»). O PIN da PEM aceita letras e até 16 caracteres, e avisa se o Caps Lock estiver ligado."
@@ -337,10 +341,6 @@
     [
      "1.0.23",
      "Gravidez: ecografias do 2.º e do 3.º trimestre até às 22 e 32 semanas + 6 dias, e «imunoglobulina anti-D» no papel da grávida. Saúde infantil: o diagnóstico precoce começa no 3.º dia."
-    ],
-    [
-     "1.0.22",
-     "Quadradinhos de visto maiores e mais fáceis de ver."
     ]
    ]
   },
@@ -402,12 +402,16 @@
    ]
   },
   "PEMPal": {
-   "versao": "1.0.8",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PEMPal-1.0.8/PEMPal-1.0.8.zip",
-   "tamanho": 31465238,
-   "sha256": "845ccf1a9836b3d706e0ef505f93f0fe4b10b36a77c53cc8c5889c52d6d20652",
-   "novidades": "Renovar a medicação crónica: já passa para a receita os medicamentos sem posologia preenchida na Medicação Habitual (a PEM pede-a ao passar). Na lista dos medicamentos por levantar, cada medicamento aparece num bloco seu, com o «Anular» e o «Reenviar» lá dentro.",
+   "versao": "1.0.9",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PEMPal-1.0.9/PEMPal-1.0.9.zip",
+   "tamanho": 31469052,
+   "sha256": "59713cb84a8157bc13f00f58471c06ef4cc28b0f98b5dc544863ef6bef2c194e",
+   "novidades": "«Da Guia para a PEM»: a guia pode ter o mesmo medicamento em duas doses (por exemplo, levotiroxina 0,05 e 0,075). A 2.ª dose só entra ao lado da 1.ª se a 1.ª tiver entrado; se a PEM já tiver outra dose desse medicamento, não junta e avisa. Quando um medicamento entra ao lado de outra dose, o fim diz «Junto ao lado de: …» a cor de laranja.",
    "historico": [
+    [
+     "1.0.9",
+     "«Da Guia para a PEM»: a guia pode ter o mesmo medicamento em duas doses (por exemplo, levotiroxina 0,05 e 0,075). A 2.ª dose só entra ao lado da 1.ª se a 1.ª tiver entrado; se a PEM já tiver outra dose desse medicamento, não junta e avisa. Quando um medicamento entra ao lado de outra dose, o fim diz «Junto ao lado de: …» a cor de laranja."
+    ],
     [
      "1.0.8",
      "Renovar a medicação crónica: já passa para a receita os medicamentos sem posologia preenchida na Medicação Habitual (a PEM pede-a ao passar). Na lista dos medicamentos por levantar, cada medicamento aparece num bloco seu, com o «Anular» e o «Reenviar» lá dentro."
@@ -443,12 +447,16 @@
    ]
   },
   "CVMais": {
-   "versao": "1.0.1",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/CVMais-1.0.1/CVMais-1.0.1.zip",
-   "tamanho": 42860053,
-   "sha256": "7c2cc85f63277d1aaec8c2c76cabff2ad1ae6d3b2331522f6b3c019c8c24a17c",
-   "novidades": "Se a exportação do MIM@UF não abrir, o CV+ desiste ao fim de 2 minutos, em vez de ficar 10 à espera. Se o seu Edge guarda as exportações nas Transferências, o CV+ vai lá buscá-las e apaga-as depois de as ler, porque têm dados de utentes.",
+   "versao": "1.0.2",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/CVMais-1.0.2/CVMais-1.0.2.zip",
+   "tamanho": 42862485,
+   "sha256": "b5f1f2af447ab35d07f2a1f44507cec2546ec3a117e0361bfad2bffebc17f1ee",
+   "novidades": "As consultas e os medicamentos já não confundem uma lista de indicadores que tenha exportado à mão com o relatório que o programa pediu.",
    "historico": [
+    [
+     "1.0.2",
+     "As consultas e os medicamentos já não confundem uma lista de indicadores que tenha exportado à mão com o relatório que o programa pediu."
+    ],
     [
      "1.0.1",
      "Se a exportação do MIM@UF não abrir, o CV+ desiste ao fim de 2 minutos, em vez de ficar 10 à espera. Se o seu Edge guarda as exportações nas Transferências, o CV+ vai lá buscá-las e apaga-as depois de as ler, porque têm dados de utentes."
@@ -460,6 +468,6 @@
    ]
   }
  },
- "numero": 1797455065,
- "assinatura": "priO6wcya1yDIyTnIT4pRtt7HbmoroGiXSRKGJO1MzSjyVl47SPx22dLsxl1CVqtlCXjeIa4+CUA35b+9gtBCQ=="
+ "numero": 1797465038,
+ "assinatura": "LzpMs6T0rEIM8TVQ2Aetif1P9ps1XRboFBi3fGkHRW10LeEcBZ1MsJ2h6q7Lh2lZP51V6G0j1UwdpmOVUusiCg=="
 }
