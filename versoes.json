@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "atualizado": "2026-12-16",
+ "atualizado": "2026-12-17",
  "ferramentas": {
   "MGF+": {
    "versao": "1.0.34",
@@ -60,12 +60,16 @@
    ]
   },
   "IDEasy": {
-   "versao": "1.0.27",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.27/IDEasy-1.0.27.zip",
-   "tamanho": 43859452,
-   "sha256": "8d49e680bfa14fe675230c0f5ae7913a83ef817af8ab72ad629d88ece26d8dcc",
-   "novidades": "As exportações que o programa tira das Transferências são sempre apagadas depois de lidas, porque têm dados de utentes.",
+   "versao": "1.0.28",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.28/IDEasy-1.0.28.zip",
+   "tamanho": 43942658,
+   "sha256": "d99d6e7c65b30ed63a7908df56af399a0955ed2e0d2a06adfcdc8de0cc1eeee2",
+   "novidades": "Quando uma exportação do MIM@UF com dados de utentes fica presa nas Transferências, o IDEasy lembra-se dela, volta a tentar apagá-la e avisa para a apagar à mão.",
    "historico": [
+    [
+     "1.0.28",
+     "Quando uma exportação do MIM@UF com dados de utentes fica presa nas Transferências, o IDEasy lembra-se dela, volta a tentar apagá-la e avisa para a apagar à mão."
+    ],
     [
      "1.0.27",
      "As exportações que o programa tira das Transferências são sempre apagadas depois de lidas, porque têm dados de utentes."
@@ -109,20 +113,20 @@
     [
      "1.0.17",
      "Textos mais simples e avisos mais claros."
-    ],
-    [
-     "1.0.16",
-     "Enquanto atualiza, a janela diz o passo em que vai («A entrar no MIM@UF…», «lote 2 de 9») e, se falhar, onde parou. O registo diz também porque não começou (fora da rede, sem palavra-passe…). O programa passa também a abrir sempre pelo mesmo ficheiro (o mesmo da barra), para os antivírus dos hospitais não o estranharem a cada atualização."
     ]
    ]
   },
   "PopUpDoc": {
-   "versao": "1.0.26",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.26/PopUpDoc-1.0.26.zip",
-   "tamanho": 37247470,
-   "sha256": "870c467e765f3243ed4109369a1447ca25684303798c7994efe0f3614983959c",
-   "novidades": "Quando um indicador é grande demais para o MIM@UF, mesmo sozinho, as outras listas gravam-se na mesma e esse indicador fica para a vez seguinte. Quando o MIM@UF está com problemas, o programa desiste mais depressa e não sobrecarrega o servidor. Se o Edge guardar as exportações nas Transferências, o programa apaga-as sempre depois de as ler; se não conseguir, o registo diz qual apagar à mão.",
+   "versao": "1.0.27",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.27/PopUpDoc-1.0.27.zip",
+   "tamanho": 37330659,
+   "sha256": "9ca963d1001e4e6f3afa4d1783918d2e882d4393a306b12d54da5e43873de70a",
+   "novidades": "Quando uma exportação do MIM@UF com dados de utentes fica presa nas Transferências, o Pop-Up Doc lembra-se dela, volta a tentar apagá-la e avisa para a apagar à mão.",
    "historico": [
+    [
+     "1.0.27",
+     "Quando uma exportação do MIM@UF com dados de utentes fica presa nas Transferências, o Pop-Up Doc lembra-se dela, volta a tentar apagá-la e avisa para a apagar à mão."
+    ],
     [
      "1.0.26",
      "Quando um indicador é grande demais para o MIM@UF, mesmo sozinho, as outras listas gravam-se na mesma e esse indicador fica para a vez seguinte. Quando o MIM@UF está com problemas, o programa desiste mais depressa e não sobrecarrega o servidor. Se o Edge guardar as exportações nas Transferências, o programa apaga-as sempre depois de as ler; se não conseguir, o registo diz qual apagar à mão."
@@ -166,10 +170,6 @@
     [
      "1.0.16",
      "Listas com o que fazer atualizadas."
-    ],
-    [
-     "1.0.15",
-     "Textos mais simples e avisos mais claros."
     ]
    ]
   },
@@ -231,12 +231,16 @@
    ]
   },
   "DocPilot": {
-   "versao": "1.0.34",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.34/DocPilot-1.0.34.zip",
-   "tamanho": 38190531,
-   "sha256": "0b24be07c4098b3503c324f32e66e0c32622f86253f9cbd2e1ba7d17468b2278",
-   "novidades": "No separador «Resumo», «Codificar no A» mostra os problemas ativos do utente: marque os que quer e o DocPilot escreve os códigos no «A» do SClínico, sem repetir os que já lá estão. Antes de escrever, confirma que no SClínico está aberto o mesmo utente. Para parar, carregue em Esc. Confira no «A» antes de gravar. «Copiar para o PEMPal» copia a TFG, a tensão arterial, as análises e os diagnósticos para o STOPP/START: no PEMPal, abra «Dados clínicos» e carregue em «Colar do DocPilot» nos 10 minutos seguintes. Só se preenchem os campos vazios, e não vão o nome nem o número do utente. Os ficheiros dos utentes vistos que o programa tira das Transferências são sempre apagados depois de lidos.",
+   "versao": "1.0.36",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.36/DocPilot-1.0.36.zip",
+   "tamanho": 38638708,
+   "sha256": "86be658860e54426720138170700d24c143fa6425918ac540a527ee3c5f0f927",
+   "novidades": "Resumo: novo botão «Informação médica (SVI 7)…» (em teste). Preenche o impresso da Segurança Social para a avaliação da incapacidade, com as doenças da Tabela Nacional de Incapacidades e os exames que ela pede. Confira tudo antes de assinar.\nResumo: novo botão «Atestado…», para fazer o atestado de doença crónica com as doenças e a medicação que escolher.",
    "historico": [
+    [
+     "1.0.36",
+     "Resumo: novo botão «Informação médica (SVI 7)…» (em teste). Preenche o impresso da Segurança Social para a avaliação da incapacidade, com as doenças da Tabela Nacional de Incapacidades e os exames que ela pede. Confira tudo antes de assinar.\nResumo: novo botão «Atestado…», para fazer o atestado de doença crónica com as doenças e a medicação que escolher."
+    ],
     [
      "1.0.34",
      "No separador «Resumo», «Codificar no A» mostra os problemas ativos do utente: marque os que quer e o DocPilot escreve os códigos no «A» do SClínico, sem repetir os que já lá estão. Antes de escrever, confirma que no SClínico está aberto o mesmo utente. Para parar, carregue em Esc. Confira no «A» antes de gravar. «Copiar para o PEMPal» copia a TFG, a tensão arterial, as análises e os diagnósticos para o STOPP/START: no PEMPal, abra «Dados clínicos» e carregue em «Colar do DocPilot» nos 10 minutos seguintes. Só se preenchem os campos vazios, e não vão o nome nem o número do utente. Os ficheiros dos utentes vistos que o programa tira das Transferências são sempre apagados depois de lidos."
@@ -280,20 +284,20 @@
     [
      "1.0.24",
      "Robô da noite: a região do MIM@UF escolhe-se só da lista."
-    ],
-    [
-     "1.0.23",
-     "Robô da noite: serve todas as regiões (escolhe-se a região do MIM@UF ao entrar)."
     ]
    ]
   },
   "ZClinico": {
-   "versao": "1.0.34",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-1.0.34/ZClinico-1.0.34.zip",
-   "tamanho": 25300251,
-   "sha256": "3c1564ed5b3346f5a08ecf1285f36391043d26929a6fa93453386c3c4af20af7",
-   "novidades": "Nos modelos SOAP e no Ctrl+I, o código ICPC passa a ir para a lista de códigos do «A», e não para o texto livre. Se a lista não estiver à vista, não escreve nada e diz que código escrever à mão. Ainda não foi experimentado no SClínico de todas as unidades: confira no «A» antes de gravar e diga-nos se falhar.",
+   "versao": "1.0.35",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-1.0.35/ZClinico-1.0.35.zip",
+   "tamanho": 25524842,
+   "sha256": "4a0bf6afd57281ce156fa3feb9d1f497ea6aec9a375bb851c65ad6f5f16e636a",
+   "novidades": "Gravidez: novo botão «Medicamentos na gravidez». Escreva o nome ou a marca e veja o que se sabe dele na gravidez: base australiana TGA, apresentação de 2020 e o aviso da EMA de 2022 sobre os AINE. Só tem os medicamentos que se vendem nas farmácias em Portugal. Se um medicamento não aparecer, isso não quer dizer que seja seguro.\nGravidez: a Ig anti-D passa a ser às 28 – 30 semanas.\nSaúde infantil: «Folha para os pais», com as atividades que ajudam o desenvolvimento em cada idade, para imprimir. Com uma data errada, a tabela e o «Copiar as datas» esvaziam-se.\nExames: saiu o perfil de origem «Demência». Fica o «Demência (norma DGS)».",
    "historico": [
+    [
+     "1.0.35",
+     "Gravidez: novo botão «Medicamentos na gravidez». Escreva o nome ou a marca e veja o que se sabe dele na gravidez: base australiana TGA, apresentação de 2020 e o aviso da EMA de 2022 sobre os AINE. Só tem os medicamentos que se vendem nas farmácias em Portugal. Se um medicamento não aparecer, isso não quer dizer que seja seguro.\nGravidez: a Ig anti-D passa a ser às 28 – 30 semanas.\nSaúde infantil: «Folha para os pais», com as atividades que ajudam o desenvolvimento em cada idade, para imprimir. Com uma data errada, a tabela e o «Copiar as datas» esvaziam-se.\nExames: saiu o perfil de origem «Demência». Fica o «Demência (norma DGS)»."
+    ],
     [
      "1.0.34",
      "Nos modelos SOAP e no Ctrl+I, o código ICPC passa a ir para a lista de códigos do «A», e não para o texto livre. Se a lista não estiver à vista, não escreve nada e diz que código escrever à mão. Ainda não foi experimentado no SClínico de todas as unidades: confira no «A» antes de gravar e diga-nos se falhar."
@@ -337,20 +341,20 @@
     [
      "1.0.24",
      "Encontra os exames pelos nomes do dia a dia (microalbuminúria, glicemia, TGO) e avisa se um exame não está na lista. Na gravidez, explica a coluna «Pedir já?»."
-    ],
-    [
-     "1.0.23",
-     "Gravidez: ecografias do 2.º e do 3.º trimestre até às 22 e 32 semanas + 6 dias, e «imunoglobulina anti-D» no papel da grávida. Saúde infantil: o diagnóstico precoce começa no 3.º dia."
     ]
    ]
   },
   "MGFTools": {
-   "versao": "1.0.14",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFTools-1.0.14/MGFTools-1.0.14.zip",
-   "tamanho": 40246467,
-   "sha256": "8effc2ae5a32788f37e314dcf9d6fdf1e3d7eb4e0483c1fedb4112e6f9a52c8a",
-   "novidades": "Nos Scores há agora o STOP-Bang (apneia do sono): abre a calculadora oficial e as perguntas em português.",
+   "versao": "1.0.16",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFTools-1.0.16/MGFTools-1.0.16.zip",
+   "tamanho": 40383213,
+   "sha256": "672831c3d0072e65d9440f4a3fe955a7e72a6b67964e9a017bc0cf1267e68f52",
+   "novidades": "Separador novo «Paliativos»: o Guia Prático do Controlo Sintomático da SPMI. Escreva um sintoma, um fármaco ou uma palavra; a página abre com a palavra pintada a amarelo, e F3 vai à página seguinte onde ela está. Da primeira vez descarrega o guia do site da SPMI (5 MB). Separador novo «Amamentação»: procura um medicamento no e-lactancia.org (não escreva lá dados de utentes). Nos Exercícios, tire o visto ao que não quer na folha. Saíram as recomendações depois da prótese da anca e do joelho.",
    "historico": [
+    [
+     "1.0.16",
+     "Separador novo «Paliativos»: o Guia Prático do Controlo Sintomático da SPMI. Escreva um sintoma, um fármaco ou uma palavra; a página abre com a palavra pintada a amarelo, e F3 vai à página seguinte onde ela está. Da primeira vez descarrega o guia do site da SPMI (5 MB). Separador novo «Amamentação»: procura um medicamento no e-lactancia.org (não escreva lá dados de utentes). Nos Exercícios, tire o visto ao que não quer na folha. Saíram as recomendações depois da prótese da anca e do joelho."
+    ],
     [
      "1.0.14",
      "Nos Scores há agora o STOP-Bang (apneia do sono): abre a calculadora oficial e as perguntas em português."
@@ -394,10 +398,6 @@
     [
      "1.0.4",
      "Programa refeito para não ser confundido com um vírus pelo antivírus de alguns computadores (tem agora nome, versão e origem nas Propriedades)."
-    ],
-    [
-     "1.0.3",
-     "Novo separador «Exames»: onde fazer um exame comparticipado pelo SNS, do mais perto para o mais longe, com mapa e uma folha para imprimir e entregar ao utente."
     ]
    ]
   },
@@ -447,12 +447,20 @@
    ]
   },
   "CVMais": {
-   "versao": "1.0.2",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/CVMais-1.0.2/CVMais-1.0.2.zip",
-   "tamanho": 42862485,
-   "sha256": "b5f1f2af447ab35d07f2a1f44507cec2546ec3a117e0361bfad2bffebc17f1ee",
-   "novidades": "As consultas e os medicamentos já não confundem uma lista de indicadores que tenha exportado à mão com o relatório que o programa pediu.",
+   "versao": "1.0.4",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/CVMais-1.0.4/CVMais-1.0.4.zip",
+   "tamanho": 42947088,
+   "sha256": "87b5d07e643d7220d8bb5b2af2b124da54d11dc7942db9a249ebbd62845ee1a4",
+   "novidades": "O botão «Mais…» e o «Referir…» passam a abrir também no Citrix. Na janela «Rever» os avisos leem-se por inteiro, e no «Editar o quadro» as colunas alargam com o texto. Correções na leitura das exportações do MIM@UF.",
    "historico": [
+    [
+     "1.0.4",
+     "O botão «Mais…» e o «Referir…» passam a abrir também no Citrix. Na janela «Rever» os avisos leem-se por inteiro, e no «Editar o quadro» as colunas alargam com o texto. Correções na leitura das exportações do MIM@UF."
+    ],
+    [
+     "1.0.3",
+     "Correções na leitura das exportações do MIM@UF."
+    ],
     [
      "1.0.2",
      "As consultas e os medicamentos já não confundem uma lista de indicadores que tenha exportado à mão com o relatório que o programa pediu."
@@ -468,6 +476,6 @@
    ]
   }
  },
- "numero": 1797465038,
- "assinatura": "LzpMs6T0rEIM8TVQ2Aetif1P9ps1XRboFBi3fGkHRW10LeEcBZ1MsJ2h6q7Lh2lZP51V6G0j1UwdpmOVUusiCg=="
+ "numero": 1797493521,
+ "assinatura": "o0Ibhltpy2YoJnvUaI4S0eHcfXQQptTduO9eMPlY6vtm8hsiV7ZkOnKzHsj5zFX9K1LugcqmYdrgeXVGDjpkBg=="
 }
