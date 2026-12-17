@@ -3,12 +3,20 @@
  "atualizado": "2026-12-17",
  "ferramentas": {
   "MGF+": {
-   "versao": "1.0.35",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.35/MGFMais-1.0.35.zip",
-   "tamanho": 16806855,
-   "sha256": "388b1ef3aac44f6b49072f5775746cfd914e8793db54c9e9fd7d081b1dbd7432",
-   "novidades": "Na primeira vez, a pergunta da pasta da unidade diz o que fazer se não souber.\nSe a pasta do MGF+ estiver no OneDrive, a pergunta da pasta diz-o. No OneDrive pessoal, as listas não podem ficar lá.\nBarra encolhida: as explicações já não tapam os botões, e os «•••» explicam que servem para mudar o tamanho.\nDepois de instalar uma ferramenta aparece «Instalado ✓».\nOs «Primeiros passos» de todas as ferramentas abrem onde tapam menos.",
+   "versao": "1.0.37",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.37/MGFMais-1.0.37.zip",
+   "tamanho": 16809488,
+   "sha256": "f466b9c6c2a13182d90b38e1d9195b8798ca5ca5e8cf5931101d51bb824a033c",
+   "novidades": "Atualização da barra mais segura com alguns antivírus.\nQuando não há espaço ao lado da ferramenta, os «Primeiros passos» abrem pequenos, com um botão «Abrir».",
    "historico": [
+    [
+     "1.0.37",
+     "Atualização da barra mais segura com alguns antivírus.\nQuando não há espaço ao lado da ferramenta, os «Primeiros passos» abrem pequenos, com um botão «Abrir»."
+    ],
+    [
+     "1.0.36",
+     "Quando não há espaço ao lado da ferramenta, os «Primeiros passos» abrem pequenos, com um botão «Abrir»."
+    ],
     [
      "1.0.35",
      "Na primeira vez, a pergunta da pasta da unidade diz o que fazer se não souber.\nSe a pasta do MGF+ estiver no OneDrive, a pergunta da pasta diz-o. No OneDrive pessoal, as listas não podem ficar lá.\nBarra encolhida: as explicações já não tapam os botões, e os «•••» explicam que servem para mudar o tamanho.\nDepois de instalar uma ferramenta aparece «Instalado ✓».\nOs «Primeiros passos» de todas as ferramentas abrem onde tapam menos."
@@ -48,24 +56,24 @@
     [
      "1.0.26",
      "A janela «Ferramentas» diz para que serve cada uma. Quadradinhos de visto maiores e mais fáceis de ver."
-    ],
-    [
-     "1.0.25",
-     "Avisos de apoio à decisão mais claros; ajuda mais curta."
-    ],
-    [
-     "1.0.24",
-     "Um só botão, «Atualizar tudo», põe o MGF+ e as ferramentas na última versão. Ajudas do «?» mais curtas."
     ]
    ]
   },
   "IDEasy": {
-   "versao": "1.0.29",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.29/IDEasy-1.0.29.zip",
-   "tamanho": 43945730,
-   "sha256": "246e7f415dc19ce2b6df17fa4dbddbde4103d693eedaf79415b968702442089c",
-   "novidades": "Incumpridores: explica que a ordem vale para o Excel e o PDF.\nPlano de melhoria: diz por que ordem está e o que são os «utentes em falta».\nA abstinência tabágica mostra «por 10 000 inscritos».",
+   "versao": "1.0.31",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.31/IDEasy-1.0.31.zip",
+   "tamanho": 43953762,
+   "sha256": "3ff72765baeb8735a4da2f82dab972939becc36db32e15eb3b0f561dc49d7b35",
+   "novidades": "Se o Edge do computador der erro a tudo no MIM@UF, as listas experimentam o Chrome e, se der, passam a usá-lo nesse computador.\nOs indicadores que não estão em % mostram a unidade, por exemplo «72,7 por 10 000».\nAbstinência tabágica: a barra tem uma escala que se lê e diz «a partir de 60».\nA procura encontra pelo início das palavras e diz porque aparece cada indicador.\nPlano de melhoria: o objetivo e os utentes em falta leem-se inteiros.\nQuando não há espaço ao lado da ferramenta, os «Primeiros passos» abrem pequenos, com um botão «Abrir».",
    "historico": [
+    [
+     "1.0.31",
+     "Se o Edge do computador der erro a tudo no MIM@UF, as listas experimentam o Chrome e, se der, passam a usá-lo nesse computador.\nOs indicadores que não estão em % mostram a unidade, por exemplo «72,7 por 10 000».\nAbstinência tabágica: a barra tem uma escala que se lê e diz «a partir de 60».\nA procura encontra pelo início das palavras e diz porque aparece cada indicador.\nPlano de melhoria: o objetivo e os utentes em falta leem-se inteiros.\nQuando não há espaço ao lado da ferramenta, os «Primeiros passos» abrem pequenos, com um botão «Abrir»."
+    ],
+    [
+     "1.0.30",
+     "Os indicadores que não estão em % mostram a unidade, por exemplo «72,7 por 10 000».\nAbstinência tabágica: a barra tem uma escala que se lê e diz «a partir de 60».\nA procura encontra pelo início das palavras e diz porque aparece cada indicador.\nPlano de melhoria: o objetivo e os utentes em falta leem-se inteiros.\nQuando não há espaço ao lado da ferramenta, os «Primeiros passos» abrem pequenos, com um botão «Abrir»."
+    ],
     [
      "1.0.29",
      "Incumpridores: explica que a ordem vale para o Excel e o PDF.\nPlano de melhoria: diz por que ordem está e o que são os «utentes em falta».\nA abstinência tabágica mostra «por 10 000 inscritos»."
@@ -105,24 +113,24 @@
     [
      "1.0.20",
      "A região do MIM@UF escolhe-se só da lista; já não se cola o endereço."
-    ],
-    [
-     "1.0.19",
-     "Serve todas as regiões: escolhe-se a região do MIM@UF ao entrar. Se o MIM@UF não aceitar a palavra-passe, o programa pede-a outra vez."
-    ],
-    [
-     "1.0.18",
-     "O separador «Evolução» passou a chamar-se «Dois meses»; textos mais claros."
     ]
    ]
   },
   "PopUpDoc": {
-   "versao": "1.0.28",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.28/PopUpDoc-1.0.28.zip",
-   "tamanho": 37335074,
-   "sha256": "876c4ce70d83a71d36655f82fdd4e10ded9223986869e975cd04ffbb0d677833",
-   "novidades": "«Outras definições» em palavras simples, com «Abrir a pasta» das listas e o registo para pedir ajuda.\nSe as listas estiverem no OneDrive, o Pop-Up Doc diz-o.\nA janela «Que listas quer ver?» já não abre por cima dos «Primeiros passos».",
+   "versao": "1.0.30",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.30/PopUpDoc-1.0.30.zip",
+   "tamanho": 37342402,
+   "sha256": "dcf2de958fa86b739f961f46a02c6f0a9b295b23072f9077d5d200576e52d55d",
+   "novidades": "Se o Edge do computador der erro a tudo no MIM@UF, as listas experimentam o Chrome e, se der, passam a usá-lo nesse computador.\nO registo, para pedir ajuda, diz para onde o enviar (mgfmais@proton.me) e pede para ver antes que não tem nomes nem números de utentes.\nO registo antigo apaga-se uma vez e deixa de crescer sem fim.\nQuando não há espaço ao lado da ferramenta, os «Primeiros passos» abrem pequenos, com um botão «Abrir».",
    "historico": [
+    [
+     "1.0.30",
+     "Se o Edge do computador der erro a tudo no MIM@UF, as listas experimentam o Chrome e, se der, passam a usá-lo nesse computador.\nO registo, para pedir ajuda, diz para onde o enviar (mgfmais@proton.me) e pede para ver antes que não tem nomes nem números de utentes.\nO registo antigo apaga-se uma vez e deixa de crescer sem fim.\nQuando não há espaço ao lado da ferramenta, os «Primeiros passos» abrem pequenos, com um botão «Abrir»."
+    ],
+    [
+     "1.0.29",
+     "O registo, para pedir ajuda, diz para onde o enviar (mgfmais@proton.me) e pede para ver antes que não tem nomes nem números de utentes.\nO registo antigo apaga-se uma vez e deixa de crescer sem fim.\nQuando não há espaço ao lado da ferramenta, os «Primeiros passos» abrem pequenos, com um botão «Abrir»."
+    ],
     [
      "1.0.28",
      "«Outras definições» em palavras simples, com «Abrir a pasta» das listas e o registo para pedir ajuda.\nSe as listas estiverem no OneDrive, o Pop-Up Doc diz-o.\nA janela «Que listas quer ver?» já não abre por cima dos «Primeiros passos»."
@@ -162,24 +170,20 @@
     [
      "1.0.19",
      "Em vez de «Cumpridor» diz «Sem faltas nas listas», e pede para confirmar o número escrito à mão."
-    ],
-    [
-     "1.0.18",
-     "A região do MIM@UF escolhe-se só da lista; já não se cola o endereço."
-    ],
-    [
-     "1.0.17",
-     "Serve todas as regiões: escolhe-se a região do MIM@UF ao entrar. Se o MIM@UF não aceitar a palavra-passe, o programa pede-a outra vez."
     ]
    ]
   },
   "AjudantePEM": {
-   "versao": "1.0.22",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-1.0.22/AjudantePEM-1.0.22.zip",
-   "tamanho": 31510077,
-   "sha256": "c26ddc9615dd29a9144e0f99aa9a8f8b1abaa8b47b325007ae681db17a31ebd5",
-   "novidades": "Renovar: caixas escritas em letras («dez») ficam assinaladas a vermelho e não passam para a receita.\nDa Guia para a PEM: avisa quando junta um medicamento da mesma família de outro que já está na PEM (por exemplo, duas estatinas), e esse vem sem visto.\nEnquanto lê a PEM aparece «A ler a PEM…».\nO botão do PEMPal chama-se agora «Copiar da PEM para uma guia do PEMPal».\nLigações para o Histórico de receitas e para Atualizar medicação crónica na janela principal.\nReenviar: diz onde se corrige um contacto errado e porque é que o botão está cinzento.\nTirar o «Anular» volta a pôr o medicamento como estava.",
+   "versao": "1.0.23",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-1.0.23/AjudantePEM-1.0.23.zip",
+   "tamanho": 31512497,
+   "sha256": "b0a08f9a422c6dc13bd1ea8a5d00a9b216e2ce293a46b0045c3aaba3450295c3",
+   "novidades": "Por baixo do nome «Ajudante PEM» aparece «parte do PEMPal».\nCom «Reenviar» marcado, uma frase diz o que acontece primeiro e quando pode fazer a folha.",
    "historico": [
+    [
+     "1.0.23",
+     "Por baixo do nome «Ajudante PEM» aparece «parte do PEMPal».\nCom «Reenviar» marcado, uma frase diz o que acontece primeiro e quando pode fazer a folha."
+    ],
     [
      "1.0.22",
      "Renovar: caixas escritas em letras («dez») ficam assinaladas a vermelho e não passam para a receita.\nDa Guia para a PEM: avisa quando junta um medicamento da mesma família de outro que já está na PEM (por exemplo, duas estatinas), e esse vem sem visto.\nEnquanto lê a PEM aparece «A ler a PEM…».\nO botão do PEMPal chama-se agora «Copiar da PEM para uma guia do PEMPal».\nLigações para o Histórico de receitas e para Atualizar medicação crónica na janela principal.\nReenviar: diz onde se corrige um contacto errado e porque é que o botão está cinzento.\nTirar o «Anular» volta a pôr o medicamento como estava."
@@ -223,20 +227,24 @@
     [
      "1.0.12",
      "Novo: «Histórico de receitas» (todas as receitas do utente, com as embalagens prescritas, levantadas e não levantadas). «Atualizar medicação crónica» pergunta o sentido: da PEM para a guia ou da guia para a PEM."
-    ],
-    [
-     "1.0.11",
-     "Funciona também com a PEM no Edge normal (sem modo Internet Explorer): «Anular» e «Atualizar medicação crónica» deixam de precisar do modo Internet Explorer. O programa passa também a abrir sempre pelo mesmo ficheiro (o mesmo da barra), para os antivírus dos hospitais não o estranharem a cada atualização."
     ]
    ]
   },
   "DocPilot": {
-   "versao": "1.0.38",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.38/DocPilot-1.0.38.zip",
-   "tamanho": 38652661,
-   "sha256": "d8e27d49073a925c2222c42335e9cbcb99aead26c4d199f7a7ffc3fd830bd7d8",
-   "novidades": "Análises e exames: o gráfico ficou maior e lê-se melhor. Quando a janela é pequena, é a tabela que encolhe.\nNovo: «Ampliar o gráfico» abre o gráfico numa janela grande. Esc fecha.\nO gráfico já não corta os valores mais altos.\nOs cartões do topo mostram «▲ alto» ao lado do valor.",
+   "versao": "1.0.40",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.40/DocPilot-1.0.40.zip",
+   "tamanho": 38671402,
+   "sha256": "63c07321c6780d374050c0051d0391bd45e0790afd51572378daa6c75dff93c5",
+   "novidades": "Se o Edge do computador der erro a tudo no MIM@UF, os vistos e as listas passam a usar o Chrome nesse computador.\nInformação médica (SVI 7) e Atestado: o «Ler do SClínico» já não diz que o utente mudou quando é o mesmo.\nAnálises: quando o laboratório escreve noutra unidade (µmol/L, mmol/L, /µL), a referência certa passa a ser a do DocPilot, e os valores já não aparecem todos como «▼ baixo». A ureia em mmol/L passa a mg/dL.\nO gráfico das análises já não fica em branco com uma referência mal escrita.\nA dica da nota abre por cima e já não tapa a lista; com dois ecrãs, a janela cresce no ecrã onde está.\nPalavra-passe esquecida: o ecrã de entrada diz como um colega da equipa a pode trocar.\nMelhor reconhecimento do SClínico quando está aberto dentro do Edge.\nPrimeira vez: a pergunta sobre a equipa diz onde se escolhe a pasta do colega.\nResumo do utente: a explicação do «Copiar para o PEMPal» lê-se inteira.\nQuando não há espaço ao lado da ferramenta, os «Primeiros passos» abrem pequenos, com um botão «Abrir».",
    "historico": [
+    [
+     "1.0.40",
+     "Se o Edge do computador der erro a tudo no MIM@UF, os vistos e as listas passam a usar o Chrome nesse computador.\nInformação médica (SVI 7) e Atestado: o «Ler do SClínico» já não diz que o utente mudou quando é o mesmo.\nAnálises: quando o laboratório escreve noutra unidade (µmol/L, mmol/L, /µL), a referência certa passa a ser a do DocPilot, e os valores já não aparecem todos como «▼ baixo». A ureia em mmol/L passa a mg/dL.\nO gráfico das análises já não fica em branco com uma referência mal escrita.\nA dica da nota abre por cima e já não tapa a lista; com dois ecrãs, a janela cresce no ecrã onde está.\nPalavra-passe esquecida: o ecrã de entrada diz como um colega da equipa a pode trocar.\nMelhor reconhecimento do SClínico quando está aberto dentro do Edge.\nPrimeira vez: a pergunta sobre a equipa diz onde se escolhe a pasta do colega.\nResumo do utente: a explicação do «Copiar para o PEMPal» lê-se inteira.\nQuando não há espaço ao lado da ferramenta, os «Primeiros passos» abrem pequenos, com um botão «Abrir»."
+    ],
+    [
+     "1.0.39",
+     "Primeira vez: a pergunta sobre a equipa diz onde se escolhe a pasta do colega.\nResumo do utente: a explicação do «Copiar para o PEMPal» lê-se inteira.\nQuando não há espaço ao lado da ferramenta, os «Primeiros passos» abrem pequenos, com um botão «Abrir»."
+    ],
     [
      "1.0.38",
      "Análises e exames: o gráfico ficou maior e lê-se melhor. Quando a janela é pequena, é a tabela que encolhe.\nNovo: «Ampliar o gráfico» abre o gráfico numa janela grande. Esc fecha.\nO gráfico já não corta os valores mais altos.\nOs cartões do topo mostram «▲ alto» ao lado do valor."
@@ -276,24 +284,28 @@
     [
      "1.0.28",
      "«Juntar do RSE…» junta ao processo o que o utente tem nos hospitais e noutras ULS. Os enfermeiros da equipa também podem entrar, com a sua palavra-passe. Em «Equipa…», pode escolher guardar os processos no OneDrive do trabalho. Na primeira vez, mostra os primeiros passos. Pergunta se um colega já usa o DocPilot, para ficarem na mesma equipa. Fecha-se sozinho ao fim de 10 minutos sem uso."
-    ],
-    [
-     "1.0.27",
-     "Sem o SClínico aberto, a mensagem diz logo o que fazer. Se se enganar a criar a palavra-passe, as duas caixas ficam limpas. Aviso em português quando a data não existe."
-    ],
-    [
-     "1.0.26",
-     "Nas atas, «vacinas» encontra também vacina e vacinação; as presenças só se contam quando se sabe quem faltou. Quadradinhos de visto maiores e mais fáceis de ver."
     ]
    ]
   },
   "ZClinico": {
-   "versao": "1.0.36",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-1.0.36/ZClinico-1.0.36.zip",
-   "tamanho": 25531598,
-   "sha256": "bad59e3389fa59770ca8cc592611c54a5056af2856c44c91ac98fbe1a27a4a07",
-   "novidades": "Medicamentos na gravidez: numa marca com várias substâncias, aparece primeiro a de maior risco.\nMedicamentos na gravidez: «benuron» sem hífen também encontra o paracetamol.\nDatas que não existem (por exemplo 31/02) têm uma mensagem que diz porquê.\nBaixa em papel: uma data de nascimento no futuro (por exemplo 15/03/52) não passa; escreva o ano com 4 algarismos.\nAs procuras sem resultado dizem que não encontraram (textos rápidos e ICPC-2).\nTextos rápidos: o texto escolhido lê-se inteiro por baixo da lista.\nUm Enter carregado muito depressa já não escreve o código da procura anterior.\nPedir exames: a roda do rato faz descer a lista, a mensagem do perfil anterior desaparece e explica-se o que acontece aos exames sem número.\nAtalhos: o PIN com Ctrl + F9 está no cimo e diz como funciona.\nA janela dos «Primeiros passos» já não tapa as consultas da gravidez.",
+   "versao": "1.0.39",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-1.0.39/ZClinico-1.0.39.zip",
+   "tamanho": 25862370,
+   "sha256": "ba224ac869fd6e13ccb2f590ad18116be95b41d440588f75cbb15928e192f19d",
+   "novidades": "Com o SClínico aberto dentro do Edge, os atalhos de teclado (S, O, A, P, programas, botões) já funcionam.\nNo Edge, o ZClínico procura sozinho o n.º de utente e pergunta uma vez se é o do utente que tem aberto. Se não o encontrar, ensine onde está com «Ensinar posição».\nO ZClínico já não clica fora da janela do SClínico.\nPedir exames: o perfil «HTA Secundária» mostra o nome de cada exame. À direita fica o que se escreve na pesquisa do SClínico.\nTextos rápidos: «receita» encontra «receituário», e «diab» encontra os textos com «DM» (também hta, dlp, pf e sm).\nTextos rápidos: quando só há textos parecidos, nenhum vem escolhido. Escolha com a seta ↓.\nO separador «Textos» diz como se procura um texto.\nGravidez: «Sem n.º de utente…» desaparece logo que o número aparece.\nAtalhos: a página desce com a roda do rato e as teclas leem-se melhor.\nQuando não há espaço ao lado da ferramenta, os «Primeiros passos» abrem pequenos, com um botão «Abrir».",
    "historico": [
+    [
+     "1.0.39",
+     "Com o SClínico aberto dentro do Edge, os atalhos de teclado (S, O, A, P, programas, botões) já funcionam.\nNo Edge, o ZClínico procura sozinho o n.º de utente e pergunta uma vez se é o do utente que tem aberto. Se não o encontrar, ensine onde está com «Ensinar posição».\nO ZClínico já não clica fora da janela do SClínico.\nPedir exames: o perfil «HTA Secundária» mostra o nome de cada exame. À direita fica o que se escreve na pesquisa do SClínico.\nTextos rápidos: «receita» encontra «receituário», e «diab» encontra os textos com «DM» (também hta, dlp, pf e sm).\nTextos rápidos: quando só há textos parecidos, nenhum vem escolhido. Escolha com a seta ↓.\nO separador «Textos» diz como se procura um texto.\nGravidez: «Sem n.º de utente…» desaparece logo que o número aparece.\nAtalhos: a página desce com a roda do rato e as teclas leem-se melhor.\nQuando não há espaço ao lado da ferramenta, os «Primeiros passos» abrem pequenos, com um botão «Abrir»."
+    ],
+    [
+     "1.0.38",
+     "Com o SClínico aberto dentro do Edge, os atalhos de teclado (S, O, A, P, programas, botões) já funcionam. No Edge, antes de escrever no SClínico, ensine uma vez onde está o n.º de utente com «Ensinar posição».\nPedir exames: o perfil «HTA Secundária» mostra o nome de cada exame. À direita fica o que se escreve na pesquisa do SClínico.\nTextos rápidos: «receita» encontra «receituário», e «diab» encontra os textos com «DM» (também hta, dlp, pf e sm).\nTextos rápidos: quando só há textos parecidos, nenhum vem escolhido. Escolha com a seta ↓.\nO separador «Textos» diz como se procura um texto.\nGravidez: «Sem n.º de utente…» desaparece logo que o número aparece.\nAtalhos: a página desce com a roda do rato e as teclas leem-se melhor.\nQuando não há espaço ao lado da ferramenta, os «Primeiros passos» abrem pequenos, com um botão «Abrir»."
+    ],
+    [
+     "1.0.37",
+     "Pedir exames: o perfil «HTA Secundária» mostra o nome de cada exame. À direita fica o que se escreve na pesquisa do SClínico.\nTextos rápidos: «receita» encontra «receituário», e «diab» encontra os textos com «DM» (também hta, dlp, pf e sm).\nTextos rápidos: quando só há textos parecidos, nenhum vem escolhido. Escolha com a seta ↓.\nO separador «Textos» diz como se procura um texto.\nGravidez: «Sem n.º de utente…» desaparece logo que o número aparece.\nAtalhos: a página desce com a roda do rato e as teclas leem-se melhor.\nQuando não há espaço ao lado da ferramenta, os «Primeiros passos» abrem pequenos, com um botão «Abrir»."
+    ],
     [
      "1.0.36",
      "Medicamentos na gravidez: numa marca com várias substâncias, aparece primeiro a de maior risco.\nMedicamentos na gravidez: «benuron» sem hífen também encontra o paracetamol.\nDatas que não existem (por exemplo 31/02) têm uma mensagem que diz porquê.\nBaixa em papel: uma data de nascimento no futuro (por exemplo 15/03/52) não passa; escreva o ano com 4 algarismos.\nAs procuras sem resultado dizem que não encontraram (textos rápidos e ICPC-2).\nTextos rápidos: o texto escolhido lê-se inteiro por baixo da lista.\nUm Enter carregado muito depressa já não escreve o código da procura anterior.\nPedir exames: a roda do rato faz descer a lista, a mensagem do perfil anterior desaparece e explica-se o que acontece aos exames sem número.\nAtalhos: o PIN com Ctrl + F9 está no cimo e diz como funciona.\nA janela dos «Primeiros passos» já não tapa as consultas da gravidez."
@@ -329,28 +341,20 @@
     [
      "1.0.28",
      "Num computador mais lento, já não diz logo que o pedido de MCDT não está à vista: procura-o durante 3 segundos. Se estiver aberto o registo de resultados em vez do pedido, avisa e não escreve nada. Um toque no Esc pára sempre o pedido de exames, mesmo enquanto o procura."
-    ],
-    [
-     "1.0.27",
-     "Na primeira vez, mostra os primeiros passos: atalho, exames, gravidez e textos rápidos. Antes de escrever um texto, confirma que o utente ainda é o mesmo. Pára de pedir exames se mudar de janela a meio. Apaga sozinho o papel da baixa ao fim de 2 horas. Corrige o registo das grávidas que só tinham a data do parto corrigida."
-    ],
-    [
-     "1.0.26",
-     "No Registo Clínico, o botão do meio do rato abre um menu com textos rápidos, códigos ICPC-2, gravidez e dados do utente. Novos: Baixa em papel e Atalhos."
-    ],
-    [
-     "1.0.25",
-     "Em «Pedir exames» pode escolher o atalho que usa no SClínico: botão do meio, Ctrl + botão direito, ou qualquer um dos dois."
     ]
    ]
   },
   "MGFTools": {
-   "versao": "1.0.17",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFTools-1.0.17/MGFTools-1.0.17.zip",
-   "tamanho": 40383310,
-   "sha256": "346cb5593212bce66664da8200b7c01fb1e67efab20477d4e577f3af7d1958d4",
-   "novidades": "MMSE e MoCA: explica porque é que as perguntas não vêm no MGFTools (direitos de autor) e como juntar a folha oficial.\nMMSE: quando o resultado é igual ao corte de Guerreiro, di-lo.",
+   "versao": "1.0.18",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFTools-1.0.18/MGFTools-1.0.18.zip",
+   "tamanho": 40386062,
+   "sha256": "54f1673dca080dd42a0544509310e72733c8bc12e78da30ccd99a4e7db41be66",
+   "novidades": "Scores: ao parar o rato numa descrição cortada, ela aparece inteira.\nMini-Cog: a explicação do relógio diz «se pediu 8:20».\nMMSE: a frase sobre o corte ficou mais clara.",
    "historico": [
+    [
+     "1.0.18",
+     "Scores: ao parar o rato numa descrição cortada, ela aparece inteira.\nMini-Cog: a explicação do relógio diz «se pediu 8:20».\nMMSE: a frase sobre o corte ficou mais clara."
+    ],
     [
      "1.0.17",
      "MMSE e MoCA: explica porque é que as perguntas não vêm no MGFTools (direitos de autor) e como juntar a folha oficial.\nMMSE: quando o resultado é igual ao corte de Guerreiro, di-lo."
@@ -394,20 +398,20 @@
     [
      "1.0.6",
      "Exames: o botão «Imprimir para o utente» já não aparece cortado. As janelas de escolher uma pasta ou um ficheiro já não ficam tapadas pela barra do MGF+."
-    ],
-    [
-     "1.0.5",
-     "Exames: o mapa volta a aparecer (o fundo do mapa vem agora da Esri)."
     ]
    ]
   },
   "PEMPal": {
-   "versao": "1.0.10",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PEMPal-1.0.10/PEMPal-1.0.10.zip",
-   "tamanho": 31554744,
-   "sha256": "146a8d25845165de684ac73c52edb1e7a87fa0fa67a96997ab192fde2cfc0dd2",
-   "novidades": "Renovar: caixas escritas em letras («dez») ficam assinaladas a vermelho e não passam para a receita.\nDa Guia para a PEM: avisa quando junta um medicamento da mesma família de outro que já está na PEM (por exemplo, duas estatinas), e esse vem sem visto.\nEnquanto lê a PEM aparece «A ler a PEM…».\nO botão do PEMPal chama-se agora «Copiar da PEM para uma guia do PEMPal».\nLigações para o Histórico de receitas e para Atualizar medicação crónica na janela principal.\nReenviar: diz onde se corrige um contacto errado e porque é que o botão está cinzento.\nTirar o «Anular» volta a pôr o medicamento como estava.",
+   "versao": "1.0.11",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PEMPal-1.0.11/PEMPal-1.0.11.zip",
+   "tamanho": 31557164,
+   "sha256": "287bd8e14fb45e1b3dcb534bd76a3305f751e69d92fcb18f42de76855554b211",
+   "novidades": "Por baixo do nome «Ajudante PEM» aparece «parte do PEMPal».\nCom «Reenviar» marcado, uma frase diz o que acontece primeiro e quando pode fazer a folha.",
    "historico": [
+    [
+     "1.0.11",
+     "Por baixo do nome «Ajudante PEM» aparece «parte do PEMPal».\nCom «Reenviar» marcado, uma frase diz o que acontece primeiro e quando pode fazer a folha."
+    ],
     [
      "1.0.10",
      "Renovar: caixas escritas em letras («dez») ficam assinaladas a vermelho e não passam para a receita.\nDa Guia para a PEM: avisa quando junta um medicamento da mesma família de outro que já está na PEM (por exemplo, duas estatinas), e esse vem sem visto.\nEnquanto lê a PEM aparece «A ler a PEM…».\nO botão do PEMPal chama-se agora «Copiar da PEM para uma guia do PEMPal».\nLigações para o Histórico de receitas e para Atualizar medicação crónica na janela principal.\nReenviar: diz onde se corrige um contacto errado e porque é que o botão está cinzento.\nTirar o «Anular» volta a pôr o medicamento como estava."
@@ -451,12 +455,16 @@
    ]
   },
   "CVMais": {
-   "versao": "1.0.4",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/CVMais-1.0.4/CVMais-1.0.4.zip",
-   "tamanho": 42947088,
-   "sha256": "87b5d07e643d7220d8bb5b2af2b124da54d11dc7942db9a249ebbd62845ee1a4",
-   "novidades": "O botão «Mais…» e o «Referir…» passam a abrir também no Citrix. Na janela «Rever» os avisos leem-se por inteiro, e no «Editar o quadro» as colunas alargam com o texto. Correções na leitura das exportações do MIM@UF.",
+   "versao": "1.0.5",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/CVMais-1.0.5/CVMais-1.0.5.zip",
+   "tamanho": 42951610,
+   "sha256": "8346f3bd96762e5c7b00e06acdd5c86ea038243a236a0e6a5c483e5383d196dd",
+   "novidades": "Quando as listas passam a usar o Chrome nesse computador (porque o Edge dá erro a tudo no MIM@UF), o CV+ também o usa.",
    "historico": [
+    [
+     "1.0.5",
+     "Quando as listas passam a usar o Chrome nesse computador (porque o Edge dá erro a tudo no MIM@UF), o CV+ também o usa."
+    ],
     [
      "1.0.4",
      "O botão «Mais…» e o «Referir…» passam a abrir também no Citrix. Na janela «Rever» os avisos leem-se por inteiro, e no «Editar o quadro» as colunas alargam com o texto. Correções na leitura das exportações do MIM@UF."
@@ -480,6 +488,6 @@
    ]
   }
  },
- "numero": 1797507802,
- "assinatura": "8mWgynqM0hnj017UgAUZ4GkrVU7kcYAZRyrRIYypQkL1prA4caTZHE5kaNndqlGQARHUY1XuvN5BSH7F5iwHAg=="
+ "numero": 1797545723,
+ "assinatura": "eqXdcABRB4zlo9zmfm0W9N+527PG92fFKB5wYyKsOCaA0Wa7qtwUHwbcl4rx5vSmTXCXwgu06s0iYHw+BQf9Cg=="
 }
