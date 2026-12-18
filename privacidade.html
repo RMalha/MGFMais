@@ -56,7 +56,7 @@
 </div>
 
 <div class="dentro prosa">
-  <p class="data">Última atualização: 14 de dezembro de 2026</p>
+  <p class="data">Última atualização: 18 de dezembro de 2026</p>
 
   <h2>Quem é o responsável</h2>
   <p>O MGF+ e este site são de Rui Malha, que os faz de forma independente. Para qualquer assunto de privacidade, use o <a href="contacto.html">contacto</a>.</p>
@@ -75,7 +75,7 @@
 
   <h2>O programa MGF+</h2>
   <p>O MGF+ corre no seu computador. Não tem contas e não envia para o autor, nem para ninguém, o que as ferramentas leem.</p>
-  <p>A única ligação que faz sozinho é perguntar a este site que versões há das ferramentas, para avisar quando há uma nova (sempre que a barra abre). Esse pedido não leva dados nenhuns, só o nome e a versão do programa; como em qualquer visita a um site, o alojamento vê o endereço de internet (IP) do computador. Se este site não responder (há redes que o bloqueiam), faz a mesma pergunta à cópia da lista no GitHub, também sem dados nenhuns.</p>
+  <p>A única ligação que faz sozinho é perguntar a este site que versões há das ferramentas, para avisar quando há uma nova (ao abrir a barra e, enquanto está aberta, de 30 em 30 minutos). Esse pedido não leva dados nenhuns, só o nome e a versão do programa; como em qualquer visita a um site, o alojamento vê o endereço de internet (IP) do computador. Se este site não responder (há redes que o bloqueiam), faz a mesma pergunta à cópia da lista no GitHub, também sem dados nenhuns.</p>
   <p>Ao abrir o PEMPal, a barra e o Ajudante PEM perguntam primeiro se o pempal.mgfmais.pt responde, sem enviar dados nenhuns; se não responder, abrem o mesmo PEMPal em pempal.pages.dev.</p>
   <p>O MGF+ e as ferramentas descarregam-se do GitHub (github.com, da Microsoft), onde estão guardados, só quando o pede: ao carregar em «Descarregar» nesta página ou em «Instalar» ou «Atualizar» na barra. Como em qualquer transferência, o GitHub vê o endereço de internet (IP) do computador; o pedido não leva mais nada.</p>
   <p>O que cada ferramenta faz com os dados:</p>
@@ -136,6 +136,7 @@
     <li>Quem sai da equipa deixa de entrar no DocPilot. Mas, se guardou uma cópia dos ficheiros ou ainda abre a pasta, pode conseguir ler os processos: peça à informática que lhe tire o acesso.</li>
     <li>Fica um registo, também encriptado, de quem entrou e de que processos abriu, guardou ou apagou, e quando. Em cada computador ficam os nomes de quem está na equipa e a data da última entrada, para avisar se a equipa mudar.</li>
     <li>«Ler do SClínico» lê o processo que está aberto no Proc. Cli, dentro do próprio Edge, só nas páginas do processo clínico. Não escreve nada no SClínico.</li>
+    <li>«Ler da PEM» lê a Medicação Habitual do utente que está aberto na PEM. Só lê. O nome, a dosagem e a posologia de cada medicamento ficam guardados com o processo, encriptados, até o processo ser apagado; uma leitura nova substitui a anterior. No Edge normal, a resposta passa por um ficheiro nas Transferências, que o programa apaga logo a seguir. Se ficar algum esquecido, apaga-se da vez seguinte em que entrar no DocPilot.</li>
     <li>«Juntar do RSE…» lê o Mapa do RSE e os processos dos sítios que escolher. Só lê. O que lê fica guardado com o processo, encriptado. No Edge normal, a resposta passa por um ficheiro nas Transferências, que o programa apaga logo a seguir. Se ficar algum esquecido, apaga-se ao abrir ou ao fechar o DocPilot, ou pela barra do MGF+.</li>
     <li>A procura faz-se no computador.</li>
   </ul>
@@ -172,7 +173,7 @@
     <p>Encontrou um erro ou tem uma ideia? Escreva para <a href="mailto:mgfmais@proton.me">mgfmais@proton.me</a>.</p>
     <p><strong>Ajuda:</strong> <a href="ferramentas.html">como se usa cada ferramenta</a> · <a href="contacto.html">Contacto</a></p>
     <nav aria-label="Condições"><a href="creditos.html">Créditos e licenças</a><a href="privacidade.html">Privacidade</a><a href="privacidade.html#cookies">Cookies</a><a href="termos.html">Termos e direitos de autor</a></nav>
-    <p>© 2026 Rui Malha. Todos os direitos reservados.</p>
+    <p>© 2026 Rui Malha. Licenças e direitos: ver os <a href="termos.html">termos</a>.</p>
   </div>
 </footer>
 </div>
@@ -193,7 +194,7 @@
   <ul>
     <li><a class="ir" href="ferramentas.html#pempal"><img src="img/pempal.svg" alt="" width="34" height="34"><span class="nome">PEMPal</span></a>
         <button class="ajuda" type="button" popovertarget="b-pempal" aria-label="O que faz o PEMPal">?</button>
-        <div class="balao" id="b-pempal" popover><strong>PEMPal</strong>Tudo o que é medicação: a Guia Terapêutica, a antibioterapia, as doses pediátricas, as estatinas e o Ajudante PEM.</div></li>
+        <div class="balao" id="b-pempal" popover><strong>PEMPal</strong>Tudo o que é medicação: a Guia Terapêutica, a antibioterapia, as estatinas e o Ajudante PEM.</div></li>
     <li><a class="ir" href="ferramentas.html#popupdoc"><img src="img/popupdoc.svg" alt="" width="34" height="34"><span class="nome">Pop-Up Doc</span></a>
         <button class="ajuda" type="button" popovertarget="b-popupdoc" aria-label="O que faz o Pop-Up Doc">?</button>
         <div class="balao" id="b-popupdoc" popover><strong>Pop-Up Doc</strong>Diz se o utente aberto no SClínico está em alguma lista de incumpridores e o que falta fazer.</div></li>
@@ -205,7 +206,7 @@
         <div class="balao" id="b-zclinico" popover><strong>ZClínico</strong>Ferramentas para o SClínico: as datas das consultas de saúde infantil e da gravidez, os perfis de exames, os textos rápidos e a baixa em papel.</div></li>
     <li><a class="ir" href="ferramentas.html#docpilot"><img src="img/docpilot.svg" alt="" width="34" height="34"><span class="nome">DocPilot</span></a>
         <button class="ajuda" type="button" popovertarget="b-docpilot" aria-label="O que faz o DocPilot">?</button>
-        <div class="balao" id="b-docpilot" popover><strong>DocPilot</strong>Procura dentro de um processo clínico em PDF.</div></li>
+        <div class="balao" id="b-docpilot" popover><strong>DocPilot</strong>Guarda o processo do utente encriptado, mostra um resumo e procura nas consultas.</div></li>
     <li><a class="ir" href="ferramentas.html#mgftools"><img src="img/mgftools.svg" alt="" width="34" height="34"><span class="nome">MGFTools</span></a>
         <button class="ajuda" type="button" popovertarget="b-mgftools" aria-label="O que faz o MGFTools">?</button>
         <div class="balao" id="b-mgftools" popover><strong>MGFTools</strong>Para a consulta: folhetos do Guia Prático de Saúde, scores, testes de memória, exercícios para casa e onde fazer exames pelo SNS.</div></li>

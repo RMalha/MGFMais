@@ -370,10 +370,6 @@
           <li>«Copiar as datas» copia tudo, para colar onde precisar.</li>
           <li>Para dar aos pais as atividades que ajudam o desenvolvimento da criança, escolha a idade em «Folha para os pais» e carregue em «Imprimir». Depois de calcular as datas, a idade já vem escolhida.</li>
         </ol>
-        <figure>
-          <img src="img/zclinico-infantil.png" width="1067" height="870" loading="lazy" alt="O separador Saúde infantil do ZClínico com as datas de dez consultas, calculadas para uma data de nascimento de exemplo, e as datas em que a criança faz 2, 3, 4, 5, 6, 8, 10, 12 e 15 anos.">
-          <figcaption>A saúde infantil, com uma data de nascimento de exemplo. A verde, as idades com vacinas.</figcaption>
-        </figure>
         <div class="a-saber">
           <p>Não guarda nada: a data que escreve desaparece quando fecha a janela.</p>
           <p>O texto da folha para os pais vem do Programa Nacional de Saúde Infantil e Juvenil, escrito de maneira mais simples.</p>
@@ -403,10 +399,6 @@
           <li>«Imprimir datas (PDF)» faz o papel para dar à grávida. Numa gravidez nova, «Limpar dados» apaga o que estava guardado.</li>
           <li>«Medicamentos na gravidez» abre uma janela de pesquisa. Escreva o nome do medicamento ou a marca (por exemplo «ibuprofeno» ou «Brufen») e clique num resultado. Aparecem a categoria australiana (A, B, C, D ou X) e o que ela quer dizer, a nota da TGA e, quando existe, a nota da apresentação. Se as duas não disserem o mesmo, vale a categoria australiana. Só aparecem os medicamentos que se vendem em Portugal.</li>
         </ol>
-        <figure>
-          <img src="img/zclinico-gravidez.png" width="1668" height="954" loading="lazy" alt="O separador Gravidez do ZClínico, com uma última menstruação de exemplo: a data provável do parto, as datas dos exames de cada trimestre e as seis consultas, com a lista do que fazer na quarta consulta aberta.">
-          <figcaption>A gravidez, com dados de exemplo.</figcaption>
-        </figure>
         <div class="a-saber">
           <p>Com o Programa de Saúde Materna aberto no SClínico, «Ler do SClínico» lê também a última menstruação e a data provável do parto corrigida.</p>
           <p>Mais rápido: no Programa de Saúde Materna, carregue com o botão do meio do rato e escolha «Ler a DUM e a DPP». O ZClínico abre na Gravidez, já com as datas. Num portátil sem botão do meio: Ctrl + botão direito.</p>
@@ -507,10 +499,11 @@
         <h2>DocPilot</h2>
         <span class="estado">Disponível</span>
       </header>
-      <p class="resumo">Lê um processo clínico exportado em PDF e ajuda a encontrar o que lá está, mostrando as consultas que interessam, por ordem, com as palavras encontradas destacadas.</p>
+      <p class="resumo">Lê o processo clínico do utente, mostra um resumo e ajuda a encontrar o que lá está: as consultas que interessam, por ordem, com as palavras encontradas destacadas.</p>
       <h3>Para que serve</h3>
       <ul>
-        <li><strong>Medicamento:</strong> já tomou? Em que datas?</li>
+        <li><strong>Resumo:</strong> a medicação, os problemas ativos, onde o utente é seguido e as próximas consultas.</li>
+        <li><strong>Medicamento:</strong> já foi receitado ou referido? Em que datas?</li>
         <li><strong>Classe de fármacos:</strong> que estatinas, que IECA já tomou.</li>
         <li><strong>Diagnóstico:</strong> todas as consultas em que é referido.</li>
         <li><strong>Reações a um medicamento:</strong> as consultas em que o medicamento aparece, com as linhas que falam de queixas, intolerância ou abandono assinaladas.</li>
@@ -518,10 +511,10 @@
       </ul>
       <h3>Como se usa</h3>
       <ol class="passos">
-        <li>Com o processo do utente aberto no Proc. Cli do SClínico, carregue em «Ler do SClínico». Também pode carregar em «Importar PDF…» e escolher um processo exportado.</li>
+        <li>Com o processo do utente aberto no Proc. Cli do SClínico, carregue em «Ler do SClínico». O processo abre no separador «Resumo».</li>
+        <li>Para juntar a medicação habitual ao resumo, abra-a na PEM e carregue em «Ler da PEM».</li>
         <li>Para juntar o que o utente tem nos hospitais e noutras ULS, abra o RSE dele e carregue em «Juntar do RSE…». Escolha os sítios e carregue em «Ler os escolhidos».</li>
-        <li>Escolha o que quer procurar e escreva.</li>
-        <li>Carregue em «Procurar».</li>
+        <li>Para procurar, abra o separador «Procurar nas consultas». Escolha o que quer procurar, escreva e carregue em «Procurar».</li>
         <li>Para tirar um processo do programa, carregue em «apagar este processo».</li>
       </ol>
       <div class="a-saber">
@@ -546,10 +539,12 @@
         <li><strong>Memória:</strong> o Mini-Cog, e folhas de registo do MMSE e do MoCA, que somam os pontos e os interpretam.</li>
         <li><strong>Exercícios para casa:</strong> programas por área e por problema (ombro, joelho, coluna…), com imagens, séries e repetições, numa folha para dar ao utente.</li>
         <li><strong>Exames:</strong> onde fazer um exame pelo SNS (análises, raio-X, ecografias, TAC, ECG e outros), do local convencionado mais perto para o mais longe, com morada, telefone e mapa. Faz uma folha para o utente com os 10 locais mais perto.</li>
+        <li><strong>Paliativos:</strong> procura um sintoma, um fármaco ou uma palavra no Guia Prático do Controlo Sintomático da SPMI e abre a página.</li>
+        <li><strong>Amamentação:</strong> procura um medicamento ou uma planta no e-lactancia.org e abre a ficha no navegador, com o risco para a amamentação.</li>
       </ul>
       <h3>Como se usa</h3>
       <ol class="passos">
-        <li>Na barra, clique em MGFTools e escolha o separador: Folhetos, Scores, Memória, Exercícios ou Exames.</li>
+        <li>Na barra, clique em MGFTools e escolha o separador: Folhetos, Scores, Memória, Exercícios, Exames, Paliativos ou Amamentação.</li>
         <li>Folhetos: escreva o que procura e clique no folheto. Abre em PDF, pronto a imprimir.</li>
         <li>Scores e memória: escolha o score e responda. O resultado aparece à medida que responde; «Copiar para o processo» copia uma linha para colar no SClínico.</li>
         <li>Exercícios: escolha a área e o problema, mude as séries e as repetições se quiser, e carregue em «Fazer a folha».</li>
@@ -605,7 +600,7 @@
     <p>Encontrou um erro ou tem uma ideia? Escreva para <a href="mailto:mgfmais@proton.me">mgfmais@proton.me</a>.</p>
     <p><strong>Ajuda:</strong> <a href="ferramentas.html">como se usa cada ferramenta</a> · <a href="contacto.html">Contacto</a></p>
     <nav aria-label="Condições"><a href="creditos.html">Créditos e licenças</a><a href="privacidade.html">Privacidade</a><a href="privacidade.html#cookies">Cookies</a><a href="termos.html">Termos e direitos de autor</a></nav>
-    <p>© 2026 Rui Malha. Todos os direitos reservados.</p>
+    <p>© 2026 Rui Malha. Licenças e direitos: ver os <a href="termos.html">termos</a>.</p>
   </div>
 </footer>
 </div>
@@ -626,7 +621,7 @@
   <ul>
     <li><a class="ir" href="#pempal"><img src="img/pempal.svg" alt="" width="34" height="34"><span class="nome">PEMPal</span></a>
         <button class="ajuda" type="button" popovertarget="b-pempal" aria-label="O que faz o PEMPal">?</button>
-        <div class="balao" id="b-pempal" popover><strong>PEMPal</strong>Tudo o que é medicação: a Guia Terapêutica, a antibioterapia, as doses pediátricas, as estatinas e o Ajudante PEM.</div></li>
+        <div class="balao" id="b-pempal" popover><strong>PEMPal</strong>Tudo o que é medicação: a Guia Terapêutica, a antibioterapia, as estatinas e o Ajudante PEM.</div></li>
     <li><a class="ir" href="#popupdoc"><img src="img/popupdoc.svg" alt="" width="34" height="34"><span class="nome">Pop-Up Doc</span></a>
         <button class="ajuda" type="button" popovertarget="b-popupdoc" aria-label="O que faz o Pop-Up Doc">?</button>
         <div class="balao" id="b-popupdoc" popover><strong>Pop-Up Doc</strong>Diz se o utente aberto no SClínico está em alguma lista de incumpridores e o que falta fazer.</div></li>
@@ -638,7 +633,7 @@
         <div class="balao" id="b-zclinico" popover><strong>ZClínico</strong>Ferramentas para o SClínico: as datas das consultas de saúde infantil e da gravidez, os perfis de exames, os textos rápidos e a baixa em papel.</div></li>
     <li><a class="ir" href="#docpilot"><img src="img/docpilot.svg" alt="" width="34" height="34"><span class="nome">DocPilot</span></a>
         <button class="ajuda" type="button" popovertarget="b-docpilot" aria-label="O que faz o DocPilot">?</button>
-        <div class="balao" id="b-docpilot" popover><strong>DocPilot</strong>Procura dentro de um processo clínico em PDF.</div></li>
+        <div class="balao" id="b-docpilot" popover><strong>DocPilot</strong>Guarda o processo do utente encriptado, mostra um resumo e procura nas consultas.</div></li>
     <li><a class="ir" href="#mgftools"><img src="img/mgftools.svg" alt="" width="34" height="34"><span class="nome">MGFTools</span></a>
         <button class="ajuda" type="button" popovertarget="b-mgftools" aria-label="O que faz o MGFTools">?</button>
         <div class="balao" id="b-mgftools" popover><strong>MGFTools</strong>Para a consulta: folhetos do Guia Prático de Saúde, scores, testes de memória, exercícios para casa e onde fazer exames pelo SNS.</div></li>
