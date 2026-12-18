@@ -1,14 +1,18 @@
 {
  "formato": 1,
- "atualizado": "2026-12-17",
+ "atualizado": "2026-12-18",
  "ferramentas": {
   "MGF+": {
-   "versao": "1.0.38",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.38/MGFMais-1.0.38.zip",
-   "tamanho": 16809478,
-   "sha256": "ee7ebb960f2f27104a7ae1eefe103114814db3e8ef7f6af1de376bd94a8b078a",
-   "novidades": "«Primeiros passos»: «Encolher» passou a ser um botão.",
+   "versao": "1.0.39",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.0.39/MGFMais-1.0.39.zip",
+   "tamanho": 16814801,
+   "sha256": "dac3f211547e86c017817f4dc14234d5ae02084204ff44436caf1d9862b86fb4",
+   "novidades": "O histórico de receitas abre numa janela.\nO aviso de que o MGF+ está no OneDrive ficou mais claro.",
    "historico": [
+    [
+     "1.0.39",
+     "O histórico de receitas abre numa janela.\nO aviso de que o MGF+ está no OneDrive ficou mais claro."
+    ],
     [
      "1.0.38",
      "«Primeiros passos»: «Encolher» passou a ser um botão."
@@ -52,20 +56,20 @@
     [
      "1.0.28",
      "O leque do ZClínico tem mais três botões: Textos, Baixa em papel e Atalhos."
-    ],
-    [
-     "1.0.27",
-     "A barra encolhe duas vezes: primeiro ficam só os logótipos, depois ficam mais pequenos."
     ]
    ]
   },
   "IDEasy": {
-   "versao": "1.0.32",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.32/IDEasy-1.0.32.zip",
-   "tamanho": 43955929,
-   "sha256": "f5ef4b6546abe5a0a0bf5e555762f6292bad1afad066a94bb7ee82efb0cdf276",
-   "novidades": "O registo do MIM@UF antigo apaga-se uma vez e deixa de crescer sem fim. Ao abri-lo, diz para onde o enviar (mgfmais@proton.me) e pede para ver antes que não tem nomes nem números de utentes.\n«Primeiros passos»: «Encolher» passou a ser um botão.",
+   "versao": "1.0.33",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.0.33/IDEasy-1.0.33.zip",
+   "tamanho": 43965175,
+   "sha256": "fcfa8a4a11d67c8c0144dd7baf3570e693038c527a43fa1287eeb0303df3e342",
+   "novidades": "Se o Edge falhar no MIM@UF, experimenta o Chrome, e ao contrário.\nQuando alguma coisa falha, há um botão «Tentar outra vez».\nCom a palavra-passe errada, não insiste, para não bloquear a conta.\nA lista dos internamentos evitáveis já não traz a causa.",
    "historico": [
+    [
+     "1.0.33",
+     "Se o Edge falhar no MIM@UF, experimenta o Chrome, e ao contrário.\nQuando alguma coisa falha, há um botão «Tentar outra vez».\nCom a palavra-passe errada, não insiste, para não bloquear a conta.\nA lista dos internamentos evitáveis já não traz a causa."
+    ],
     [
      "1.0.32",
      "O registo do MIM@UF antigo apaga-se uma vez e deixa de crescer sem fim. Ao abri-lo, diz para onde o enviar (mgfmais@proton.me) e pede para ver antes que não tem nomes nem números de utentes.\n«Primeiros passos»: «Encolher» passou a ser um botão."
@@ -109,20 +113,20 @@
     [
      "1.0.22",
      "Quando o MIM@UF mostra mais do que uma unidade, o programa pergunta qual é a sua."
-    ],
-    [
-     "1.0.21",
-     "A roda do rato já não muda as listas de escolha sem querer."
     ]
    ]
   },
   "PopUpDoc": {
-   "versao": "1.0.31",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.31/PopUpDoc-1.0.31.zip",
-   "tamanho": 37343646,
-   "sha256": "a2abb004cc4dd5a1eec05408a9ae6700ea2bdc0bb68a4fd6bf1640568ce292c4",
-   "novidades": "O registo do MIM@UF passa a ser limpo da mesma maneira no IDEasy e no CV+.\n«Primeiros passos»: «Encolher» passou a ser um botão.",
+   "versao": "1.0.32",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.0.32/PopUpDoc-1.0.32.zip",
+   "tamanho": 37327608,
+   "sha256": "c82bcbdfc025839af52cb0124858f1edd491320822856f46bfb54d93eb243088",
+   "novidades": "Se o Edge falhar no MIM@UF, experimenta o Chrome, e ao contrário.\nQuando alguma coisa falha, há um botão «Tentar outra vez».\nCom a palavra-passe errada, não insiste, para não bloquear a conta.",
    "historico": [
+    [
+     "1.0.32",
+     "Se o Edge falhar no MIM@UF, experimenta o Chrome, e ao contrário.\nQuando alguma coisa falha, há um botão «Tentar outra vez».\nCom a palavra-passe errada, não insiste, para não bloquear a conta."
+    ],
     [
      "1.0.31",
      "O registo do MIM@UF passa a ser limpo da mesma maneira no IDEasy e no CV+.\n«Primeiros passos»: «Encolher» passou a ser um botão."
@@ -166,20 +170,20 @@
     [
      "1.0.21",
      "Em «Escolher listas», o botão «Fechar» fica sempre à vista."
-    ],
-    [
-     "1.0.20",
-     "Quando o MIM@UF mostra mais do que uma unidade, o programa pergunta qual é a sua."
     ]
    ]
   },
   "AjudantePEM": {
-   "versao": "1.0.24",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-1.0.24/AjudantePEM-1.0.24.zip",
-   "tamanho": 31512477,
-   "sha256": "12aeb0f8999e56db8a412887ff85095aec2b27cf126771a8eaf7e4d1fe6e53dc",
-   "novidades": "«Primeiros passos»: «Encolher» passou a ser um botão.",
+   "versao": "1.0.25",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-1.0.25/AjudantePEM-1.0.25.zip",
+   "tamanho": 31547737,
+   "sha256": "b29751a12a8c41ed4cbccc28c4a8f4a280d9fe4e35f040a8f98723d95b2d6def",
+   "novidades": "O histórico de receitas abre numa janela do programa.\nAvisa se houve medicamentos que não conseguiu ler.\nRenovar: só calcula as caixas quando percebe a posologia toda. Antes podia contar mal.",
    "historico": [
+    [
+     "1.0.25",
+     "O histórico de receitas abre numa janela do programa.\nAvisa se houve medicamentos que não conseguiu ler.\nRenovar: só calcula as caixas quando percebe a posologia toda. Antes podia contar mal."
+    ],
     [
      "1.0.24",
      "«Primeiros passos»: «Encolher» passou a ser um botão."
@@ -223,20 +227,20 @@
     [
      "1.0.14",
      "PEMPal com máximo semanal (metotrexato) e frequências «dias alternados» e «2x por semana»."
-    ],
-    [
-     "1.0.13",
-     "Textos mais simples e avisos mais claros."
     ]
    ]
   },
   "DocPilot": {
-   "versao": "1.0.41",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.41/DocPilot-1.0.41.zip",
-   "tamanho": 38685662,
-   "sha256": "f69004ab2411024ed09e0bf195ca96973fecce2de850a63909bd9407a3ea41c2",
-   "novidades": "Os cliques no SClínico ficam sempre dentro da janela dele.\n«Primeiros passos»: «Encolher» passou a ser um botão.",
+   "versao": "1.0.42",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.0.42/DocPilot-1.0.42.zip",
+   "tamanho": 38720122,
+   "sha256": "39861615fa1799a184759c43a78464c842b7b25fcd8114ae01ce389bac5a1bf0",
+   "novidades": "O Resumo do utente mostra quatro cartões, numa janela maior, e as doses com vírgula aparecem certas.\nAtestado: avisa quando a posologia pode estar incompleta e pergunta antes de fechar.\nO que copia não fica no histórico do Windows.\nInformação médica (SVI 7): o «Ler do SClínico» foi corrigido.\nSe a cópia de um utente não abrir, fica de lado 3 meses em vez de se apagar.",
    "historico": [
+    [
+     "1.0.42",
+     "O Resumo do utente mostra quatro cartões, numa janela maior, e as doses com vírgula aparecem certas.\nAtestado: avisa quando a posologia pode estar incompleta e pergunta antes de fechar.\nO que copia não fica no histórico do Windows.\nInformação médica (SVI 7): o «Ler do SClínico» foi corrigido.\nSe a cópia de um utente não abrir, fica de lado 3 meses em vez de se apagar."
+    ],
     [
      "1.0.41",
      "Os cliques no SClínico ficam sempre dentro da janela dele.\n«Primeiros passos»: «Encolher» passou a ser um botão."
@@ -280,20 +284,20 @@
     [
      "1.0.30",
      "Atas: também aprende as listas que estão numa tabela (por exemplo «Equipa | Ausências»), com um nome por linha. Tira «Dra.», «Enfª» e «Secret.» dos nomes. Lê datas mal escritas, como «07//01 / 2026». Se não houver data no início da ata, avisa em vez de usar outra data do texto. Não é preciso ter a lista dos presentes: bastam os convocados e os ausentes."
-    ],
-    [
-     "1.0.29",
-     "«Ler do SClínico» e «Juntar do RSE…» funcionam mesmo com as páginas em separadores diferentes do Edge. Se o processo clínico estiver num separador de trás, pergunta primeiro se é esse o utente. Dos centros de saúde de outras ULS traz também as análises. Se um hospital disser que o utente não existe lá, passa logo ao seguinte."
     ]
    ]
   },
   "ZClinico": {
-   "versao": "1.0.40",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-1.0.40/ZClinico-1.0.40.zip",
-   "tamanho": 25863634,
-   "sha256": "b6c2d408598ec359ffda81f9e9d6cc31b7c054e978c567b2fbd3fd84826861d0",
-   "novidades": "Textos rápidos e códigos ICPC: com a caixa vazia, nenhum vem escolhido, para um Enter sem querer não escrever nada. Escolha com a seta ↓.\nAtalhos: por baixo de «Atualizar sozinha» diz quando a agenda se atualiza.\n«Primeiros passos»: «Encolher» passou a ser um botão.",
+   "versao": "1.0.41",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-1.0.41/ZClinico-1.0.41.zip",
+   "tamanho": 28490249,
+   "sha256": "316ce1b3519d7e560fffce60692a9f4d32863ab1e9e42d8b8b2c81e6cdf69c5e",
+   "novidades": "Novo: «Medicação de hoje da PEM». Passa para o P o que escolher. Confirme no P antes de gravar.\nPedir exames: os exames são mais fáceis de encontrar.\nMedicamentos na gravidez: algumas notas foram acertadas, e «rennie» já não mostra o enalapril.",
    "historico": [
+    [
+     "1.0.41",
+     "Novo: «Medicação de hoje da PEM». Passa para o P o que escolher. Confirme no P antes de gravar.\nPedir exames: os exames são mais fáceis de encontrar.\nMedicamentos na gravidez: algumas notas foram acertadas, e «rennie» já não mostra o enalapril."
+    ],
     [
      "1.0.40",
      "Textos rápidos e códigos ICPC: com a caixa vazia, nenhum vem escolhido, para um Enter sem querer não escrever nada. Escolha com a seta ↓.\nAtalhos: por baixo de «Atualizar sozinha» diz quando a agenda se atualiza.\n«Primeiros passos»: «Encolher» passou a ser um botão."
@@ -337,10 +341,6 @@
     [
      "1.0.30",
      "No SClínico, escreva a abreviatura de um texto rápido (por exemplo hta.s) e carregue em Espaço ou Enter: aparece o texto, como no ClinicoMais. Pode desligar em «Textos». Pode escrever o PIN da assinatura das receitas com Ctrl + F9. Vem desligado: ligue-o em «Atalhos». O PIN fica só na memória, no máximo 10 minutos, e esquece-se ao bloquear o ecrã ou com 3 minutos sem mexer no computador. Os modelos SOAP, os códigos ICPC-2 e «Copiar dados do utente» já não dizem que o Registo Clínico está fechado quando está aberto. Antes de escrever, o ZClínico volta a confirmar que o utente é o mesmo. Um toque no Esc pára sempre."
-    ],
-    [
-     "1.0.29",
-     "Os modelos SOAP, os códigos ICPC-2 e «Copiar dados do utente» já não dizem que o Registo Clínico está fechado quando está aberto: o ZClínico procura-o durante 3 segundos. Antes de escrever, volta a confirmar que o utente é o mesmo. Um toque no Esc pára sempre."
     ]
    ]
   },
@@ -402,12 +402,16 @@
    ]
   },
   "PEMPal": {
-   "versao": "1.0.12",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PEMPal-1.0.12/PEMPal-1.0.12.zip",
-   "tamanho": 31558147,
-   "sha256": "bbe7a7ff7d43b0bf8c8eb9fc825d266b3e5c06743ee2f568d6e3fc629fd4c0de",
-   "novidades": "«Primeiros passos»: «Encolher» passou a ser um botão.",
+   "versao": "1.0.13",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PEMPal-1.0.13/PEMPal-1.0.13.zip",
+   "tamanho": 31595008,
+   "sha256": "c8b238a22f81718b24ef7cbdfbedd49388d57cae8bc5cf5d8e4635b56bd71dbd",
+   "novidades": "O histórico de receitas abre numa janela do programa.\nAvisa se houve medicamentos que não conseguiu ler.\nRenovar: só calcula as caixas quando percebe a posologia toda. Antes podia contar mal.",
    "historico": [
+    [
+     "1.0.13",
+     "O histórico de receitas abre numa janela do programa.\nAvisa se houve medicamentos que não conseguiu ler.\nRenovar: só calcula as caixas quando percebe a posologia toda. Antes podia contar mal."
+    ],
     [
      "1.0.12",
      "«Primeiros passos»: «Encolher» passou a ser um botão."
@@ -451,20 +455,20 @@
     [
      "1.0.2",
      "Máximo semanal (metotrexato, alendronato, risedronato); frequências «dias alternados» e «2x por semana»."
-    ],
-    [
-     "1.0.1",
-     "Textos mais simples e avisos mais claros."
     ]
    ]
   },
   "CVMais": {
-   "versao": "1.0.6",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/CVMais-1.0.6/CVMais-1.0.6.zip",
-   "tamanho": 42953813,
-   "sha256": "bc2c2d426257e58f42464997c89a7619574e4a45ebee013e6051cb6894bd5a09",
-   "novidades": "O registo do MIM@UF antigo apaga-se uma vez e deixa de crescer sem fim. Ao abri-lo, diz para onde o enviar (mgfmais@proton.me) e pede para ver antes que não tem nomes nem números de utentes.",
+   "versao": "1.0.7",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/CVMais-1.0.7/CVMais-1.0.7.zip",
+   "tamanho": 42963003,
+   "sha256": "d8664e4fb4e1575cd27f2221debbc1dc5578271dd76325d43f4596546f82d969",
+   "novidades": "Se o Edge falhar no MIM@UF, experimenta o Chrome, e ao contrário.\nQuando alguma coisa falha, há um botão «Tentar outra vez».\nCom a palavra-passe errada, não insiste, para não bloquear a conta.",
    "historico": [
+    [
+     "1.0.7",
+     "Se o Edge falhar no MIM@UF, experimenta o Chrome, e ao contrário.\nQuando alguma coisa falha, há um botão «Tentar outra vez».\nCom a palavra-passe errada, não insiste, para não bloquear a conta."
+    ],
     [
      "1.0.6",
      "O registo do MIM@UF antigo apaga-se uma vez e deixa de crescer sem fim. Ao abri-lo, diz para onde o enviar (mgfmais@proton.me) e pede para ver antes que não tem nomes nem números de utentes."
@@ -496,6 +500,6 @@
    ]
   }
  },
- "numero": 1797548602,
- "assinatura": "9kBq2ZVWlyreIhesybdnvO/lxy55yRXve99apQRWr4Gf46amCxlExS2x9PAgCyP5/xN7Oofenvln4bhvRAtTBg=="
+ "numero": 1797591966,
+ "assinatura": "aNxgAqeMQhp9WeqsK4iXbi4SFvcMajblq/Q4OHcjoYf7jczjcE5I8tdvxxEE2K4rZRHNAYQVvio+FXP58hTaDw=="
 }
