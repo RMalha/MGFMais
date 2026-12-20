@@ -67,14 +67,25 @@
       <h3>Como se usa</h3>
       <ol class="passos">
         <li>Abra o MGF+. A barra aparece do lado direito do ecrã.</li>
-        <li>Na primeira vez, pergunta onde guardar as listas e os resultados da unidade. Escolha uma pasta partilhada da unidade, na rede ou no OneDrive do trabalho, para todos verem o mesmo. Se não sabe qual é, carregue em «Só neste computador»: pode mudar depois. Ou pergunte a quem trata dos computadores da unidade.</li>
-        <li>Depois abre-se a janela «Ferramentas»: marque as que quer usar e carregue em «Instalar as escolhidas».</li>
+        <li>Na primeira vez, pergunta «Qual é a sua função?». Escolha Médico, Enfermeiro ou Assistente técnico: a barra mostra só as <a href="#funcoes">ferramentas dessa função</a>.</li>
+        <li>Depois, pergunta onde guardar as listas e os resultados da unidade. Escolha uma pasta partilhada da unidade, na rede ou no OneDrive do trabalho, para todos verem o mesmo. Se não sabe qual é, carregue em «Só neste computador»: pode mudar depois. Ou pergunte a quem trata dos computadores da unidade.</li>
+        <li>Por fim, abre-se a janela «Ferramentas»: marque as que quer usar e carregue em «Instalar as escolhidas».</li>
         <li>Clique numa ferramenta para a abrir. O «?» ao lado explica o que ela faz e como se usa.</li>
       </ol>
       <div class="a-saber">
         <p>A seta do cimo encolhe a barra: na primeira vez ficam só os logótipos, na segunda ficam mais pequenos. A seta para a esquerda volta a abri-la. O X fecha o MGF+; as ferramentas abertas continuam abertas.</p>
-        <p>Quando há uma versão nova, aparece «versão nova» no botão da ferramenta, e ela atualiza-se ao abrir.</p>
-        <p>Por agora, as ferramentas são sobretudo para médicos. Em breve poderá haver ferramentas para enfermeiras e enfermeiros de família e para assistentes técnicos.</p>
+        <p>Quando há uma versão nova, a ferramenta atualiza-se antes de abrir. Se não conseguir, por exemplo sem internet, o MGF+ avisa e abre a que já tem. Só não abre se essa versão tiver um problema grave conhecido: tem de a atualizar primeiro.</p>
+      </div>
+      <h3 id="funcoes">O que muda com a sua função</h3>
+      <p>A barra muda de nome e de logótipo e mostra só as ferramentas da sua função. Algumas mudam de nome. O programa a instalar é o mesmo para todos.</p>
+      <ul>
+        <li><strong>Médico (MGF+):</strong> PEMPal, Pop-Up Doc, IDEasy, MClínico, DocPilot, MGFTools e CV+. O MClínico é o ZClínico.</li>
+        <li><strong>Enfermeiro (EGF+):</strong> PopUpEnf, IDEasy, ZClínico, EnfPilot e EGFTools. O ZClínico não mostra os pedidos de exames, a baixa em papel, a medicação de hoje da PEM nem o PIN da PEM.</li>
+        <li><strong>Assistente técnico (AGF+):</strong> PopUpAT, IDEasy, ATPilot e ATTools. O ATPilot tem só as atas e os documentos da unidade. O ATTools tem só os folhetos e os exames.</li>
+      </ul>
+      <p>Para mudar a função, clique em «Função», no fundo da barra. Nesta página, as ferramentas mantêm os nomes que já tinham, como ZClínico e DocPilot.</p>
+      <div class="a-saber">
+        <p>A função só arruma o ecrã. Não é uma palavra-passe nem impede ninguém de abrir o resto.</p>
       </div>
     </section>
 
@@ -282,6 +293,7 @@
         <span class="estado">Disponível</span>
       </header>
       <p class="resumo">Com um utente aberto no SClínico, diz se ele está em alguma lista de indicadores por cumprir e o que é preciso fazer para o cumprir.</p>
+      <p>Para os enfermeiros chama-se PopUpEnf; para os assistentes técnicos, PopUpAT.</p>
       <h3>Para que serve</h3>
       <ul>
         <li>Para aproveitar a consulta: saber, sem sair do SClínico, que o utente tem a hemoglobina glicada em falta, o rastreio por fazer ou a tensão por registar.</li>
@@ -354,7 +366,7 @@
         <span class="estado">Disponível</span>
       </header>
       <p class="resumo">Ferramentas para usar ao lado do SClínico: as datas das consultas de saúde infantil e as da gravidez, os perfis de exames, que se pedem no SClínico de uma só vez, os textos rápidos e a baixa em papel. Ao clicar no ZClínico abre-se um leque para escolher.</p>
-      <p>Trabalha ao lado do SClínico, mas não é um programa da SPMS.</p>
+      <p>Para os médicos chama-se MClínico. Trabalha ao lado do SClínico, mas não é um programa da SPMS.</p>
 
       <div class="sub" id="saude-infantil">
         <header>
@@ -510,9 +522,10 @@
         <span class="estado">Disponível</span>
       </header>
       <p class="resumo">Lê o processo clínico do utente, mostra um resumo e ajuda a encontrar o que lá está: as consultas que interessam, por ordem, com as palavras encontradas destacadas.</p>
+      <p>Para os enfermeiros chama-se EnfPilot e não mostra o que é só do médico: ler da PEM, copiar para o PEMPal, codificar no «A», o atestado e a informação médica (SVI 7). Para os assistentes técnicos chama-se ATPilot e não tem os processos: procura só nas atas e nos documentos da unidade.</p>
       <h3>Para que serve</h3>
       <ul>
-        <li><strong>Resumo:</strong> a medicação, os problemas ativos, onde o utente é seguido e as próximas consultas.</li>
+        <li><strong>Resumo:</strong> a medicação, os problemas ativos, onde o utente é seguido, as referenciações e as próximas consultas.</li>
         <li><strong>Medicamento:</strong> já foi receitado ou referido? Em que datas?</li>
         <li><strong>Classe de fármacos:</strong> que estatinas, que IECA já tomou.</li>
         <li><strong>Diagnóstico:</strong> todas as consultas em que é referido.</li>
@@ -525,6 +538,7 @@
         <li>Para juntar a medicação habitual ao resumo, abra-a na PEM e carregue em «Ler da PEM».</li>
         <li>Para juntar o que o utente tem nos hospitais e noutras ULS, abra o RSE dele e carregue em «Juntar do RSE…». Escolha os sítios e carregue em «Ler os escolhidos».</li>
         <li>Para procurar, abra o separador «Procurar nas consultas». Escolha o que quer procurar, escreva e carregue em «Procurar».</li>
+        <li>Para fazer o atestado de doenças crónicas ou a informação médica (SVI 7) para a Segurança Social, carregue em «Documentos» e escolha (só médicos).</li>
         <li>Para tirar um processo do programa, carregue em «apagar este processo».</li>
       </ol>
       <div class="a-saber">
@@ -542,6 +556,7 @@
         <span class="estado">Disponível</span>
       </header>
       <p class="resumo">Para a consulta: folhetos do Guia Prático de Saúde para dar ao utente, scores clínicos, testes de memória, folhas de exercícios para casa e onde fazer os exames pelo SNS.</p>
+      <p>Para os enfermeiros chama-se EGFTools. Para os assistentes técnicos chama-se ATTools e tem só os folhetos e os exames.</p>
       <h3>Para que serve</h3>
       <ul>
         <li><strong>Folhetos:</strong> os 251 folhetos do Guia Prático de Saúde da APMGF (2.ª edição portuguesa, 2025), um a um, prontos a imprimir. Procura-se pelo nome, e os que usa mais ficam nos favoritos.</li>
