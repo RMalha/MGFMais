@@ -52,8 +52,8 @@
 
 /* ------------------------------------------------------------------ página das ferramentas: uma janela por ferramenta */
 .ferramentas-lista { padding-bottom: 3rem; }
+:where(.ferramenta) { --cor: var(--marca); }
 .ferramenta {
-  --cor: var(--marca);
   background: var(--branco); border-radius: 18px; box-shadow: var(--sombra-janela); overflow: hidden;
   padding: 0 clamp(1rem, 3vw, 1.6rem) 1.7rem; margin-bottom: 1.4rem;
 }

@@ -1,14 +1,18 @@
 {
  "formato": 1,
- "atualizado": "2026-12-20",
+ "atualizado": "2026-12-22",
  "ferramentas": {
   "MGF+": {
-   "versao": "1.1.0",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-1.1.0/MGFMais-1.1.0.zip",
-   "tamanho": 17096473,
-   "sha256": "0fe6abe9d220e218bcff681e78f71d8f5595201e45f30766a7713d110bb47d65",
-   "novidades": "Novo: escolha a sua função (médico, enfermeiro ou assistente técnico) e a barra mostra só as ferramentas que lhe servem.\nA barra chama-se EGF+ para os enfermeiros e AGF+ para os assistentes técnicos. Para os médicos, continua MGF+.\nAlgumas ferramentas mudam de nome: para os médicos, o ZClínico passa a chamar-se MClínico. São as mesmas.\nPara mudar a função: «Função», no fundo da barra.\nSe houver uma versão nova, cada ferramenta atualiza-se antes de abrir.",
+   "versao": "2.0.0",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-2.0.0/MGFMais-2.0.0.zip",
+   "tamanho": 17145507,
+   "sha256": "e8197ac8b0d24cc54d6788de3f333f9e62dae156d002896eebeafd3d2951932b",
+   "novidades": "Novo para os enfermeiros: «Registo por perfis», no EClínico.\nNovo para os médicos: «Vagas», no MClínico.\nNovo para os assistentes técnicos: o AClínico, na barra. Mostra as vagas de um ou mais profissionais.\nPara os enfermeiros, o ZClínico chama-se agora EClínico. O que lá guardou continua.\nA barra já pode ficar deitada: carregue em «Barra horizontal», no fundo da barra.\nPara a minimizar, carregue no traço «—», ao lado do ✕. Para a abrir outra vez, carregue no quadrado pequeno.\nCom a barra encolhida, «Atualizar» aparece por cima de «Sobre» quando há versões novas. Carregue nele para pôr tudo na última versão.\nAs janelas que se abrem da barra já aparecem inteiras, sem ser preciso arrastá-las, também com o Windows a 125 % ou 150 %.",
    "historico": [
+    [
+     "2.0.0",
+     "Novo para os enfermeiros: «Registo por perfis», no EClínico.\nNovo para os médicos: «Vagas», no MClínico.\nNovo para os assistentes técnicos: o AClínico, na barra. Mostra as vagas de um ou mais profissionais.\nPara os enfermeiros, o ZClínico chama-se agora EClínico. O que lá guardou continua.\nA barra já pode ficar deitada: carregue em «Barra horizontal», no fundo da barra.\nPara a minimizar, carregue no traço «—», ao lado do ✕. Para a abrir outra vez, carregue no quadrado pequeno.\nCom a barra encolhida, «Atualizar» aparece por cima de «Sobre» quando há versões novas. Carregue nele para pôr tudo na última versão.\nAs janelas que se abrem da barra já aparecem inteiras, sem ser preciso arrastá-las, também com o Windows a 125 % ou 150 %."
+    ],
     [
      "1.1.0",
      "Novo: escolha a sua função (médico, enfermeiro ou assistente técnico) e a barra mostra só as ferramentas que lhe servem.\nA barra chama-se EGF+ para os enfermeiros e AGF+ para os assistentes técnicos. Para os médicos, continua MGF+.\nAlgumas ferramentas mudam de nome: para os médicos, o ZClínico passa a chamar-se MClínico. São as mesmas.\nPara mudar a função: «Função», no fundo da barra.\nSe houver uma versão nova, cada ferramenta atualiza-se antes de abrir."
@@ -52,20 +56,20 @@
     [
      "1.0.30",
      "A atualização do MGF+ já não fica presa quando uma barra antiga ficou aberta às escondidas. Se a atualização falhar a meio, volta a versão que tinha."
-    ],
-    [
-     "1.0.29",
-     "Há uma ferramenta nova: o CV+, para escrever o currículo do internato. Depois de atualizar, mostra o que mudou em cada ferramenta. No «?» de quatro ferramentas há um botão para ver o passo a passo. Só aceita versões novas assinadas pelo autor. As listas do MIM@UF podem ficar no OneDrive do trabalho. Apaga sozinho os ficheiros temporários com dados de utentes."
     ]
    ]
   },
   "IDEasy": {
-   "versao": "1.1.0",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-1.1.0/IDEasy-1.1.0.zip",
-   "tamanho": 44205169,
-   "sha256": "c2cabb18c597be28e571983c93ecaa6f87f7606f5afa2791878f920bfa871da2",
-   "novidades": "A explicação de oito indicadores foi corrigida, pelos documentos oficiais.\nAs explicações das listas de incumpridores também foram conferidas.",
+   "versao": "2.0.0",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-2.0.0/IDEasy-2.0.0.zip",
+   "tamanho": 44215971,
+   "sha256": "ded43e96dc3d54d0c6038e5ccd152d76e1cb3f92790f1e660c81b9dd4a485763",
+   "novidades": "A partir do dia 21 de cada mês, já traz os indicadores e as listas do mês anterior: é quando o MIM@UF os tem. Até aqui, trazia os de há dois meses.\nO Excel dos incumpridores fica pronto muito mais depressa.\nAs janelas já cabem em ecrãs mais pequenos.",
    "historico": [
+    [
+     "2.0.0",
+     "A partir do dia 21 de cada mês, já traz os indicadores e as listas do mês anterior: é quando o MIM@UF os tem. Até aqui, trazia os de há dois meses.\nO Excel dos incumpridores fica pronto muito mais depressa.\nAs janelas já cabem em ecrãs mais pequenos."
+    ],
     [
      "1.1.0",
      "A explicação de oito indicadores foi corrigida, pelos documentos oficiais.\nAs explicações das listas de incumpridores também foram conferidas."
@@ -109,20 +113,20 @@
     [
      "1.0.24",
      "Conta os internamentos evitáveis no IDE. O Excel e o PDF dizem quem são os utentes, com a causa. A lista de incumpridores pode sair por número de falhas. Se a atualização das listas for interrompida, continua de onde ficou. Na primeira vez, mostra os primeiros passos. Pergunta se um colega já tem as listas, para não as ir buscar outra vez. A palavra-passe do MIM@UF fica encriptada."
-    ],
-    [
-     "1.0.23",
-     "Sem rede, diz que não chegou ao MIM@UF e deixa tentar outra vez. A folha dos incumpridores diz de que indicador é."
     ]
    ]
   },
   "PopUpDoc": {
-   "versao": "1.1.0",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-1.1.0/PopUpDoc-1.1.0.zip",
-   "tamanho": 37628924,
-   "sha256": "e80a3c2207d41f07fd0b63bbf3e62a617364fa0f55fd166297217f5ab157d5c5",
-   "novidades": "O aviso diz o número do utente e a hora, para não o confundir com o utente seguinte.\nAs explicações das listas foram conferidas com os documentos oficiais dos indicadores.\nPara os enfermeiros chama-se PopUpEnf e para os assistentes técnicos PopUpAT.",
+   "versao": "2.0.0",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-2.0.0/PopUpDoc-2.0.0.zip",
+   "tamanho": 37644246,
+   "sha256": "2c11ba40faf3cae1d2679d477ed37eded053d41708ccad1c6f63d6946064c253",
+   "novidades": "A partir do dia 21 de cada mês, as listas já trazem o mês anterior: é quando o MIM@UF o tem. Até aqui, traziam o de há dois meses.\nIr buscar as listas já funciona depois de o Edge se atualizar.\nAs janelas já cabem em ecrãs mais pequenos, com os botões sempre à vista.",
    "historico": [
+    [
+     "2.0.0",
+     "A partir do dia 21 de cada mês, as listas já trazem o mês anterior: é quando o MIM@UF o tem. Até aqui, traziam o de há dois meses.\nIr buscar as listas já funciona depois de o Edge se atualizar.\nAs janelas já cabem em ecrãs mais pequenos, com os botões sempre à vista."
+    ],
     [
      "1.1.0",
      "O aviso diz o número do utente e a hora, para não o confundir com o utente seguinte.\nAs explicações das listas foram conferidas com os documentos oficiais dos indicadores.\nPara os enfermeiros chama-se PopUpEnf e para os assistentes técnicos PopUpAT."
@@ -166,20 +170,20 @@
     [
      "1.0.23",
      "Separa os indicadores que contam para o IDE dos que não contam. Se a atualização das listas for interrompida, continua de onde ficou. Na primeira vez, mostra os primeiros passos. Pergunta se um colega já tem as listas, para não as ir buscar outra vez. A palavra-passe do MIM@UF fica encriptada."
-    ],
-    [
-     "1.0.22",
-     "Sem o SClínico aberto, a mensagem diz logo o que fazer. A caixa do n.º de utente tem nome. Sem rede, pode tentar outra vez. Explica porque está um utente na lista da HbA1c."
     ]
    ]
   },
   "AjudantePEM": {
-   "versao": "1.1.0",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-1.1.0/AjudantePEM-1.1.0.zip",
-   "tamanho": 32134576,
-   "sha256": "2eeca1c1d6fca518bfdf9b97d26f0ff06229c35008165a25895cbebf53ab2e70",
-   "novidades": "No Edge, a medicação habitual vem na mesma leitura das receitas. Por isso, o Edge deve perguntar menos vezes por «Permitir».\nAvisa, a laranja, se vir outro utente aberto no SClínico.\nAs listas compridas deslizam e os botões ficam sempre à vista.\nSe a PEM não responder, diz que não sabe se anulou, juntou ou reenviou, em vez de dizer que falhou. Confirme na PEM.",
+   "versao": "2.0.0",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-2.0.0/AjudantePEM-2.0.0.zip",
+   "tamanho": 31813028,
+   "sha256": "ddfe3f069bcfb7768793d2cfb839a2eda8e3cbffe55437f35dc6c615cca8ee7c",
+   "novidades": "O Ajudante PEM já não avisa quando o SClínico tem outro utente aberto: confirme na PEM que é o utente certo. O aviso saiu para ver se o Ajudante PEM deixa de fechar sozinho depois de abrir a lista.\nAs «Doses pediátricas» voltaram, só como tabela. A calculadora pelo peso continua suspensa.\nAbre mais depressa.",
    "historico": [
+    [
+     "2.0.0",
+     "O Ajudante PEM já não avisa quando o SClínico tem outro utente aberto: confirme na PEM que é o utente certo. O aviso saiu para ver se o Ajudante PEM deixa de fechar sozinho depois de abrir a lista.\nAs «Doses pediátricas» voltaram, só como tabela. A calculadora pelo peso continua suspensa.\nAbre mais depressa."
+    ],
     [
      "1.1.0",
      "No Edge, a medicação habitual vem na mesma leitura das receitas. Por isso, o Edge deve perguntar menos vezes por «Permitir».\nAvisa, a laranja, se vir outro utente aberto no SClínico.\nAs listas compridas deslizam e os botões ficam sempre à vista.\nSe a PEM não responder, diz que não sabe se anulou, juntou ou reenviou, em vez de dizer que falhou. Confirme na PEM."
@@ -223,20 +227,20 @@
     [
      "1.0.16",
      "Mostra o nome do utente antes de juntar medicamentos à PEM e antes de anular. Quadradinhos de visto maiores e mais fáceis de ver."
-    ],
-    [
-     "1.0.15",
-     "A roda do rato já não muda o motivo de anular sem querer."
     ]
    ]
   },
   "DocPilot": {
-   "versao": "1.1.0",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-1.1.0/DocPilot-1.1.0.zip",
-   "tamanho": 39267998,
-   "sha256": "fd917340ecb16f1ae1f8bd6a57728ca83fd4f7d2dd48a55df4cb32266dfd926e",
-   "novidades": "As análises vêm agora só da tabela de resultados, com a data do resultado. Antes aparecia a data do pedido e podiam faltar análises.\nVale a pena ler outra vez os processos já guardados, com «Juntar do RSE…» ou «Ler do SClínico».\nTensão arterial: se houver duas diferentes no mesmo dia, não passa nenhuma para o PEMPal nem para o SVI 7, e avisa.\nO «Resumo» mostra as referenciações que encontrar. Confirme-as no SClínico.\nO atestado de doenças crónicas e a informação médica (SVI 7) estão agora em «Documentos».\nO n.º do BI ou do cartão de cidadão passa a ser lido do SClínico. Confirme-o no documento do utente.\nCódigos no «A»: cada um demora uns segundos. Confira-os antes de gravar.\nO registo de acessos guarda quantos códigos pôs no «A», e não quais.\nPara os enfermeiros chama-se EnfPilot e para os assistentes técnicos ATPilot.",
+   "versao": "2.0.0",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-2.0.0/DocPilot-2.0.0.zip",
+   "tamanho": 39333579,
+   "sha256": "ec67476f8d00bf5caa13c9868b5007eec82c5c6f6fab69d6b553d7b5071ca989",
+   "novidades": "Para ler o processo há agora um só botão: «Ler do RSE», em vez de «Ler do SClínico» e «Juntar do RSE…».\nTraz o centro de saúde, os hospitais e as outras ULS. Primeiro, no SClínico, carregue em «RSE AP».\nDa primeira vez, diga qual é o centro de saúde da sua unidade.\nPode trazer também os relatórios de ecografias, TAC, ECG e outros exames: ponha o visto em «Relatórios de exames (exceto análises clínicas)». Vê-os em «Análises e exames».\nAbre mais depressa e demora menos a juntar as consultas novas.",
    "historico": [
+    [
+     "2.0.0",
+     "Para ler o processo há agora um só botão: «Ler do RSE», em vez de «Ler do SClínico» e «Juntar do RSE…».\nTraz o centro de saúde, os hospitais e as outras ULS. Primeiro, no SClínico, carregue em «RSE AP».\nDa primeira vez, diga qual é o centro de saúde da sua unidade.\nPode trazer também os relatórios de ecografias, TAC, ECG e outros exames: ponha o visto em «Relatórios de exames (exceto análises clínicas)». Vê-os em «Análises e exames».\nAbre mais depressa e demora menos a juntar as consultas novas."
+    ],
     [
      "1.1.0",
      "As análises vêm agora só da tabela de resultados, com a data do resultado. Antes aparecia a data do pedido e podiam faltar análises.\nVale a pena ler outra vez os processos já guardados, com «Juntar do RSE…» ou «Ler do SClínico».\nTensão arterial: se houver duas diferentes no mesmo dia, não passa nenhuma para o PEMPal nem para o SVI 7, e avisa.\nO «Resumo» mostra as referenciações que encontrar. Confirme-as no SClínico.\nO atestado de doenças crónicas e a informação médica (SVI 7) estão agora em «Documentos».\nO n.º do BI ou do cartão de cidadão passa a ser lido do SClínico. Confirme-o no documento do utente.\nCódigos no «A»: cada um demora uns segundos. Confira-os antes de gravar.\nO registo de acessos guarda quantos códigos pôs no «A», e não quais.\nPara os enfermeiros chama-se EnfPilot e para os assistentes técnicos ATPilot."
@@ -280,20 +284,20 @@
     [
      "1.0.32",
      "Novo separador «Resumo»: ao abrir um utente, mostra a medicação, os problemas ativos, onde é seguido e as próximas consultas, e diz de onde veio cada coisa. «Ler da PEM» traz a Medicação Habitual da PEM aberta; sem ela, mostra o que foi receitado nos últimos 12 meses. Nos utentes já guardados, carregue outra vez em «Ler do SClínico» para ver as receitas e os problemas. «Juntar do RSE» guarda também as consultas marcadas nos hospitais. Atas: também aprende as listas que estão numa tabela (por exemplo «Equipa | Ausências»), com um nome por linha. Tira «Dra.», «Enfª» e «Secret.» dos nomes. Lê datas mal escritas, como «07//01 / 2026». Se não houver data no início da ata, avisa em vez de usar outra data do texto. Não é preciso ter a lista dos presentes: bastam os convocados e os ausentes. As Atas já não ficam presas com uma ata muito grande ou estranha, e um ficheiro da equipa estragado já não as impede de abrir."
-    ],
-    [
-     "1.0.31",
-     "Novo separador «Resumo»: ao abrir um utente, mostra a medicação, os problemas ativos, onde é seguido e as próximas consultas, e diz de onde veio cada coisa. «Ler da PEM» traz a Medicação Habitual da PEM aberta; sem ela, mostra o que foi receitado nos últimos 12 meses. Nos utentes já guardados, carregue outra vez em «Ler do SClínico» para ver as receitas e os problemas. «Juntar do RSE» guarda também as consultas marcadas nos hospitais. Atas: também aprende as listas que estão numa tabela (por exemplo «Equipa | Ausências»), com um nome por linha. Tira «Dra.», «Enfª» e «Secret.» dos nomes. Lê datas mal escritas, como «07//01 / 2026». Se não houver data no início da ata, avisa em vez de usar outra data do texto. Não é preciso ter a lista dos presentes: bastam os convocados e os ausentes."
     ]
    ]
   },
   "ZClinico": {
-   "versao": "1.1.0",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-1.1.0/ZClinico-1.1.0.zip",
-   "tamanho": 28807468,
-   "sha256": "eaa1ab028abed5cd34ea9911db98e884a5715444c0e23a95cac346cfaef2cab1",
-   "novidades": "Para os médicos, chama-se agora MClínico. É a mesma ferramenta.\nOs textos automáticos ligam-se em «Textos», no botão «Ligar».\nSe um texto não entrar no SClínico, carregue em «Copiar o registo», em «Textos», para pedir ajuda.\nCódigos no «A»: cada um demora uns segundos. Confira-os antes de gravar.\nPedir exames: o perfil «HTA Secundária» tem uma lista nova, com 11 exames. Se o mudou à mão, fica como o tem.\nEm teste: colar os exames em vez de os escrever. Liga-se em «Pedir exames».\nGravidez e pedido de exames: confere se o utente aberto no SClínico ainda é o mesmo.\nPara os enfermeiros, deixam de aparecer «Pedir exames» e a baixa.",
+   "versao": "2.0.0",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-2.0.0/ZClinico-2.0.0.zip",
+   "tamanho": 29366093,
+   "sha256": "e6842d9187d57092d438e7154070dfaa226ccb12c96993307a4b99d67a60500b",
+   "novidades": "Enfermeiros, «Registo por perfis»: escolha os perfis, responda e confirme. As intervenções ficam registadas no SClínico.\nPeça autorização à sua unidade antes de usar o registo por perfis. No fim, confira no SClínico o que ficou gravado.\nMédicos e assistentes técnicos, «Vagas»: na «Marcação de Consultas», escolha os meses e os profissionais e carregue em «Ver vagas». Abre-se um calendário com as vagas de cada dia.\nSó mostra as vagas: não marca consultas nem guarda nomes de utentes. Antes de marcar, confirme no SClínico.\nAssistentes técnicos, «Lista de amanhã» (no «Mais…» do AClínico): com o SClínico no primeiro ecrã do Módulo Administrativo, guarda neste computador as marcações do dia seguinte, um PDF por profissional, e bloqueia o computador no fim.\nMédicos, «Pedir exames»: cada exame cola-se de uma vez, em vez de se escrever letra a letra. É mais rápido e já não há opção para escolher.",
    "historico": [
+    [
+     "2.0.0",
+     "Enfermeiros, «Registo por perfis»: escolha os perfis, responda e confirme. As intervenções ficam registadas no SClínico.\nPeça autorização à sua unidade antes de usar o registo por perfis. No fim, confira no SClínico o que ficou gravado.\nMédicos e assistentes técnicos, «Vagas»: na «Marcação de Consultas», escolha os meses e os profissionais e carregue em «Ver vagas». Abre-se um calendário com as vagas de cada dia.\nSó mostra as vagas: não marca consultas nem guarda nomes de utentes. Antes de marcar, confirme no SClínico.\nAssistentes técnicos, «Lista de amanhã» (no «Mais…» do AClínico): com o SClínico no primeiro ecrã do Módulo Administrativo, guarda neste computador as marcações do dia seguinte, um PDF por profissional, e bloqueia o computador no fim.\nMédicos, «Pedir exames»: cada exame cola-se de uma vez, em vez de se escrever letra a letra. É mais rápido e já não há opção para escolher."
+    ],
     [
      "1.1.0",
      "Para os médicos, chama-se agora MClínico. É a mesma ferramenta.\nOs textos automáticos ligam-se em «Textos», no botão «Ligar».\nSe um texto não entrar no SClínico, carregue em «Copiar o registo», em «Textos», para pedir ajuda.\nCódigos no «A»: cada um demora uns segundos. Confira-os antes de gravar.\nPedir exames: o perfil «HTA Secundária» tem uma lista nova, com 11 exames. Se o mudou à mão, fica como o tem.\nEm teste: colar os exames em vez de os escrever. Liga-se em «Pedir exames».\nGravidez e pedido de exames: confere se o utente aberto no SClínico ainda é o mesmo.\nPara os enfermeiros, deixam de aparecer «Pedir exames» e a baixa."
@@ -337,20 +341,20 @@
     [
      "1.0.32",
      "Pedir exames: perfil novo «Demência (norma DGS)», com as análises e a TAC da Norma 053/2011 da DGS. O hemograma, o ácido fólico e a glicose passam a ir pelo código, que é mais rápido."
-    ],
-    [
-     "1.0.31",
-     "Textos rápidos escritos no próprio SClínico, como no ClinicoMais: ligue o visto em «Textos», escreva a abreviatura (por exemplo hta.s) e carregue em Espaço ou Enter. Vem desligado. Pode escrever o PIN da assinatura das receitas com Ctrl + F9. Vem desligado: ligue-o em «Atalhos». O PIN fica só na memória, no máximo 10 minutos, e esquece-se ao bloquear o ecrã ou com 3 minutos sem mexer no computador. Os modelos SOAP, os códigos ICPC-2 e «Copiar dados do utente» já não dizem que o Registo Clínico está fechado quando está aberto. Antes de escrever, o ZClínico volta a confirmar que o utente é o mesmo. Um toque no Esc pára sempre."
     ]
    ]
   },
   "MGFTools": {
-   "versao": "1.1.0",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFTools-1.1.0/MGFTools-1.1.0.zip",
-   "tamanho": 40628685,
-   "sha256": "dcb2a973a4c615b83dff4a7a352daee0974451622587cd9b9a9863a9ec70be78",
-   "novidades": "Exercícios: a folha traz a data e, se quiser, o nome do utente.\nA folha de exercícios apaga-se sozinha ao fim de 2 horas, se o MGF+ ou o MGFTools estiver aberto.\nScores: a taxa de filtração (TFG) aparece com duas casas decimais.\nPara os enfermeiros chama-se EGFTools e para os assistentes técnicos ATTools.",
+   "versao": "2.0.0",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFTools-2.0.0/MGFTools-2.0.0.zip",
+   "tamanho": 40637518,
+   "sha256": "d01f777c427a4ddd6bca13eed0bf0cfd76593c986a42822dc17903d2f1820575",
+   "novidades": "As janelas já cabem em ecrãs mais pequenos, com os botões sempre à vista e menos textos cortados.",
    "historico": [
+    [
+     "2.0.0",
+     "As janelas já cabem em ecrãs mais pequenos, com os botões sempre à vista e menos textos cortados."
+    ],
     [
      "1.1.0",
      "Exercícios: a folha traz a data e, se quiser, o nome do utente.\nA folha de exercícios apaga-se sozinha ao fim de 2 horas, se o MGF+ ou o MGFTools estiver aberto.\nScores: a taxa de filtração (TFG) aparece com duas casas decimais.\nPara os enfermeiros chama-se EGFTools e para os assistentes técnicos ATTools."
@@ -394,20 +398,20 @@
     [
      "1.0.8",
      "Textos mais simples e avisos mais claros."
-    ],
-    [
-     "1.0.7",
-     "Exames: o botão «Imprimir para o utente» já não aparece cortado. As janelas de escolher uma pasta ou um ficheiro já não ficam tapadas pela barra do MGF+. O programa passa também a abrir sempre pelo mesmo ficheiro (o mesmo da barra), para os antivírus dos hospitais não o estranharem a cada atualização."
     ]
    ]
   },
   "PEMPal": {
-   "versao": "1.1.0",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PEMPal-1.1.0/PEMPal-1.1.0.zip",
-   "tamanho": 31853981,
-   "sha256": "d6ae73dafe04e1d01223cac1b6819c01dc60efe9714a4098878eeb5ee4beff2a",
-   "novidades": "No Edge, a medicação habitual vem na mesma leitura das receitas. Por isso, o Edge deve perguntar menos vezes por «Permitir».\nAs listas compridas deslizam e os botões ficam sempre à vista.\nSe a PEM não responder, diz que não sabe se anulou, juntou ou reenviou, em vez de dizer que falhou. Confirme na PEM.\nAs doses pediátricas aparecem como «(suspensas)».",
+   "versao": "2.0.0",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PEMPal-2.0.0/PEMPal-2.0.0.zip",
+   "tamanho": 31862377,
+   "sha256": "1f177f722215f096af85908edff9a868d77d5dd6feb43d51264baeb06bc3383e",
+   "novidades": "As «Doses pediátricas» voltaram, só como tabela. A calculadora pelo peso continua suspensa.\nAbre mais depressa.",
    "historico": [
+    [
+     "2.0.0",
+     "As «Doses pediátricas» voltaram, só como tabela. A calculadora pelo peso continua suspensa.\nAbre mais depressa."
+    ],
     [
      "1.1.0",
      "No Edge, a medicação habitual vem na mesma leitura das receitas. Por isso, o Edge deve perguntar menos vezes por «Permitir».\nAs listas compridas deslizam e os botões ficam sempre à vista.\nSe a PEM não responder, diz que não sabe se anulou, juntou ou reenviou, em vez de dizer que falhou. Confirme na PEM.\nAs doses pediátricas aparecem como «(suspensas)»."
@@ -451,20 +455,20 @@
     [
      "1.0.4",
      "Mostra o nome do utente antes de juntar medicamentos à PEM e antes de anular. Quadradinhos de visto maiores e mais fáceis de ver."
-    ],
-    [
-     "1.0.3",
-     "A roda do rato já não muda o motivo de anular sem querer."
     ]
    ]
   },
   "CVMais": {
-   "versao": "1.1.0",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/CVMais-1.1.0/CVMais-1.1.0.zip",
-   "tamanho": 43202486,
-   "sha256": "1297c9c83c79f5cefa54ac74b6c888acc83724eef5225c3a995377c667aef89b",
-   "novidades": "Rastreios: as idades foram corrigidas. Mamografia dos 45 aos 74 anos, colo do útero dos 30 aos 69.",
+   "versao": "2.0.0",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/CVMais-2.0.0/CVMais-2.0.0.zip",
+   "tamanho": 43214622,
+   "sha256": "0f31a6b62e45e677cac400b4407c33880a4c1ea9a85fef97dfe566b7ada7bf90",
+   "novidades": "A partir do dia 21 de cada mês, os dados do MIM@UF já trazem o mês anterior.\nAs janelas já cabem em ecrãs mais pequenos e exportar o currículo demora menos.",
    "historico": [
+    [
+     "2.0.0",
+     "A partir do dia 21 de cada mês, os dados do MIM@UF já trazem o mês anterior.\nAs janelas já cabem em ecrãs mais pequenos e exportar o currículo demora menos."
+    ],
     [
      "1.1.0",
      "Rastreios: as idades foram corrigidas. Mamografia dos 45 aos 74 anos, colo do útero dos 30 aos 69."
@@ -504,6 +508,6 @@
    ]
   }
  },
- "numero": 1797769417,
- "assinatura": "s/5X13oswT82QZ5Je7EEG0IkiCKOXqKwX9gLDBkvWnTMK8u6f6hNn3m60lIkURRX0ROnE6txUHWxLMh9A6PqBQ=="
+ "numero": 1797908048,
+ "assinatura": "vf1Vz2iMYjrLz/G1WYQlSnYkQV0K/gq/ASw3eSW8EBWtRDPbM1yXNbwqTu8bZTSvJWLkcbjXs/a+oX19FM/3Dw=="
 }

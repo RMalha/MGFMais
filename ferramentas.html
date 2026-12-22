@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ferramentas do MGF+ — para que servem e como se usam</title>
-<meta name="description" content="O que faz cada ferramenta do MGF+ e como se usa, passo a passo: PEMPal (Guia Terapêutica, consulta rápida e Ajudante PEM), Pop-Up Doc, IDEasy, ZClínico, DocPilot, MGFTools e CV+.">
+<meta name="description" content="O que faz cada ferramenta do MGF+ e como se usa, passo a passo: PEMPal (Guia Terapêutica, consulta rápida e Ajudante PEM), Pop-Up Doc, IDEasy, MClínico, EClínico e AClínico, DocPilot, MGFTools e CV+.">
 <link rel="canonical" href="https://mgfmais.pt/ferramentas">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_PT">
 <meta property="og:site_name" content="MGF+">
 <meta property="og:title" content="Ferramentas do MGF+ — para que servem e como se usam">
-<meta property="og:description" content="O que faz cada ferramenta do MGF+ e como se usa, passo a passo: PEMPal (Guia Terapêutica, consulta rápida e Ajudante PEM), Pop-Up Doc, IDEasy, ZClínico, DocPilot, MGFTools e CV+.">
+<meta property="og:description" content="O que faz cada ferramenta do MGF+ e como se usa, passo a passo: PEMPal (Guia Terapêutica, consulta rápida e Ajudante PEM), Pop-Up Doc, IDEasy, MClínico, EClínico e AClínico, DocPilot, MGFTools e CV+.">
 <meta property="og:url" content="https://mgfmais.pt/ferramentas">
 <meta property="og:image" content="https://mgfmais.pt/img/barra.png">
 <meta name="theme-color" content="#1d5c6a">
@@ -74,16 +74,18 @@
       </ol>
       <div class="a-saber">
         <p>A seta do cimo encolhe a barra: na primeira vez ficam só os logótipos, na segunda ficam mais pequenos. A seta para a esquerda volta a abri-la. O X fecha o MGF+; as ferramentas abertas continuam abertas.</p>
+        <p>Se a barra tapar alguma coisa, carregue em «Barra horizontal», no fundo: fica deitada. «Barra vertical» volta a pô-la em pé.</p>
+        <p>Também a pode minimizar: carregue no traço, ao lado do X. Fica só um quadrado pequeno. Clique nele para a abrir outra vez.</p>
         <p>Quando há uma versão nova, a ferramenta atualiza-se antes de abrir. Se não conseguir, por exemplo sem internet, o MGF+ avisa e abre a que já tem. Só não abre se essa versão tiver um problema grave conhecido: tem de a atualizar primeiro.</p>
       </div>
       <h3 id="funcoes">O que muda com a sua função</h3>
       <p>A barra muda de nome e de logótipo e mostra só as ferramentas da sua função. Algumas mudam de nome. O programa a instalar é o mesmo para todos.</p>
       <ul>
-        <li><strong>Médico (MGF+):</strong> PEMPal, Pop-Up Doc, IDEasy, MClínico, DocPilot, MGFTools e CV+. O MClínico é o ZClínico.</li>
-        <li><strong>Enfermeiro (EGF+):</strong> PopUpEnf, IDEasy, ZClínico, EnfPilot e EGFTools. O ZClínico não mostra os pedidos de exames, a baixa em papel, a medicação de hoje da PEM nem o PIN da PEM.</li>
-        <li><strong>Assistente técnico (AGF+):</strong> PopUpAT, IDEasy, ATPilot e ATTools. O ATPilot tem só as atas e os documentos da unidade. O ATTools tem só os folhetos e os exames.</li>
+        <li><strong>Médico (MGF+):</strong> PEMPal, Pop-Up Doc, IDEasy, MClínico, DocPilot, MGFTools e CV+.</li>
+        <li><strong>Enfermeiro (EGF+):</strong> PopUpEnf, IDEasy, EClínico, EnfPilot e EGFTools. O EClínico é a mesma ferramenta que o MClínico, com o «Registo por perfis». Não mostra as «Vagas», os pedidos de exames, a baixa em papel, a medicação de hoje da PEM nem o PIN da PEM.</li>
+        <li><strong>Assistente técnico (AGF+):</strong> PopUpAT, IDEasy, AClínico, ATPilot e ATTools. O AClínico tem só as «Vagas» e a «Lista de amanhã». O ATPilot tem só as atas e os documentos da unidade. O ATTools tem só os folhetos e os exames.</li>
       </ul>
-      <p>Para mudar a função, clique em «Função», no fundo da barra. Nesta página, as ferramentas mantêm os nomes que já tinham, como ZClínico e DocPilot.</p>
+      <p>Para mudar a função, clique em «Função», no fundo da barra. Nesta página, as ferramentas têm os nomes que o médico vê, como MClínico e DocPilot.</p>
       <div class="a-saber">
         <p>A função só arruma o ecrã. Não é uma palavra-passe nem impede ninguém de abrir o resto.</p>
       </div>
@@ -161,9 +163,10 @@
           <header>
             <img src="img/pempal-pediatria.svg" alt="" width="40" height="40">
             <h4>Doses pediátricas</h4>
-            <span class="estado prova">Suspensa</span>
+            <span class="estado">Disponível</span>
           </header>
-          <p>Esta ferramenta está suspensa enquanto aguardamos a resposta do INFARMED a um pedido de esclarecimento sobre ela. Volta quando houver resposta.</p>
+          <p>Uma tabela para consulta: a dose por kg ou por idade, as tomas por dia, a dose máxima, as apresentações e a fonte de cada medicamento. Não pede o peso nem faz contas. A calculadora pelo peso continua suspensa.</p>
+          <div class="botoes"><a class="botao botao--sec" href="https://pempal.mgfmais.pt/pempal#doses-pediatricas" rel="noopener">Abrir as doses pediátricas</a></div>
         </div>
 
         <div class="opcao" id="estatinas">
@@ -358,33 +361,36 @@
       </div>
     </section>
 
-    <!-- ============================================================ ZClínico -->
+    <!-- ============================================================ MClínico, EClínico e AClínico (o id e as capturas de ecrã ficam «zclinico») -->
     <section class="ferramenta cor-zclinico" id="zclinico">
       <header>
-        <img src="img/zclinico.svg" alt="" width="72" height="72">
-        <h2>ZClínico</h2>
+        <img src="img/mclinico.png" alt="" width="72" height="72">
+        <img src="img/eclinico.png" alt="" width="72" height="72">
+        <img src="img/aclinico.png" alt="" width="72" height="72">
+        <h2>MClínico, EClínico e AClínico</h2>
         <span class="estado">Disponível</span>
       </header>
-      <p class="resumo">Ferramentas para usar ao lado do SClínico: as datas das consultas de saúde infantil e as da gravidez, os perfis de exames, que se pedem no SClínico de uma só vez, os textos rápidos e a baixa em papel. Ao clicar no ZClínico abre-se um leque para escolher.</p>
-      <p>Para os médicos chama-se MClínico. Trabalha ao lado do SClínico, mas não é um programa da SPMS.</p>
+      <p class="resumo">Para usar ao lado do SClínico: datas da saúde infantil e da gravidez, perfis de exames, textos rápidos, baixa em papel, registo de enfermagem por perfis e vagas. Ao clicar, abre-se um leque para escolher. O AClínico abre logo as «Vagas».</p>
+      <p>É a mesma ferramenta: MClínico para os médicos, EClínico para os enfermeiros e AClínico para os assistentes técnicos. Antes chamava-se ZClínico. Trabalha ao lado do SClínico, mas não é um programa da SPMS.</p>
+      <p>Só o MClínico tem os pedidos de exames, a baixa em papel, a medicação de hoje da PEM e o PIN da PEM. Só o EClínico tem o «Registo por perfis». O AClínico tem só as «Vagas» e a «Lista de amanhã» (no «Mais…» das «Vagas»). O MClínico também tem as «Vagas».</p>
 
       <div class="sub" id="saude-infantil">
         <header>
-          <img src="img/zclinico.svg" alt="" width="52" height="52">
-          <div class="titulos"><span class="de">ZClínico</span><h3>Saúde infantil</h3></div>
+          <img src="img/mclinico.png" alt="" width="52" height="52">
+          <div class="titulos"><span class="de">MClínico e EClínico</span><h3>Saúde infantil</h3></div>
           <span class="estado">Disponível</span>
         </header>
         <p>Calcula as datas das consultas de saúde infantil a partir da data de nascimento, da primeira consulta da vida à dos 18 meses, e diz em quais há vacinas do Programa Nacional de Vacinação.</p>
         <h4>Como se usa</h4>
         <ol class="passos">
-          <li>No leque do ZClínico, clique em «Saúde infantil» e escreva a data de nascimento da criança. Pode ser 15/03/2026, 15-03-2026 ou 15032026.</li>
+          <li>No leque, clique em «Saúde infantil» e escreva a data de nascimento da criança. Pode ser 15/03/2026, 15-03-2026 ou 15032026.</li>
           <li>Carregue em «Calcular datas», ou na tecla Enter.</li>
           <li>Veja a data inicial e a data limite de cada consulta. A que está a decorrer hoje aparece destacada.</li>
           <li>«Copiar as datas» copia tudo, para colar onde precisar.</li>
           <li>Para dar aos pais as atividades que ajudam o desenvolvimento da criança, escolha a idade em «Folha para os pais» e carregue em «Imprimir». Depois de calcular as datas, a idade já vem escolhida.</li>
         </ol>
         <figure>
-          <img src="img/zclinico-infantil.png" width="1104" height="930" loading="lazy" alt="O separador Saúde infantil do ZClínico, com uma data de nascimento de exemplo: as datas do diagnóstico precoce e de nove consultas, com a dos 9 meses a decorrer, e as datas em que a criança faz 2, 3, 4, 5, 6, 8, 10, 12 e 15 anos.">
+          <img src="img/zclinico-infantil.png" width="1115" height="968" loading="lazy" alt="O separador Saúde infantil, com uma data de nascimento de exemplo: as datas do diagnóstico precoce e das consultas até aos 18 meses, com a dos 18 meses a decorrer, e as datas em que a criança faz 2, 3, 4, 5, 6, 8, 10, 12 e 15 anos.">
           <figcaption>A saúde infantil, com uma data de nascimento de exemplo. A verde, as idades com vacinas.</figcaption>
         </figure>
         <div class="a-saber">
@@ -395,8 +401,8 @@
 
       <div class="sub" id="gravidez">
         <header>
-          <img src="img/zclinico.svg" alt="" width="52" height="52">
-          <div class="titulos"><span class="de">ZClínico</span><h3>Gravidez</h3></div>
+          <img src="img/mclinico.png" alt="" width="52" height="52">
+          <div class="titulos"><span class="de">MClínico e EClínico</span><h3>Gravidez</h3></div>
           <span class="estado">Disponível</span>
         </header>
         <p>A data provável do parto, a idade gestacional de hoje, quando marcar cada consulta e fazer cada exame, e o que fazer em cada consulta.</p>
@@ -409,7 +415,7 @@
         </ul>
         <h4>Como se usa</h4>
         <ol class="passos">
-          <li>No leque do ZClínico, clique em «Gravidez». Com a grávida aberta no SClínico, carregue em «Ler do SClínico». Também pode escrever o número de utente.</li>
+          <li>No leque, clique em «Gravidez». Com a grávida aberta no SClínico, carregue em «Ler do SClínico». Também pode escrever o número de utente.</li>
           <li>Escreva a data da última menstruação e/ou a da ecografia, com as semanas e os dias que a ecografia deu. As datas aparecem logo.</li>
           <li>Se escrever a data da próxima consulta, os exames que convém pedir já aparecem com «ponderar».</li>
           <li>Clique numa consulta para ver o que fazer nela e marque o que já está feito.</li>
@@ -417,12 +423,12 @@
           <li>«Medicamentos na gravidez» abre uma janela de pesquisa. Escreva o nome do medicamento ou a marca (por exemplo «ibuprofeno» ou «Brufen») e clique num resultado. Aparecem a categoria australiana (A, B, C, D ou X) e o que ela quer dizer, a nota da TGA e, quando existe, a nota da apresentação. Se as duas não disserem o mesmo, vale a categoria australiana. Só aparecem os medicamentos que se vendem em Portugal.</li>
         </ol>
         <figure>
-          <img src="img/zclinico-gravidez.png" width="1668" height="988" loading="lazy" alt="O separador Gravidez do ZClínico, com uma última menstruação de exemplo: a data provável do parto, as datas dos exames e as seis consultas, com a quarta aberta e a lista do que fazer nela.">
+          <img src="img/zclinico-gravidez.png" width="1558" height="1033" loading="lazy" alt="O separador Gravidez, com uma última menstruação de exemplo: a data provável do parto, as datas dos exames e as seis consultas, com a quarta aberta e a lista do que fazer nela.">
           <figcaption>A gravidez, com dados de exemplo.</figcaption>
         </figure>
         <div class="a-saber">
           <p>Com o Programa de Saúde Materna aberto no SClínico, «Ler do SClínico» lê também a última menstruação e a data provável do parto corrigida.</p>
-          <p>Mais rápido: no Programa de Saúde Materna, carregue com o botão do meio do rato e escolha «Ler a DUM e a DPP». O ZClínico abre na Gravidez, já com as datas. Num portátil sem botão do meio: Ctrl + botão direito.</p>
+          <p>Mais rápido: no Programa de Saúde Materna, carregue com o botão do meio do rato e escolha «Ler a DUM e a DPP e calcular as datas». A ferramenta abre na Gravidez, já com as datas. Num portátil sem botão do meio: Ctrl + botão direito.</p>
           <p>O que escreve fica guardado neste computador, pelo número de utente, e volta a aparecer quando abrir a mesma utente. Noutro computador não aparece.</p>
           <p>A pesquisa de medicamentos é só para consulta: não substitui o julgamento clínico. As categorias australianas não dizem o grau de risco. Confirme sempre na fonte.</p>
         </div>
@@ -430,8 +436,8 @@
 
       <div class="sub" id="pedir-exames">
         <header>
-          <img src="img/zclinico.svg" alt="" width="52" height="52">
-          <div class="titulos"><span class="de">ZClínico</span><h3>Pedir exames</h3></div>
+          <img src="img/mclinico.png" alt="" width="52" height="52">
+          <div class="titulos"><span class="de">MClínico</span><h3>Pedir exames</h3></div>
           <span class="estado">Disponível</span>
         </header>
         <p>Perfis de exames (por exemplo «Diabetes» ou «Hipertensão anual») que se pedem no SClínico de uma só vez. A lista tem todos os exames da tabela do setor convencionado da ACSS.</p>
@@ -443,20 +449,20 @@
           <li>Confira o pedido no SClínico antes de o gravar.</li>
         </ol>
         <figure>
-          <img src="img/zclinico-exames.png" width="1197" height="922" loading="lazy" alt="O separador Pedir exames do ZClínico: à esquerda, os 16 perfis, com Diabetes escolhido; à direita, os nove exames desse perfil, um por linha, alguns com o número que se escreve na pesquisa do SClínico; em baixo, o botão Pedir no SClínico.">
+          <img src="img/zclinico-exames.png" width="1197" height="960" loading="lazy" alt="O separador Pedir exames: à esquerda, os 16 perfis, com Diabetes escolhido; à direita, os nove exames desse perfil, um por linha, alguns com o número que se escreve na pesquisa do SClínico; em baixo, o botão Pedir no SClínico.">
           <figcaption>Os perfis de exames, com o da diabetes escolhido.</figcaption>
         </figure>
         <div class="a-saber">
-          <p>Também pode pedir a partir do ZClínico: no leque, clique em «Pedir exames», escolha o perfil e carregue em «Pedir no SClínico».</p>
+          <p>Também pode pedir a partir do MClínico: no leque, clique em «Pedir exames», escolha o perfil e carregue em «Pedir no SClínico».</p>
           <p>Vem com 16 perfis prontos (básico, diabetes, hipertensão, anemia, demência segundo a norma da DGS e outros). Para mudar um, escolha-o e carregue em «Editar»; para fazer um novo, «Novo perfil». Em cada campo, escreva parte do nome do exame e escolha-o na lista. Os perfis ficam neste computador.</p>
-          <p>Antes de escrever, o ZClínico confirma que o pedido de MCDT está à vista. Se não estiver, não escreve nada.</p>
+          <p>Antes de escrever, o MClínico confirma que o pedido de MCDT está à vista. Se não estiver, não escreve nada.</p>
         </div>
       </div>
 
       <div class="sub" id="registo-clinico">
         <header>
-          <img src="img/zclinico.svg" alt="" width="52" height="52">
-          <div class="titulos"><span class="de">ZClínico</span><h3>Registo Clínico</h3></div>
+          <img src="img/mclinico.png" alt="" width="52" height="52">
+          <div class="titulos"><span class="de">MClínico e EClínico</span><h3>Registo Clínico</h3></div>
           <span class="estado">Disponível</span>
         </header>
         <p>Um menu para escrever menos no SClínico: textos rápidos, códigos ICPC-2, textos da gravidez e os dados do utente prontos a colar.</p>
@@ -466,50 +472,107 @@
           <li>Com o MGF+ aberto, carregue com o botão do meio do rato. Num portátil sem botão do meio: Ctrl + botão direito.</li>
           <li>Escolha «Textos rápidos», escreva a abreviatura (por exemplo «hta.s») e carregue em Enter. O texto aparece no SClínico.</li>
           <li>No mesmo menu pode procurar um código ICPC-2, escrever os textos da gravidez, copiar os dados do utente ou abrir uma página da internet.</li>
-          <li>Para passar ao P as receitas de hoje, abra a PEM do mesmo utente e escolha «Medicação de hoje da PEM…». Marque as que quer, veja o texto e carregue em «Escrever no P».</li>
+          <li>Para passar ao P as receitas de hoje, abra a PEM do mesmo utente e escolha «Medicação de hoje da PEM…» (só no MClínico). Marque as que quer, veja o texto e carregue em «Escrever no P».</li>
           <li>Confira o que ficou escrito antes de gravar.</li>
         </ol>
         <div class="a-saber">
-          <p>Para mudar os textos ou fazer os seus, clique em «Textos» no leque do ZClínico.</p>
-          <p>Os textos da gravidez usam as datas guardadas para essa utente em «Gravidez». Sem datas guardadas, o ZClínico avisa.</p>
+          <p>Para mudar os textos ou fazer os seus, clique em «Textos», no leque.</p>
+          <p>Os textos da gravidez usam as datas guardadas para essa utente em «Gravidez». Sem datas guardadas, aparece um aviso.</p>
           <p>No registo de resultados de MCDT, o mesmo menu mostra os perfis de exames: escolha um, ponha a data e escreva depois os valores.</p>
         </div>
       </div>
 
       <div class="sub" id="baixa-em-papel">
         <header>
-          <img src="img/zclinico.svg" alt="" width="52" height="52">
-          <div class="titulos"><span class="de">ZClínico</span><h3>Baixa em papel</h3></div>
+          <img src="img/mclinico.png" alt="" width="52" height="52">
+          <div class="titulos"><span class="de">MClínico</span><h3>Baixa em papel</h3></div>
           <span class="estado">Disponível</span>
         </header>
         <p>Preenche o Certificado de Incapacidade Temporária em papel (Mod. 141.10), para quando não se consegue passar a baixa no computador. Também serve para a assistência a familiares.</p>
         <h4>Como se usa</h4>
         <ol class="passos">
-          <li>Com o Registo Clínico do utente aberto, clique em «Baixa em papel» no leque do ZClínico e carregue em «Ler do SClínico». Também pode escrever os dados à mão.</li>
+          <li>Com o Registo Clínico do utente aberto, clique em «Baixa em papel» no leque do MClínico e carregue em «Ler do SClínico». Também pode escrever os dados à mão.</li>
           <li>Na primeira vez, escreva o seu nome e o número da cédula. Ficam guardados.</li>
           <li>Escolha o motivo, a data de início e os dias. A data do fim aparece logo.</li>
           <li>Carregue em «Fazer o papel (PDF)». Confira, imprima e assine.</li>
         </ol>
         <div class="a-saber">
-          <p>Se faltar alguma coisa, o ZClínico diz o quê antes de fazer o papel.</p>
+          <p>Se faltar alguma coisa, o MClínico diz o quê antes de fazer o papel.</p>
         </div>
       </div>
 
       <div class="sub" id="atalhos">
         <header>
-          <img src="img/zclinico.svg" alt="" width="52" height="52">
-          <div class="titulos"><span class="de">ZClínico</span><h3>Atalhos</h3></div>
+          <img src="img/mclinico.png" alt="" width="52" height="52">
+          <div class="titulos"><span class="de">MClínico e EClínico</span><h3>Atalhos</h3></div>
           <span class="estado">Disponível</span>
         </header>
         <p>Teclas para o SClínico, por exemplo Ctrl+S para guardar ou Ctrl+1 para ir para o S. Vêm desligadas.</p>
         <h4>Como se usa</h4>
         <ol class="passos">
-          <li>No leque do ZClínico, clique em «Atalhos» e marque «Usar teclas de atalho no SClínico».</li>
+          <li>No leque, clique em «Atalhos» e marque «Usar teclas de atalho no SClínico».</li>
           <li>Para mudar uma tecla, clique nela e carregue na tecla nova.</li>
         </ol>
         <div class="a-saber">
           <p>Quem já usa o ClinicoMais pode trazer os seus textos, teclas e ligações em «Trazer do ClinicoMais…».</p>
           <p>Também pode pedir que a agenda do SClínico se atualize sozinha, de minuto a minuto. Só o faz com a agenda à vista e o rato e o teclado parados.</p>
+        </div>
+      </div>
+
+      <div class="sub" id="registo-por-perfis">
+        <header>
+          <img src="img/eclinico.png" alt="" width="52" height="52">
+          <div class="titulos"><span class="de">EClínico</span><h3>Registo por perfis</h3></div>
+          <span class="estado">Disponível</span>
+        </header>
+        <p>Para registar a consulta de enfermagem com menos cliques. O enfermeiro escolhe os perfis (por exemplo «Adulto» ou «Diabetes»), responde e confirma. O EClínico associa os programas de saúde e regista as intervenções no SClínico.</p>
+        <h4>Como se usa</h4>
+        <ol class="passos">
+          <li>No SClínico, abra o «Contacto Activo» do utente.</li>
+          <li>No leque do EClínico, clique em «Registo por perfis». Carregue em «Ler do SClínico» e confira o nome e o número do utente.</li>
+          <li>Escolha os perfis e responda. Tire o visto aos programas de saúde e às intervenções que não quer.</li>
+          <li>Carregue em «Fazer no SClínico», confira a lista e carregue em «Registar».</li>
+          <li>Não mexa no rato nem no teclado até acabar. Para parar, carregue em Esc. No fim, leia o que ficou gravado e o que ficou por fazer, e confira no SClínico.</li>
+        </ol>
+        <figure>
+          <img src="img/eclinico-registo.png" width="1139" height="1013" loading="lazy" alt="A janela «Registo por perfis», com um utente de teste e o perfil Hipertensão: à esquerda, as intervenções e o que falta em cada uma; à direita, a tensão arterial, o peso e a altura já escritos e a gestão do regime terapêutico respondida; em baixo, os botões Ver sem gravar e Fazer no SClínico.">
+          <figcaption>O «Registo por perfis», com um utente de teste.</figcaption>
+        </figure>
+        <div class="a-saber">
+          <p>Antes de usar o registo por perfis, peça autorização à sua unidade.</p>
+          <p>Só grava depois de carregar em «Registar». Fica gravado no SClínico, com a sua conta. Para ver antes o que vai fazer, carregue em «Ver sem gravar».</p>
+          <p>Não termina o contacto nem confirma os diagnósticos que o SClínico sugere: isso é consigo.</p>
+          <p>Há intervenções que o EClínico só abre, como as escalas de risco de queda e de úlcera de pressão: preencha-as e grave-as no SClínico. Quando o EClínico mostrar um pedido, faça o que ele diz e carregue em «Continuar».</p>
+          <p>Quando o SClínico pede um ato em «Normas», o EClínico marca-o se só houver um. Na tensão arterial, marca «Avaliação de sinais vitais». Avisa-o antes de registar e diz-lho no fim, em «Notas»: confira-o.</p>
+          <p>Se uma janela do SClínico já abrir com outras respostas, o EClínico não lhes mexe: para e pede-lhe que decida.</p>
+          <p>Para mudar os perfis ou fazer os seus, clique em «Gerir perfis…». Ficam neste computador e, se quiser, na pasta da unidade, para os colegas. Não têm dados de utentes.</p>
+          <p>As respostas não ficam guardadas no computador: apagam-se ao fechar a janela ou ao fim de 30 minutos sem uso.</p>
+        </div>
+      </div>
+
+      <div class="sub" id="vagas-do-mes">
+        <header>
+          <img src="img/aclinico.png" alt="" width="52" height="52">
+          <div class="titulos"><span class="de">AClínico e MClínico</span><h3>Vagas</h3></div>
+          <span class="estado">Disponível</span>
+        </header>
+        <p>Mostra num calendário quantas vagas há em cada dia, de um ou mais profissionais e de um ou mais meses, sem ter de abrir dia a dia. Diz também qual é a próxima vaga (por exemplo, das 08:00 às 11:00). A hora exata vê-se no SClínico. Só lê: não marca consultas nem grava nada.</p>
+        <h4>Como se usa</h4>
+        <ol class="passos">
+          <li>No SClínico, abra a «Marcação de Consultas». Não escolha utente.</li>
+          <li>Abra as «Vagas». Se é assistente técnico, clique em AClínico. Se é médico, clique em MClínico e escolha-as no leque.</li>
+          <li>Marque os meses. O profissional é o que está no SClínico. Para ver outros, carregue em «Escolher…».</li>
+          <li>Carregue em «Ver vagas».</li>
+          <li>Os dias abrem-se um a um. Não mexa no rato nem no teclado até acabar. Para parar, carregue em Esc.</li>
+          <li>Carregue num dia do calendário para ver as horas. As vagas podem ter mudado: confirme no SClínico antes de marcar.</li>
+        </ol>
+        <figure>
+          <img src="img/aclinico-vagas.png" width="1201" height="839" loading="lazy" alt="O calendário das vagas do AClínico, com dois profissionais inventados: em cada dia, o número de vagas, a laranja nos dias de ausência; à direita, as horas do dia escolhido.">
+          <figcaption>As «Vagas», com dados inventados.</figcaption>
+        </figure>
+        <div class="a-saber">
+          <p>Os feriados e as ausências também aparecem. Se nesses dias houver marcações, a janela avisa.</p>
+          <p>Não guarda nem mostra nomes de utentes. Ao fechar a janela, as vagas desaparecem.</p>
         </div>
       </div>
     </section>
@@ -534,14 +597,15 @@
       </ul>
       <h3>Como se usa</h3>
       <ol class="passos">
-        <li>Com o processo do utente aberto no Proc. Cli do SClínico, carregue em «Ler do SClínico». O processo abre no separador «Resumo».</li>
+        <li>Para ver um processo já guardado, escreva o número do utente e carregue em «Abrir». Abre-se no separador «Resumo».</li>
+        <li>Para trazer ou atualizar um processo, abra o RSE do utente («RSE AP», no SClínico) e carregue em «Ler do RSE». Escolha os sítios e carregue em «Ler os escolhidos».</li>
         <li>Para juntar a medicação habitual ao resumo, abra-a na PEM e carregue em «Ler da PEM».</li>
-        <li>Para juntar o que o utente tem nos hospitais e noutras ULS, abra o RSE dele e carregue em «Juntar do RSE…». Escolha os sítios e carregue em «Ler os escolhidos».</li>
         <li>Para procurar, abra o separador «Procurar nas consultas». Escolha o que quer procurar, escreva e carregue em «Procurar».</li>
         <li>Para fazer o atestado de doenças crónicas ou a informação médica (SVI 7) para a Segurança Social, carregue em «Documentos» e escolha (só médicos).</li>
         <li>Para tirar um processo do programa, carregue em «apagar este processo».</li>
       </ol>
       <div class="a-saber">
+        <p>«Ler do RSE» traz as consultas e as análises do centro de saúde, dos hospitais e das outras ULS. Com o visto em «Relatórios de exames (exceto análises clínicas)», traz também os relatórios de ecografias, TAC, ECG e outros exames. Vê-os em «Análises e exames». Na primeira vez, pergunta qual é o centro de saúde da sua unidade. Há sítios que ainda não sabe ler: a janela diz quais.</p>
         <p>A procura faz-se no seu computador. Os processos ficam guardados encriptados e só os abrem os médicos e enfermeiros da equipa, cada um com a sua palavra-passe.</p>
         <p>Só reconhece os medicamentos e os diagnósticos que estão no dicionário do programa. O que lá faltar encontra-se pela pesquisa livre.</p>
         <p>As «Reações» são um rastreio por palavras: servem para saber o que ler primeiro. Uma linha assinalada pode não ter relação com o medicamento, e uma reação descrita por outras palavras pode escapar.</p>
@@ -653,9 +717,9 @@
     <li><a class="ir" href="#ideasy"><img src="img/ideasy.svg" alt="" width="34" height="34"><span class="nome">IDEasy</span></a>
         <button class="ajuda" type="button" popovertarget="b-ideasy" aria-label="O que faz o IDEasy">?</button>
         <div class="balao" id="b-ideasy" popover><strong>IDEasy</strong>O IDE da unidade e de cada médico e enfermeiro, e a lista dos utentes que não cumprem.</div></li>
-    <li><a class="ir" href="#zclinico"><img src="img/zclinico.svg" alt="" width="34" height="34"><span class="nome">ZClínico</span></a>
-        <button class="ajuda" type="button" popovertarget="b-zclinico" aria-label="O que faz o ZClínico">?</button>
-        <div class="balao" id="b-zclinico" popover><strong>ZClínico</strong>Ferramentas para o SClínico: as datas das consultas de saúde infantil e da gravidez, os perfis de exames, os textos rápidos e a baixa em papel.</div></li>
+    <li><a class="ir" href="#zclinico"><img src="img/mclinico.png" alt="" width="34" height="34"><span class="nome">MClínico</span></a>
+        <button class="ajuda" type="button" popovertarget="b-zclinico" aria-label="O que faz o MClínico">?</button>
+        <div class="balao" id="b-zclinico" popover><strong>MClínico</strong>Para usar com o SClínico: datas da saúde infantil e da gravidez, exames, textos rápidos, baixa em papel e vagas do mês. Para os enfermeiros é o EClínico, com o registo por perfis. Para os assistentes técnicos é o AClínico, com as vagas do mês e a lista de amanhã.</div></li>
     <li><a class="ir" href="#docpilot"><img src="img/docpilot.svg" alt="" width="34" height="34"><span class="nome">DocPilot</span></a>
         <button class="ajuda" type="button" popovertarget="b-docpilot" aria-label="O que faz o DocPilot">?</button>
         <div class="balao" id="b-docpilot" popover><strong>DocPilot</strong>Guarda o processo do utente encriptado, mostra um resumo e procura nas consultas.</div></li>

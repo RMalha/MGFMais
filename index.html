@@ -82,7 +82,7 @@
                 </a>
                 <a class="botao botao--sec botao--pempal" href="https://pempal.mgfmais.pt/">Abrir o PEMPal</a>
               </div>
-              <p class="dados"><strong>Gratuito, sem publicidade.</strong> <span class="dado">Windows 10 e 11, ZIP de 15 MB</span></p>
+              <p class="dados"><strong>Gratuito, sem publicidade.</strong> <span class="dado">Windows 10 e 11, ZIP de 16 MB</span></p>
               <p class="cautela so-telemovel">No telemóvel, comece pelo PEMPal: a barra é só para computadores com Windows.</p>
               <p class="cautela">Não precisa de instalação: descompacta-se numa pasta só sua. Antes de o usar no trabalho, fale com quem decide na sua unidade.<br>
               <a href="#instalar">Ver a instalação passo a passo</a></p>
@@ -123,7 +123,7 @@
         <h3>Consulta rápida</h3>
         <ul>
           <li>Antibioterapia: as recomendações do guia de bolso da ex-ARS Lisboa e Vale do Tejo, infeção a infeção.</li>
-          <li>Doses pediátricas: suspensas, à espera da resposta do INFARMED.</li>
+          <li>Doses pediátricas: uma tabela para consulta, com a dose por kg ou por idade, as tomas por dia e a dose máxima.</li>
           <li>Estatinas: que estatina e que dose levam o LDL ao alvo.</li>
         </ul>
       </div>
@@ -174,7 +174,7 @@
 
 <section class="ferramenta cor-zclinico" id="zclinico" aria-labelledby="t-zclinico">
   <div class="dentro"><div class="janela">
-    <div class="janela-topo"><img src="img/zclinico.svg" alt="" width="56" height="56"><h2 id="t-zclinico">ZClínico</h2><span class="estado">Disponível</span></div>
+    <div class="janela-topo"><img src="img/mclinico.png" alt="" width="56" height="56"><img src="img/eclinico.png" alt="" width="56" height="56"><img src="img/aclinico.png" alt="" width="56" height="56"><h2 id="t-zclinico">MClínico, EClínico e AClínico</h2><span class="estado">Disponível</span></div>
     <div class="janela-corpo">
       <p class="faz">Ferramentas para usar ao lado do SClínico. Ao clicar, abre-se um leque para escolher.</p>
       <ul>
@@ -184,8 +184,11 @@
         <li>Registo Clínico: textos rápidos, códigos ICPC-2 e textos da gravidez, com o botão do meio do rato.</li>
         <li>Baixa em papel: o impresso preenchido com os dados do utente, pronto a imprimir e assinar.</li>
         <li>Atalhos: teclas para guardar, abrir a PEM, pedir exames e outras tarefas.</li>
+        <li>Registo por perfis (só no EClínico): o enfermeiro escolhe os perfis, responde e confirma. As intervenções ficam registadas no SClínico; algumas preenchem-se lá à mão.</li>
+        <li>Vagas (no AClínico e no MClínico): um calendário com as vagas de um ou mais profissionais. Só lê, não marca consultas.</li>
       </ul>
-      <figure class="larga"><img src="img/zclinico-gravidez.png" width="1668" height="988" loading="lazy" alt="O ZClínico no separador Gravidez, com dados de exemplo: a data provável do parto, as datas dos exames e a lista das consultas, com o que fazer na que está a decorrer."><figcaption>O separador «Gravidez», com dados de exemplo.</figcaption></figure>
+      <p class="nota">É a mesma ferramenta: MClínico para os médicos, EClínico para os enfermeiros e AClínico para os assistentes técnicos. O EClínico não tem os pedidos de exames, a baixa em papel nem as vagas. O AClínico tem só as vagas e a lista de amanhã.</p>
+      <figure class="larga"><img src="img/zclinico-gravidez.png" width="1558" height="1033" loading="lazy" alt="O separador Gravidez, com dados de exemplo: a data provável do parto, as datas dos exames e a lista das consultas, com o que fazer na que está a decorrer."><figcaption>O separador «Gravidez», com dados de exemplo.</figcaption></figure>
     </div>
   </div></div>
 </section>
@@ -238,7 +241,7 @@
 <section class="parte" id="instalar" aria-labelledby="t-instalar">
   <div class="dentro">
     <h2 id="t-instalar">Como se instala</h2>
-    <p>Descarrega-se só a barra (15 MB). As ferramentas instalam-se depois, a partir dela: só as que quiser. As atualizações fazem-se sozinhas.</p>
+    <p>Descarrega-se só a barra (16 MB). As ferramentas instalam-se depois, a partir dela: só as que quiser. As atualizações fazem-se sozinhas.</p>
     <ol class="passos">
       <li>Carregue em «Descarregar o MGF+». Vem um ficheiro MGFMais.zip.</li>
       <li>Antes de o abrir: botão direito no ficheiro ZIP (sem o abrir), «Propriedades», marcar «Desbloquear» e «OK». Se não vir «Desbloquear», passe à frente.</li>
@@ -305,9 +308,9 @@
     <li><a class="ir" href="#ideasy"><img src="img/ideasy.svg" alt="" width="34" height="34"><span class="nome">IDEasy</span></a>
         <button class="ajuda" type="button" popovertarget="b-ideasy" aria-label="O que faz o IDEasy">?</button>
         <div class="balao" id="b-ideasy" popover><strong>IDEasy</strong>O IDE da unidade e de cada médico e enfermeiro, e a lista dos utentes que não cumprem.</div></li>
-    <li><a class="ir" href="#zclinico"><img src="img/zclinico.svg" alt="" width="34" height="34"><span class="nome">ZClínico</span></a>
-        <button class="ajuda" type="button" popovertarget="b-zclinico" aria-label="O que faz o ZClínico">?</button>
-        <div class="balao" id="b-zclinico" popover><strong>ZClínico</strong>Ferramentas para o SClínico: as datas das consultas de saúde infantil e da gravidez, os perfis de exames, os textos rápidos e a baixa em papel.</div></li>
+    <li><a class="ir" href="#zclinico"><img src="img/mclinico.png" alt="" width="34" height="34"><span class="nome">MClínico</span></a>
+        <button class="ajuda" type="button" popovertarget="b-zclinico" aria-label="O que faz o MClínico">?</button>
+        <div class="balao" id="b-zclinico" popover><strong>MClínico</strong>Para usar com o SClínico: datas da saúde infantil e da gravidez, exames, textos rápidos, baixa em papel e vagas do mês. Para os enfermeiros é o EClínico, com o registo por perfis. Para os assistentes técnicos é o AClínico, com as vagas do mês e a lista de amanhã.</div></li>
     <li><a class="ir" href="#docpilot"><img src="img/docpilot.svg" alt="" width="34" height="34"><span class="nome">DocPilot</span></a>
         <button class="ajuda" type="button" popovertarget="b-docpilot" aria-label="O que faz o DocPilot">?</button>
         <div class="balao" id="b-docpilot" popover><strong>DocPilot</strong>Guarda o processo do utente encriptado, mostra um resumo e procura nas consultas.</div></li>
