@@ -1,0 +1,37 @@
+/* Natal (24/12/2026): o gorro no logótipo, «Boas Festas» e um fio de luzes com as cores das ferramentas, no menu do cimo e na barra.
+   Vem depois dos outros estilos. Para o tirar: a linha do natal.css no MOLDE do montar_site.py. */
+.marca, .barra-topo { position: relative; }
+.marca::before, .barra-topo::before { content: ""; position: absolute; z-index: 1; left: -17px; top: -13px; width: 46px; height: 36px; background: url(img/natal/gorro.svg) center/contain no-repeat; pointer-events: none; }
+.barra-topo::before { left: -13px; top: -12px; width: 42px; height: 33px; }
+.marca::after { content: "Boas Festas"; margin-left: .1rem; padding-left: .7rem; border-left: 1px solid var(--regra-forte); color: #b3262e; font-size: 1rem; font-weight: 600; line-height: 1.6; letter-spacing: 0; white-space: nowrap; }
+
+/* o fio (::before) e o brilho das lâmpadas (::after), que acende e apaga devagar */
+.topo::before, .topo::after, .barra-topo::after, .barra::before { content: ""; position: absolute; left: 0; right: 0; height: 40px; background: url(img/natal/luzes.svg) 0 0 repeat-x; pointer-events: none; }
+.topo::before, .topo::after { top: 100%; }
+.barra-topo { margin-bottom: 3.1rem; }
+.barra-topo::after { left: -.9rem; right: -.9rem; top: calc(100% + 1rem); background-size: 100% 40px; }
+.barra::before { top: calc(2rem + 44px); background-size: 100% 40px; }
+.topo::after, .barra::before { background-image: url(img/natal/brilho.svg); }
+.abertura, .titulo-pagina { padding-top: clamp(3rem, 7vh, 3.8rem); }
+@media (prefers-reduced-motion: no-preference) { .topo::after, .barra::before { animation: luzes 5s ease-in-out infinite; } }
+@keyframes luzes { 50% { opacity: .15; } }
+
+/* a barra encolhida: fica só o gorro */
+.encolhida .barra-topo { margin-bottom: 1rem; }
+.encolhida .barra-topo::before { left: 2px; }
+.encolhida .barra-topo::after, .encolhida .barra::before { display: none; }
+
+@media screen and (prefers-color-scheme: dark) {
+  :root:not([data-aspeto="claro"]) .marca::after { color: #f29a94; }
+  :root:not([data-aspeto="claro"]) .topo::before, :root:not([data-aspeto="claro"]) .barra-topo::after { background-image: url(img/natal/luzes-escuro.svg); }
+}
+@media screen {
+  :root[data-aspeto="escuro"] .marca::after { color: #f29a94; }
+  :root[data-aspeto="escuro"] .topo::before, :root[data-aspeto="escuro"] .barra-topo::after { background-image: url(img/natal/luzes-escuro.svg); }
+}
+@media (max-width: 700px) {
+  .topo { position: relative; }
+  .marca::before { left: -8px; top: -11px; width: 40px; height: 31px; }
+  .barra::before { display: none; }
+}
+@media print { .marca::before, .marca::after, .topo::before, .topo::after { display: none; } }
