@@ -1,14 +1,18 @@
 {
  "formato": 1,
- "atualizado": "2026-12-23",
+ "atualizado": "2026-12-24",
  "ferramentas": {
   "MGF+": {
-   "versao": "2.0.1",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-2.0.1/MGFMais-2.0.1.zip",
-   "tamanho": 17145902,
-   "sha256": "f913bb43aae5dfd03422bbbcdb673aebda263f4ed1166ba592aa1afe8a84516e",
-   "novidades": "Enfermeiros: as «Vagas» já estão no EClínico.\nA lista dos medicamentos por levantar fecha-se sozinha quando volta a abrir o Ajudante PEM.",
+   "versao": "2.0.2",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-2.0.2/MGFMais-2.0.2.zip",
+   "tamanho": 17153564,
+   "sha256": "ce578d1c98c25daaa596ec93f75a4c615a8b21e37c0ec879c1ab38f853c8cae8",
+   "novidades": "Enfeites de Natal na barra. Saem sozinhos depois de 6 de janeiro.",
    "historico": [
+    [
+     "2.0.2",
+     "Enfeites de Natal na barra. Saem sozinhos depois de 6 de janeiro."
+    ],
     [
      "2.0.1",
      "Enfermeiros: as «Vagas» já estão no EClínico.\nA lista dos medicamentos por levantar fecha-se sozinha quando volta a abrir o Ajudante PEM."
@@ -52,10 +56,6 @@
     [
      "1.0.32",
      "Em algumas redes de hospital a barra não conseguia ver se havia versões novas («certificado do site»). Agora consegue, e só aceita a lista de versões assinada pelo autor."
-    ],
-    [
-     "1.0.31",
-     "Cada ferramenta aberta leva uma bola com um ✕ no logótipo: verde se tem janela, laranja se está a correr sem janela. Carregue no ✕ para a fechar. Se não encontra a janela de uma ferramenta, carregue nela na barra: vem para a frente. O MGF+ já não diz que uma ferramenta está aberta quando ela ainda está a abrir."
     ]
    ]
   },
@@ -231,12 +231,16 @@
    ]
   },
   "DocPilot": {
-   "versao": "2.0.1",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-2.0.1/DocPilot-2.0.1.zip",
-   "tamanho": 39343589,
-   "sha256": "790009140593a42ff3ad6c1639fa8e8d7f9673a2c7d0fb8bd236c00ff5e1d44b",
-   "novidades": "«Ler do RSE»: já não deixa texto estranho na barra de endereços do Edge e, se parar, diz porquê.\n«Codificar no A»: mais rápido, e cada código vai para a primeira linha livre da coluna «Código».\nSe o SClínico perguntar «Quer registar…?», é você que responde.\nSe algum código ficar por escrever, o aviso diz quais, para os escrever à mão.\nSe o MIM@UF ainda não tem o mês novo, só se tenta outra vez no dia seguinte: o computador fica mais leve.",
+   "versao": "2.0.2",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-2.0.2/DocPilot-2.0.2.zip",
+   "tamanho": 39343504,
+   "sha256": "7f7b284b2d7f3607cce7f623f4491a90b66d79936c4886fee2459b07c1ac4e04",
+   "novidades": "Só acertos internos, numa parte que partilha com o MClínico. Não muda nada no que vê.",
    "historico": [
+    [
+     "2.0.2",
+     "Só acertos internos, numa parte que partilha com o MClínico. Não muda nada no que vê."
+    ],
     [
      "2.0.1",
      "«Ler do RSE»: já não deixa texto estranho na barra de endereços do Edge e, se parar, diz porquê.\n«Codificar no A»: mais rápido, e cada código vai para a primeira linha livre da coluna «Código».\nSe o SClínico perguntar «Quer registar…?», é você que responde.\nSe algum código ficar por escrever, o aviso diz quais, para os escrever à mão.\nSe o MIM@UF ainda não tem o mês novo, só se tenta outra vez no dia seguinte: o computador fica mais leve."
@@ -280,20 +284,20 @@
     [
      "1.0.34",
      "No separador «Resumo», «Codificar no A» mostra os problemas ativos do utente: marque os que quer e o DocPilot escreve os códigos no «A» do SClínico, sem repetir os que já lá estão. Antes de escrever, confirma que no SClínico está aberto o mesmo utente. Para parar, carregue em Esc. Confira no «A» antes de gravar. «Copiar para o PEMPal» copia a TFG, a tensão arterial, as análises e os diagnósticos para o STOPP/START: no PEMPal, abra «Dados clínicos» e carregue em «Colar do DocPilot» nos 10 minutos seguintes. Só se preenchem os campos vazios, e não vão o nome nem o número do utente. Os ficheiros dos utentes vistos que o programa tira das Transferências são sempre apagados depois de lidos."
-    ],
-    [
-     "1.0.33",
-     "«Juntar do RSE» abre cada hospital e cada ULS dentro do RSE que já tem aberto, e já não aparece «não se encontra autenticado». As janelas que o DocPilot abre no RSE fecham-se sozinhas. Enquanto junta do RSE, o rato fica preso; para parar, carregue em Esc. Os botões «Ler do SClínico», «Juntar do RSE» e «Ler da PEM» mostram a data da última vez que foram usados para esse utente, e ficam em âmbar se ainda não foram. «Ler da PEM» passa a estar no lugar de «Importar PDF». No resumo do utente, os problemas de outras ULS aparecem numa lista por ULS, com as notas de cada problema. Os valores escritos nessas notas não entram nos gráficos das análises. Se o seu Edge guarda as exportações do MIM@UF nas Transferências, o DocPilot só vai lá buscar a que pediu e apaga-a depois de a ler."
     ]
    ]
   },
   "ZClinico": {
-   "versao": "2.0.1",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-2.0.1/ZClinico-2.0.1.zip",
-   "tamanho": 29390982,
-   "sha256": "4180dd27d5c405b53bf4d0bd91530eef86722165b10c785206e839edcfc4f0d7",
-   "novidades": "MClínico: cada código vai para a primeira linha livre da coluna «Código», no «A».\nSe o SClínico perguntar «Quer registar…?», é você que responde.\nSe algum código ficar por escrever, o aviso diz quais, para os escrever à mão.\nOs modelos SOAP e os pedidos de MCDT ficam prontos mais depressa.\nEClínico: os enfermeiros já têm as «Vagas».\nAs «Vagas» já funcionam com um utente escolhido na «Marcação de Consultas».\nCom um utente escolhido, o «OK» só se carrega sozinho quando é o único botão da janela.\nA lista dos profissionais fica guardada e já não dá erro quando só há dois.\nAs vagas lidas hoje ficam na pasta da unidade para os colegas; «Ler no SClínico outra vez» lê-as de novo.\nAClínico: mais tempo entre dois cliques, para o SClínico não os tomar por um duplo clique.",
+   "versao": "2.0.2",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-2.0.2/ZClinico-2.0.2.zip",
+   "tamanho": 29400232,
+   "sha256": "9cbf2385a19cdb90476ddb183c12d3fcafb206eeeade9fe2e1a70f4e92b4efaa",
+   "novidades": "MClínico, textos rápidos: a abreviatura também se troca com Tab ou pontuação.\nMClínico, com as abreviaturas ligadas: no Registo Clínico, Shift + Tab salta para o próximo «__».\nSe trouxe modelos do ClinicoMais, traga-os outra vez em «Atalhos», para ficarem com a abreviatura de lá. O que tiver o mesmo nome é substituído.\n«Vagas»: o mesmo tipo de consulta, lido com letras trocadas, já não aparece repetido.\n«Vagas»: em «Mais…» → «Pasta da unidade…», escolhe a pasta onde ficam guardadas.",
    "historico": [
+    [
+     "2.0.2",
+     "MClínico, textos rápidos: a abreviatura também se troca com Tab ou pontuação.\nMClínico, com as abreviaturas ligadas: no Registo Clínico, Shift + Tab salta para o próximo «__».\nSe trouxe modelos do ClinicoMais, traga-os outra vez em «Atalhos», para ficarem com a abreviatura de lá. O que tiver o mesmo nome é substituído.\n«Vagas»: o mesmo tipo de consulta, lido com letras trocadas, já não aparece repetido.\n«Vagas»: em «Mais…» → «Pasta da unidade…», escolhe a pasta onde ficam guardadas."
+    ],
     [
      "2.0.1",
      "MClínico: cada código vai para a primeira linha livre da coluna «Código», no «A».\nSe o SClínico perguntar «Quer registar…?», é você que responde.\nSe algum código ficar por escrever, o aviso diz quais, para os escrever à mão.\nOs modelos SOAP e os pedidos de MCDT ficam prontos mais depressa.\nEClínico: os enfermeiros já têm as «Vagas».\nAs «Vagas» já funcionam com um utente escolhido na «Marcação de Consultas».\nCom um utente escolhido, o «OK» só se carrega sozinho quando é o único botão da janela.\nA lista dos profissionais fica guardada e já não dá erro quando só há dois.\nAs vagas lidas hoje ficam na pasta da unidade para os colegas; «Ler no SClínico outra vez» lê-as de novo.\nAClínico: mais tempo entre dois cliques, para o SClínico não os tomar por um duplo clique."
@@ -337,20 +341,20 @@
     [
      "1.0.34",
      "Nos modelos SOAP e no Ctrl+I, o código ICPC passa a ir para a lista de códigos do «A», e não para o texto livre. Se a lista não estiver à vista, não escreve nada e diz que código escrever à mão. Ainda não foi experimentado no SClínico de todas as unidades: confira no «A» antes de gravar e diga-nos se falhar."
-    ],
-    [
-     "1.0.33",
-     "O botão do meio já não fica preso na Gravidez: no Registo Clínico volta a abrir o menu de sempre, mesmo depois de ter usado a Saúde Materna. Se o ZClínico achar que está na Saúde Materna sem estar, escolha «Não estou na Saúde Materna». As abreviaturas podem ter «/» (por exemplo «r/»). O PIN da PEM aceita letras e até 16 caracteres, e avisa se o Caps Lock estiver ligado."
     ]
    ]
   },
   "MGFTools": {
-   "versao": "2.0.0",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFTools-2.0.0/MGFTools-2.0.0.zip",
-   "tamanho": 40637518,
-   "sha256": "d01f777c427a4ddd6bca13eed0bf0cfd76593c986a42822dc17903d2f1820575",
-   "novidades": "As janelas já cabem em ecrãs mais pequenos, com os botões sempre à vista e menos textos cortados.",
+   "versao": "2.0.2",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFTools-2.0.2/MGFTools-2.0.2.zip",
+   "tamanho": 40637538,
+   "sha256": "2fec1174e5696279c000caa21ee54952da1349b75d70be193b95d15baddefdcc",
+   "novidades": "Paliativos e Folhetos: o programa já não fica bloqueado («Não responde»).",
    "historico": [
+    [
+     "2.0.2",
+     "Paliativos e Folhetos: o programa já não fica bloqueado («Não responde»)."
+    ],
     [
      "2.0.0",
      "As janelas já cabem em ecrãs mais pequenos, com os botões sempre à vista e menos textos cortados."
@@ -394,10 +398,6 @@
     [
      "1.0.9",
      "Nos avisos de erro aparece o contacto mgfmais@proton.me."
-    ],
-    [
-     "1.0.8",
-     "Textos mais simples e avisos mais claros."
     ]
    ]
   },
@@ -459,12 +459,16 @@
    ]
   },
   "CVMais": {
-   "versao": "2.0.1",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/CVMais-2.0.1/CVMais-2.0.1.zip",
-   "tamanho": 43216127,
-   "sha256": "1a32e1c296640c40e9d698affa31d56ae16a757bfa2ffa8e212e344f36e45a33",
-   "novidades": "Se o MIM@UF ainda não tem o mês novo, só se tenta outra vez no dia seguinte: o computador fica mais leve.",
+   "versao": "2.0.2",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/CVMais-2.0.2/CVMais-2.0.2.zip",
+   "tamanho": 43227780,
+   "sha256": "226855d4507723fca1d1e5ec2e9c4599be91ac82839121efc73ea8f106a51285",
+   "novidades": "Certificados: ao mudar de pasta, os que já confirmou, corrigiu ou usou no currículo continuam na lista.\nCertificados: em «Mais…», pode «Tirar da lista». O ficheiro não se apaga.\nA janela dos certificados já não fica bloqueada («Não responde»).",
    "historico": [
+    [
+     "2.0.2",
+     "Certificados: ao mudar de pasta, os que já confirmou, corrigiu ou usou no currículo continuam na lista.\nCertificados: em «Mais…», pode «Tirar da lista». O ficheiro não se apaga.\nA janela dos certificados já não fica bloqueada («Não responde»)."
+    ],
     [
      "2.0.1",
      "Se o MIM@UF ainda não tem o mês novo, só se tenta outra vez no dia seguinte: o computador fica mais leve."
@@ -512,6 +516,6 @@
    ]
   }
  },
- "numero": 1797998078,
- "assinatura": "cGGaZqpCavlcBo0liZ3NkUW1BDZASADQz+TUK9PK0D/EUKsIBdzV//+K7XztNQLJD+xq9m5jmLd6fz3bAqcNCQ=="
+ "numero": 1798129958,
+ "assinatura": "1PmzatWNVzcvBqNlX7zCiJlzwJldYNV7ig6Pa9c2j4XW9uiKjgYvn7w3e2SXAb6d3ybMvUTeqBvF+Y+ThM7OCg=="
 }
