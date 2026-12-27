@@ -1,14 +1,18 @@
 {
  "formato": 1,
- "atualizado": "2026-12-24",
+ "atualizado": "2026-12-27",
  "ferramentas": {
   "MGF+": {
-   "versao": "2.0.2",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-2.0.2/MGFMais-2.0.2.zip",
-   "tamanho": 17153564,
-   "sha256": "ce578d1c98c25daaa596ec93f75a4c615a8b21e37c0ec879c1ab38f853c8cae8",
-   "novidades": "Enfeites de Natal na barra. Saem sozinhos depois de 6 de janeiro.",
+   "versao": "2.0.3",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-2.0.3/MGFMais-2.0.3.zip",
+   "tamanho": 17157677,
+   "sha256": "2d9cf727d98a591c43be1145a459b21c427bbb32ef022085173771cb5a04a0fe",
+   "novidades": "Na barra, o que vê de novo são as ajudas («?») do Ajudante PEM, do MClínico e do IDEasy.",
    "historico": [
+    [
+     "2.0.3",
+     "Na barra, o que vê de novo são as ajudas («?») do Ajudante PEM, do MClínico e do IDEasy."
+    ],
     [
      "2.0.2",
      "Enfeites de Natal na barra. Saem sozinhos depois de 6 de janeiro."
@@ -52,20 +56,20 @@
     [
      "1.0.33",
      "Se o Windows bloquear um ficheiro ao descompactar o MGF+, o MGF+ já abre na mesma e repõe sozinho o que faltou."
-    ],
-    [
-     "1.0.32",
-     "Em algumas redes de hospital a barra não conseguia ver se havia versões novas («certificado do site»). Agora consegue, e só aceita a lista de versões assinada pelo autor."
     ]
    ]
   },
   "IDEasy": {
-   "versao": "2.0.1",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-2.0.1/IDEasy-2.0.1.zip",
-   "tamanho": 44217476,
-   "sha256": "01a8227b7329209dc433212942ee3192d7fb50e0d1a8284da020b0d10e12bc09",
-   "novidades": "Se o MIM@UF ainda não tem o mês novo, só se tenta outra vez no dia seguinte: o computador fica mais leve.",
+   "versao": "2.0.3",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-2.0.3/IDEasy-2.0.3.zip",
+   "tamanho": 44227900,
+   "sha256": "82d05501bf44d0c49fbf7f04d580d059d21b01392e6ddae947d86c49977d3c07",
+   "novidades": "Clique num indicador e depois em «Como se mede»: diz quem entra na conta, o que conta e em que período.\nAntes de mudar a pasta da unidade, diz quem passa a ver o que lá fica.",
    "historico": [
+    [
+     "2.0.3",
+     "Clique num indicador e depois em «Como se mede»: diz quem entra na conta, o que conta e em que período.\nAntes de mudar a pasta da unidade, diz quem passa a ver o que lá fica."
+    ],
     [
      "2.0.1",
      "Se o MIM@UF ainda não tem o mês novo, só se tenta outra vez no dia seguinte: o computador fica mais leve."
@@ -109,10 +113,6 @@
     [
      "1.0.26",
      "Quando o MIM@UF não consegue exportar um grupo grande de indicadores, as listas passam a tirar-se uma a uma, em vez de parar. Se a exportação do MIM@UF não abrir, o programa desiste ao fim de 2 minutos, em vez de ficar 10 à espera. Corrigido no MIM@UF do Norte: parte dos utentes que não cumprem ficava de fora (quem acabou as listas com a versão anterior deve carregar em «Atualizar»). Listas guardadas a meio por versões anteriores voltam a tirar-se. Se o seu Edge guarda as exportações nas Transferências, o programa só vai lá buscar a que pediu e apaga-a depois de a ler, porque tem dados de utentes."
-    ],
-    [
-     "1.0.25",
-     "Os relatórios do MIM@UF abrem mais depressa: o mês, a unidade e o ano vão logo no endereço, sem escolher um a um. Se não der, escolhe-os como antes."
     ]
    ]
   },
@@ -174,12 +174,16 @@
    ]
   },
   "AjudantePEM": {
-   "versao": "2.0.1",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-2.0.1/AjudantePEM-2.0.1.zip",
-   "tamanho": 31815195,
-   "sha256": "dfb4bfc97539c9390e2989e1c30d1af5b2bfd245cbc650997ae94e8cc514e9ce",
-   "novidades": "Ao voltar a abrir o Ajudante PEM, a lista dos medicamentos por levantar do utente anterior fecha-se sozinha.\nO Ajudante PEM já não carrega em Esc noutra janela que esteja à frente da PEM.",
+   "versao": "2.0.3",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-2.0.3/AjudantePEM-2.0.3.zip",
+   "tamanho": 31828817,
+   "sha256": "b10e558605863a397c1d9a3fbd54ad8a70b64d823c68adb851ae50986e0899b7",
+   "novidades": "Fechou a janela sem querer? Abra-a outra vez: durante 10 minutos, os medicamentos por levantar ou o histórico desse utente aparecem logo, sem esperar pela leitura.\nSe entretanto receitou ou anulou, carregue em «Ler outra vez».\nDa Guia para a PEM: as notas já podem ter até 1000 letras.",
    "historico": [
+    [
+     "2.0.3",
+     "Fechou a janela sem querer? Abra-a outra vez: durante 10 minutos, os medicamentos por levantar ou o histórico desse utente aparecem logo, sem esperar pela leitura.\nSe entretanto receitou ou anulou, carregue em «Ler outra vez».\nDa Guia para a PEM: as notas já podem ter até 1000 letras."
+    ],
     [
      "2.0.1",
      "Ao voltar a abrir o Ajudante PEM, a lista dos medicamentos por levantar do utente anterior fecha-se sozinha.\nO Ajudante PEM já não carrega em Esc noutra janela que esteja à frente da PEM."
@@ -223,20 +227,20 @@
     [
      "1.0.18",
      "«Reenviar» já encontra o telemóvel e o e-mail do utente: antes dizia que a PEM não os tinha, mesmo quando lá estavam. Antes de enviar, pede para confirmar os contactos com o utente. Se a PEM mostrar dois telemóveis diferentes para o mesmo utente, avisa e não usa nenhum."
-    ],
-    [
-     "1.0.17",
-     "A medicação crónica aparece a verde e já com visto. «Renovar a medicação crónica» calcula as caixas que faltam para 6 meses ou 1 ano e passa-as para a receita, que continua a ser emitida por si. «Reenviar» dá ordem à PEM para voltar a mandar a receita ao utente, por SMS ou e-mail. Confirma melhor que o utente é o mesmo. Na primeira vez, explica o que vai fazer antes de ler a PEM."
     ]
    ]
   },
   "DocPilot": {
-   "versao": "2.0.2",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-2.0.2/DocPilot-2.0.2.zip",
-   "tamanho": 39343504,
-   "sha256": "7f7b284b2d7f3607cce7f623f4491a90b66d79936c4886fee2459b07c1ac4e04",
+   "versao": "2.0.3",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-2.0.3/DocPilot-2.0.3.zip",
+   "tamanho": 39362790,
+   "sha256": "b93edde897b2e6fbf280451fe58fb7115c9384e9cecccaf62d2c0133960f56a7",
    "novidades": "Só acertos internos, numa parte que partilha com o MClínico. Não muda nada no que vê.",
    "historico": [
+    [
+     "2.0.3",
+     "Só acertos internos, numa parte que partilha com o MClínico. Não muda nada no que vê."
+    ],
     [
      "2.0.2",
      "Só acertos internos, numa parte que partilha com o MClínico. Não muda nada no que vê."
@@ -280,20 +284,20 @@
     [
      "1.0.36",
      "Resumo: novo botão «Informação médica (SVI 7)…» (em teste). Preenche o impresso da Segurança Social para a avaliação da incapacidade, com as doenças da Tabela Nacional de Incapacidades e os exames que ela pede. Confira tudo antes de assinar.\nResumo: novo botão «Atestado…», para fazer o atestado de doença crónica com as doenças e a medicação que escolher."
-    ],
-    [
-     "1.0.34",
-     "No separador «Resumo», «Codificar no A» mostra os problemas ativos do utente: marque os que quer e o DocPilot escreve os códigos no «A» do SClínico, sem repetir os que já lá estão. Antes de escrever, confirma que no SClínico está aberto o mesmo utente. Para parar, carregue em Esc. Confira no «A» antes de gravar. «Copiar para o PEMPal» copia a TFG, a tensão arterial, as análises e os diagnósticos para o STOPP/START: no PEMPal, abra «Dados clínicos» e carregue em «Colar do DocPilot» nos 10 minutos seguintes. Só se preenchem os campos vazios, e não vão o nome nem o número do utente. Os ficheiros dos utentes vistos que o programa tira das Transferências são sempre apagados depois de lidos."
     ]
    ]
   },
   "ZClinico": {
-   "versao": "2.0.2",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-2.0.2/ZClinico-2.0.2.zip",
-   "tamanho": 29400232,
-   "sha256": "9cbf2385a19cdb90476ddb183c12d3fcafb206eeeade9fe2e1a70f4e92b4efaa",
-   "novidades": "MClínico, textos rápidos: a abreviatura também se troca com Tab ou pontuação.\nMClínico, com as abreviaturas ligadas: no Registo Clínico, Shift + Tab salta para o próximo «__».\nSe trouxe modelos do ClinicoMais, traga-os outra vez em «Atalhos», para ficarem com a abreviatura de lá. O que tiver o mesmo nome é substituído.\n«Vagas»: o mesmo tipo de consulta, lido com letras trocadas, já não aparece repetido.\n«Vagas»: em «Mais…» → «Pasta da unidade…», escolhe a pasta onde ficam guardadas.",
+   "versao": "2.0.3",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-2.0.3/ZClinico-2.0.3.zip",
+   "tamanho": 29431562,
+   "sha256": "f85ab45397ea1ec711952c96162d33650dca150e674f0cbb129d1e7e2fff2602",
+   "novidades": "Usa mais do que um computador? Em «Textos», carregue em «Pasta dos textos…» e escolha a mesma pasta, só sua, em todos: ficam com os mesmos textos e modelos. Se não quiser, fica tudo como estava.\nNão escreva dados de utentes nos textos.\nO menu do botão do meio do rato fecha-se logo com um clique fora dele ou com Esc.\nMClínico, perfil «Colonoscopia»: já não traz o APTT. Se mudou este perfil, fica como o deixou.\n«Vagas»: antes de mudar a pasta da unidade, diz quem passa a ver o que lá fica.\nO registo de erros limpa-se ao fim de 14 dias e também com «Apagar o registo», em «Textos».",
    "historico": [
+    [
+     "2.0.3",
+     "Usa mais do que um computador? Em «Textos», carregue em «Pasta dos textos…» e escolha a mesma pasta, só sua, em todos: ficam com os mesmos textos e modelos. Se não quiser, fica tudo como estava.\nNão escreva dados de utentes nos textos.\nO menu do botão do meio do rato fecha-se logo com um clique fora dele ou com Esc.\nMClínico, perfil «Colonoscopia»: já não traz o APTT. Se mudou este perfil, fica como o deixou.\n«Vagas»: antes de mudar a pasta da unidade, diz quem passa a ver o que lá fica.\nO registo de erros limpa-se ao fim de 14 dias e também com «Apagar o registo», em «Textos»."
+    ],
     [
      "2.0.2",
      "MClínico, textos rápidos: a abreviatura também se troca com Tab ou pontuação.\nMClínico, com as abreviaturas ligadas: no Registo Clínico, Shift + Tab salta para o próximo «__».\nSe trouxe modelos do ClinicoMais, traga-os outra vez em «Atalhos», para ficarem com a abreviatura de lá. O que tiver o mesmo nome é substituído.\n«Vagas»: o mesmo tipo de consulta, lido com letras trocadas, já não aparece repetido.\n«Vagas»: em «Mais…» → «Pasta da unidade…», escolhe a pasta onde ficam guardadas."
@@ -337,10 +341,6 @@
     [
      "1.0.35",
      "Gravidez: novo botão «Medicamentos na gravidez». Escreva o nome ou a marca e veja o que se sabe dele na gravidez: base australiana TGA, apresentação de 2020 e o aviso da EMA de 2022 sobre os AINE. Só tem os medicamentos que se vendem nas farmácias em Portugal. Se um medicamento não aparecer, isso não quer dizer que seja seguro.\nGravidez: a Ig anti-D passa a ser às 28 – 30 semanas.\nSaúde infantil: «Folha para os pais», com as atividades que ajudam o desenvolvimento em cada idade, para imprimir. Com uma data errada, a tabela e o «Copiar as datas» esvaziam-se.\nExames: saiu o perfil de origem «Demência». Fica o «Demência (norma DGS)»."
-    ],
-    [
-     "1.0.34",
-     "Nos modelos SOAP e no Ctrl+I, o código ICPC passa a ir para a lista de códigos do «A», e não para o texto livre. Se a lista não estiver à vista, não escreve nada e diz que código escrever à mão. Ainda não foi experimentado no SClínico de todas as unidades: confira no «A» antes de gravar e diga-nos se falhar."
     ]
    ]
   },
@@ -402,12 +402,16 @@
    ]
   },
   "PEMPal": {
-   "versao": "2.0.1",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PEMPal-2.0.1/PEMPal-2.0.1.zip",
-   "tamanho": 31864560,
-   "sha256": "da0926c2d054255518727e21a5dd1feb1799c8a341211164ce06d8b6f78080d2",
-   "novidades": "A lista dos medicamentos por levantar fecha-se sozinha quando pede outro utente.\nO PEMPal já não carrega em Esc noutra janela que esteja à frente da PEM.",
+   "versao": "2.0.3",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PEMPal-2.0.3/PEMPal-2.0.3.zip",
+   "tamanho": 31878282,
+   "sha256": "ee1f25056b2daf732a68e719ab87c42ab680e5f26cf0ea2b734350903ebeb2ac",
+   "novidades": "Fechou a janela sem querer? Abra-a outra vez: durante 10 minutos, os medicamentos por levantar ou o histórico desse utente aparecem logo, sem esperar pela leitura.\nSe entretanto receitou ou anulou, carregue em «Ler outra vez».\nDa Guia para a PEM: as notas já podem ter até 1000 letras.",
    "historico": [
+    [
+     "2.0.3",
+     "Fechou a janela sem querer? Abra-a outra vez: durante 10 minutos, os medicamentos por levantar ou o histórico desse utente aparecem logo, sem esperar pela leitura.\nSe entretanto receitou ou anulou, carregue em «Ler outra vez».\nDa Guia para a PEM: as notas já podem ter até 1000 letras."
+    ],
     [
      "2.0.1",
      "A lista dos medicamentos por levantar fecha-se sozinha quando pede outro utente.\nO PEMPal já não carrega em Esc noutra janela que esteja à frente da PEM."
@@ -451,10 +455,6 @@
     [
      "1.0.6",
      "«Reenviar» já encontra o telemóvel e o e-mail do utente: antes dizia que a PEM não os tinha, mesmo quando lá estavam. Antes de enviar, pede para confirmar os contactos com o utente. Se a PEM mostrar dois telemóveis diferentes para o mesmo utente, avisa e não usa nenhum."
-    ],
-    [
-     "1.0.5",
-     "A medicação crónica aparece a verde e já com visto. «Renovar a medicação crónica» calcula as caixas que faltam para 6 meses ou 1 ano e passa-as para a receita, que continua a ser emitida por si. «Reenviar» dá ordem à PEM para voltar a mandar a receita ao utente, por SMS ou e-mail. Confirma melhor que o utente é o mesmo. Na primeira vez, explica o que vai fazer antes de ler a PEM."
     ]
    ]
   },
@@ -516,6 +516,6 @@
    ]
   }
  },
- "numero": 1798129958,
- "assinatura": "1PmzatWNVzcvBqNlX7zCiJlzwJldYNV7ig6Pa9c2j4XW9uiKjgYvn7w3e2SXAb6d3ybMvUTeqBvF+Y+ThM7OCg=="
+ "numero": 1798347017,
+ "assinatura": "oSIDPkr0zz5HSMVs01AuVNwKqdpx/YNW7OvG0iksjpfTlmo3fmk7LnUTztY0sxAdz3fLc8HIVIDVUYxDKaK0AQ=="
 }
