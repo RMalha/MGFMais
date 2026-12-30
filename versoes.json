@@ -3,12 +3,16 @@
  "atualizado": "2026-12-30",
  "ferramentas": {
   "MGF+": {
-   "versao": "2.0.5",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-2.0.5/MGFMais-2.0.5.zip",
-   "tamanho": 17174696,
-   "sha256": "a85b1eb6aed6cc3be2eaafbcd78b6be15aeff69890337142b5f7997b27639b88",
-   "novidades": "O Ajudante PEM abre mais depressa a partir do segundo utente: fica à espera, sem nada no ecrã.",
+   "versao": "2.0.6",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-2.0.6/MGFMais-2.0.6.zip",
+   "tamanho": 17174798,
+   "sha256": "26c00636dcf75d665572cc99a3837f67dcf9c6cdfd6f2ca4ce23948d1d6478d2",
+   "novidades": "As ajudas do «?» explicam as novidades do MClínico e do PEMPal.",
    "historico": [
+    [
+     "2.0.6",
+     "As ajudas do «?» explicam as novidades do MClínico e do PEMPal."
+    ],
     [
      "2.0.5",
      "O Ajudante PEM abre mais depressa a partir do segundo utente: fica à espera, sem nada no ecrã."
@@ -52,10 +56,6 @@
     [
      "1.0.36",
      "Quando não há espaço ao lado da ferramenta, os «Primeiros passos» abrem pequenos, com um botão «Abrir»."
-    ],
-    [
-     "1.0.35",
-     "Na primeira vez, a pergunta da pasta da unidade diz o que fazer se não souber.\nSe a pasta do MGF+ estiver no OneDrive, a pergunta da pasta diz-o. No OneDrive pessoal, as listas não podem ficar lá.\nBarra encolhida: as explicações já não tapam os botões, e os «•••» explicam que servem para mudar o tamanho.\nDepois de instalar uma ferramenta aparece «Instalado ✓».\nOs «Primeiros passos» de todas as ferramentas abrem onde tapam menos."
     ]
    ]
   },
@@ -174,12 +174,16 @@
    ]
   },
   "AjudantePEM": {
-   "versao": "2.0.5",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-2.0.5/AjudantePEM-2.0.5.zip",
-   "tamanho": 31850333,
-   "sha256": "5ff105c3f1f58af3e02c49bc2b6e8882a6f654b4b653e32c90812661aeb85257",
-   "novidades": "Abre mais depressa a partir do segundo utente. Quando muda de utente, lê sempre a PEM de novo.\n«Renovar a medicação crónica»: percebe mais maneiras de escrever a posologia. Se tiver dúvidas, deixa as caixas em branco, para as escrever.\nEm alguns medicamentos, como o metotrexato, a varfarina, o acenocumarol e a glimepirida, tem mais cuidado: deixa mais vezes em branco.",
+   "versao": "2.0.6",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-2.0.6/AjudantePEM-2.0.6.zip",
+   "tamanho": 31852020,
+   "sha256": "2bb396997763f4d6808b9f1a45978ebda348dbd570be1d3f134dd9273120abf3",
+   "novidades": "«Passar para a PEM»: diz há quanto tempo copiou a lista no PEMPal, para não juntar a de outro utente.\nSe entrar tudo, a lista copiada apaga-se. Para outro utente, clique outra vez em «Passar para a PEM».",
    "historico": [
+    [
+     "2.0.6",
+     "«Passar para a PEM»: diz há quanto tempo copiou a lista no PEMPal, para não juntar a de outro utente.\nSe entrar tudo, a lista copiada apaga-se. Para outro utente, clique outra vez em «Passar para a PEM»."
+    ],
     [
      "2.0.5",
      "Abre mais depressa a partir do segundo utente. Quando muda de utente, lê sempre a PEM de novo.\n«Renovar a medicação crónica»: percebe mais maneiras de escrever a posologia. Se tiver dúvidas, deixa as caixas em branco, para as escrever.\nEm alguns medicamentos, como o metotrexato, a varfarina, o acenocumarol e a glimepirida, tem mais cuidado: deixa mais vezes em branco."
@@ -223,20 +227,20 @@
     [
      "1.0.21",
      "«Da Guia para a PEM»: a guia pode ter o mesmo medicamento em duas doses (por exemplo, levotiroxina 0,05 e 0,075). A 2.ª dose só entra ao lado da 1.ª se a 1.ª tiver entrado; se a PEM já tiver outra dose desse medicamento, não junta e avisa. Quando um medicamento entra ao lado de outra dose, o fim diz «Junto ao lado de: …» a cor de laranja. Com duas doses na PEM, o aviso nomeia a que não está na guia."
-    ],
-    [
-     "1.0.20",
-     "Renovar a medicação crónica: já passa para a receita os medicamentos sem posologia preenchida na Medicação Habitual (a PEM pede-a ao passar). Na lista dos medicamentos por levantar, cada medicamento aparece num bloco seu, com o «Anular» e o «Reenviar» lá dentro."
     ]
    ]
   },
   "DocPilot": {
-   "versao": "2.0.4",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-2.0.4/DocPilot-2.0.4.zip",
-   "tamanho": 39517732,
-   "sha256": "fc75bba009f8c2ea1301dca63fa7022818ca4c8eae96f97fe545dfbd4b6aa233",
-   "novidades": "«Ler do RSE»: acertos internos.\nRegisto de acessos: os códigos das doenças que as versões antigas lá deixaram apagam-se quando entrar nos processos clínicos.",
+   "versao": "2.0.5",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-2.0.5/DocPilot-2.0.5.zip",
+   "tamanho": 39519375,
+   "sha256": "b1d6fdb78ff4967635e6aa133a32b37ab679930ffc2b5ad8a08214630fe3b6a2",
+   "novidades": "Já encontra «Coombs indireto» e «PTGO da grávida».",
    "historico": [
+    [
+     "2.0.5",
+     "Já encontra «Coombs indireto» e «PTGO da grávida»."
+    ],
     [
      "2.0.4",
      "«Ler do RSE»: acertos internos.\nRegisto de acessos: os códigos das doenças que as versões antigas lá deixaram apagam-se quando entrar nos processos clínicos."
@@ -280,20 +284,20 @@
     [
      "1.0.38",
      "Análises e exames: o gráfico ficou maior e lê-se melhor. Quando a janela é pequena, é a tabela que encolhe.\nNovo: «Ampliar o gráfico» abre o gráfico numa janela grande. Esc fecha.\nO gráfico já não corta os valores mais altos.\nOs cartões do topo mostram «▲ alto» ao lado do valor."
-    ],
-    [
-     "1.0.37",
-     "O último peso, a TA e o IMC aparecem com a data certa. O mesmo valor repetido em menos de 30 dias conta uma vez.\nUma consulta sem data já não impede o processo de abrir: fica de fora e o DocPilot diz quantas ficaram, até voltar a ler do SClínico.\nOs avisos de erro e o registo do robô já não mostram texto das consultas.\n«Abrir» com a caixa vazia pede o n.º de utente; «Procurar» sem processo diz para abrir primeiro um utente.\nAtas: mensagens mais claras quando ainda não há atas lidas, «1 ausente» no singular e a data impossível a vermelho, junto à caixa.\nResumo: diz «Li o processo, mas não encontrei receitas» quando o processo foi lido e não tem receitas.\n«Copiar para o PEMPal» diz o que copia (a medicação não vai daqui).\nGráficos com a linha e os pontos mais grossos."
     ]
    ]
   },
   "ZClinico": {
-   "versao": "2.0.5",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-2.0.5/ZClinico-2.0.5.zip",
-   "tamanho": 29600001,
-   "sha256": "af482b1309cbcd515bf800d53bfee2be975a893815575524ad33658930193d22",
-   "novidades": "MClínico, «Pedir exames»: já encontra «Coombs indireto» e «PTGO da grávida».",
+   "versao": "2.0.6",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-2.0.6/ZClinico-2.0.6.zip",
+   "tamanho": 29600998,
+   "sha256": "21d220bc0fd4a880e2d8d20884de47136ac3f6c3f9e4eb76616005780c567203",
+   "novidades": "«Pedir exames»: já pode mudar a ordem dos seus perfis. Em «Editar», use as setas ▲ ▼ e carregue em «Guardar».",
    "historico": [
+    [
+     "2.0.6",
+     "«Pedir exames»: já pode mudar a ordem dos seus perfis. Em «Editar», use as setas ▲ ▼ e carregue em «Guardar»."
+    ],
     [
      "2.0.5",
      "MClínico, «Pedir exames»: já encontra «Coombs indireto» e «PTGO da grávida»."
@@ -337,10 +341,6 @@
     [
      "1.0.38",
      "Com o SClínico aberto dentro do Edge, os atalhos de teclado (S, O, A, P, programas, botões) já funcionam. No Edge, antes de escrever no SClínico, ensine uma vez onde está o n.º de utente com «Ensinar posição».\nPedir exames: o perfil «HTA Secundária» mostra o nome de cada exame. À direita fica o que se escreve na pesquisa do SClínico.\nTextos rápidos: «receita» encontra «receituário», e «diab» encontra os textos com «DM» (também hta, dlp, pf e sm).\nTextos rápidos: quando só há textos parecidos, nenhum vem escolhido. Escolha com a seta ↓.\nO separador «Textos» diz como se procura um texto.\nGravidez: «Sem n.º de utente…» desaparece logo que o número aparece.\nAtalhos: a página desce com a roda do rato e as teclas leem-se melhor.\nQuando não há espaço ao lado da ferramenta, os «Primeiros passos» abrem pequenos, com um botão «Abrir»."
-    ],
-    [
-     "1.0.37",
-     "Pedir exames: o perfil «HTA Secundária» mostra o nome de cada exame. À direita fica o que se escreve na pesquisa do SClínico.\nTextos rápidos: «receita» encontra «receituário», e «diab» encontra os textos com «DM» (também hta, dlp, pf e sm).\nTextos rápidos: quando só há textos parecidos, nenhum vem escolhido. Escolha com a seta ↓.\nO separador «Textos» diz como se procura um texto.\nGravidez: «Sem n.º de utente…» desaparece logo que o número aparece.\nAtalhos: a página desce com a roda do rato e as teclas leem-se melhor.\nQuando não há espaço ao lado da ferramenta, os «Primeiros passos» abrem pequenos, com um botão «Abrir»."
     ]
    ]
   },
@@ -402,12 +402,16 @@
    ]
   },
   "PEMPal": {
-   "versao": "2.0.5",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PEMPal-2.0.5/PEMPal-2.0.5.zip",
-   "tamanho": 31899763,
-   "sha256": "c4101c57530fec03cd5f3667d53eb7fe339a6fefafa0e6de849986e58a77228a",
-   "novidades": "«Renovar a medicação crónica»: percebe mais maneiras de escrever a posologia. Se tiver dúvidas, deixa as caixas em branco, para as escrever.\nEm alguns medicamentos, como o metotrexato, a varfarina, o acenocumarol e a glimepirida, tem mais cuidado: deixa mais vezes em branco.",
+   "versao": "2.0.6",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PEMPal-2.0.6/PEMPal-2.0.6.zip",
+   "tamanho": 31901484,
+   "sha256": "d35f21063f8857cefe26335bd59ce484fdf0725893f4b312cd75fa1cb61d1346",
+   "novidades": "«Passar para a PEM»: diz há quanto tempo copiou a lista, para não juntar a de outro utente.\nSe entrar tudo, a lista copiada apaga-se. Para outro utente, clique outra vez em «Passar para a PEM».",
    "historico": [
+    [
+     "2.0.6",
+     "«Passar para a PEM»: diz há quanto tempo copiou a lista, para não juntar a de outro utente.\nSe entrar tudo, a lista copiada apaga-se. Para outro utente, clique outra vez em «Passar para a PEM»."
+    ],
     [
      "2.0.5",
      "«Renovar a medicação crónica»: percebe mais maneiras de escrever a posologia. Se tiver dúvidas, deixa as caixas em branco, para as escrever.\nEm alguns medicamentos, como o metotrexato, a varfarina, o acenocumarol e a glimepirida, tem mais cuidado: deixa mais vezes em branco."
@@ -451,10 +455,6 @@
     [
      "1.0.9",
      "«Da Guia para a PEM»: a guia pode ter o mesmo medicamento em duas doses (por exemplo, levotiroxina 0,05 e 0,075). A 2.ª dose só entra ao lado da 1.ª se a 1.ª tiver entrado; se a PEM já tiver outra dose desse medicamento, não junta e avisa. Quando um medicamento entra ao lado de outra dose, o fim diz «Junto ao lado de: …» a cor de laranja."
-    ],
-    [
-     "1.0.8",
-     "Renovar a medicação crónica: já passa para a receita os medicamentos sem posologia preenchida na Medicação Habitual (a PEM pede-a ao passar). Na lista dos medicamentos por levantar, cada medicamento aparece num bloco seu, com o «Anular» e o «Reenviar» lá dentro."
     ]
    ]
   },
@@ -516,6 +516,6 @@
    ]
   }
  },
- "numero": 1798597584,
- "assinatura": "mfOIjtSErrp8Yj9nU6fnlqzrNx0GHtXwpC9QOzrAWwqtNPRMSQuLwDr3zXBkpgumZ7Dl6NSOZilPPDXIF0usBg=="
+ "numero": 1798627104,
+ "assinatura": "HRllNaVwiBNkP7eaR15pKAwEEny/9R+zI0Syj8MZNIhWpAIlo3pZqamwzqHSuWv6IbVfjVeLuO8zf/KnynfwAQ=="
 }
