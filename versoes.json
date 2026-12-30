@@ -1,14 +1,18 @@
 {
  "formato": 1,
- "atualizado": "2026-12-28",
+ "atualizado": "2026-12-30",
  "ferramentas": {
   "MGF+": {
-   "versao": "2.0.4",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-2.0.4/MGFMais-2.0.4.zip",
-   "tamanho": 17171541,
-   "sha256": "bb40d7690da8ac0a9013c350cfe7a10d2edd8138915439b96c40565baa1834f5",
-   "novidades": "É interno? Em «Função», no fundo da barra, escolha «Interno»: tem as ferramentas do médico e mais o CV+.\nNa função «Médico», o CV+ deixou de aparecer. Se o usa, escolha «Interno»: o que já escreveu continua lá.\nSe abrir o MGF+ outra vez, aparece a barra que já estava aberta, e não uma segunda.\nCom a barra deitada, as janelas das ferramentas desviam-se dela. Num ecrã pequeno, algumas ainda podem ficar em parte tapadas.\n«Lista de amanhã»: as listas dos dias que já passaram apagam-se sozinhas, desde que o MGF+ esteja aberto. Só saem os PDF que o programa criou.\nSe a barra se fechar por um erro grave, o erro fica escrito em «Registo de quedas - barra.txt», na pasta «Dados». O ficheiro tem também as horas a que a barra abriu, mas nada de utentes.",
+   "versao": "2.0.5",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-2.0.5/MGFMais-2.0.5.zip",
+   "tamanho": 17174696,
+   "sha256": "a85b1eb6aed6cc3be2eaafbcd78b6be15aeff69890337142b5f7997b27639b88",
+   "novidades": "O Ajudante PEM abre mais depressa a partir do segundo utente: fica à espera, sem nada no ecrã.",
    "historico": [
+    [
+     "2.0.5",
+     "O Ajudante PEM abre mais depressa a partir do segundo utente: fica à espera, sem nada no ecrã."
+    ],
     [
      "2.0.4",
      "É interno? Em «Função», no fundo da barra, escolha «Interno»: tem as ferramentas do médico e mais o CV+.\nNa função «Médico», o CV+ deixou de aparecer. Se o usa, escolha «Interno»: o que já escreveu continua lá.\nSe abrir o MGF+ outra vez, aparece a barra que já estava aberta, e não uma segunda.\nCom a barra deitada, as janelas das ferramentas desviam-se dela. Num ecrã pequeno, algumas ainda podem ficar em parte tapadas.\n«Lista de amanhã»: as listas dos dias que já passaram apagam-se sozinhas, desde que o MGF+ esteja aberto. Só saem os PDF que o programa criou.\nSe a barra se fechar por um erro grave, o erro fica escrito em «Registo de quedas - barra.txt», na pasta «Dados». O ficheiro tem também as horas a que a barra abriu, mas nada de utentes."
@@ -52,20 +56,20 @@
     [
      "1.0.35",
      "Na primeira vez, a pergunta da pasta da unidade diz o que fazer se não souber.\nSe a pasta do MGF+ estiver no OneDrive, a pergunta da pasta diz-o. No OneDrive pessoal, as listas não podem ficar lá.\nBarra encolhida: as explicações já não tapam os botões, e os «•••» explicam que servem para mudar o tamanho.\nDepois de instalar uma ferramenta aparece «Instalado ✓».\nOs «Primeiros passos» de todas as ferramentas abrem onde tapam menos."
-    ],
-    [
-     "1.0.34",
-     "A ajuda do DocPilot (o «?») explica o «Ler da PEM» e os botões em âmbar."
     ]
    ]
   },
   "IDEasy": {
-   "versao": "2.0.4",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-2.0.4/IDEasy-2.0.4.zip",
-   "tamanho": 44236064,
-   "sha256": "75a0b7444178ec62b4ed8381cd57660854d928187225484fea98ea6fa6c63b55",
-   "novidades": "Se o MIM@UF der erro a todos os pedidos, a janela avisa. Não mude as definições: tente mais tarde.\nSe o mês novo ainda não estiver no MIM@UF, a janela avisa e tem o botão «Tentar agora».\nNos primeiros passos, ao escolher a pasta das listas, diz quem passa a ver o que lá fica.",
+   "versao": "2.0.5",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/IDEasy-2.0.5/IDEasy-2.0.5.zip",
+   "tamanho": 44237448,
+   "sha256": "b6c3a841066054e927fe9067c7e680563dcbf46e8bf5ffc24592041738b72168",
+   "novidades": "Os internamentos evitáveis (365) contam agora com o valor de 12 meses antes, como manda a regra do IDE. O IDE de 2025 em diante pode mudar.\nDa primeira vez, pode demorar mais: vai buscar meses mais antigos ao MIM@UF.",
    "historico": [
+    [
+     "2.0.5",
+     "Os internamentos evitáveis (365) contam agora com o valor de 12 meses antes, como manda a regra do IDE. O IDE de 2025 em diante pode mudar.\nDa primeira vez, pode demorar mais: vai buscar meses mais antigos ao MIM@UF."
+    ],
     [
      "2.0.4",
      "Se o MIM@UF der erro a todos os pedidos, a janela avisa. Não mude as definições: tente mais tarde.\nSe o mês novo ainda não estiver no MIM@UF, a janela avisa e tem o botão «Tentar agora».\nNos primeiros passos, ao escolher a pasta das listas, diz quem passa a ver o que lá fica."
@@ -109,20 +113,20 @@
     [
      "1.0.28",
      "Quando uma exportação do MIM@UF com dados de utentes fica presa nas Transferências, o IDEasy lembra-se dela, volta a tentar apagá-la e avisa para a apagar à mão."
-    ],
-    [
-     "1.0.27",
-     "As exportações que o programa tira das Transferências são sempre apagadas depois de lidas, porque têm dados de utentes."
     ]
    ]
   },
   "PopUpDoc": {
-   "versao": "2.0.2",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-2.0.2/PopUpDoc-2.0.2.zip",
-   "tamanho": 37968279,
-   "sha256": "da643196d77d7422c598dbbeec8cde480083865753105714dca0895b215416e5",
-   "novidades": "Se minimizar a janela, ela sai da barra de tarefas do Windows. Para voltar, clique no botão dela na barra do MGF+.\nSe o MIM@UF der erro a todos os pedidos, a janela avisa. Não mude as definições: tente mais tarde.\nSe o mês novo ainda não estiver no MIM@UF, a janela avisa e tem o botão «Tentar agora».\nNos primeiros passos, ao escolher a pasta das listas, diz quem passa a ver o que lá fica.",
+   "versao": "2.0.3",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PopUpDoc-2.0.3/PopUpDoc-2.0.3.zip",
+   "tamanho": 37969688,
+   "sha256": "e1cc7933fc80457e1ccb1cd02bcdc7facd22a4f9b7dbbdbc98813f97261747ab",
+   "novidades": "Só acertos internos, na ida ao MIM@UF. Não muda nada no que vê.",
    "historico": [
+    [
+     "2.0.3",
+     "Só acertos internos, na ida ao MIM@UF. Não muda nada no que vê."
+    ],
     [
      "2.0.2",
      "Se minimizar a janela, ela sai da barra de tarefas do Windows. Para voltar, clique no botão dela na barra do MGF+.\nSe o MIM@UF der erro a todos os pedidos, a janela avisa. Não mude as definições: tente mais tarde.\nSe o mês novo ainda não estiver no MIM@UF, a janela avisa e tem o botão «Tentar agora».\nNos primeiros passos, ao escolher a pasta das listas, diz quem passa a ver o que lá fica."
@@ -166,20 +170,20 @@
     [
      "1.0.26",
      "Quando um indicador é grande demais para o MIM@UF, mesmo sozinho, as outras listas gravam-se na mesma e esse indicador fica para a vez seguinte. Quando o MIM@UF está com problemas, o programa desiste mais depressa e não sobrecarrega o servidor. Se o Edge guardar as exportações nas Transferências, o programa apaga-as sempre depois de as ler; se não conseguir, o registo diz qual apagar à mão."
-    ],
-    [
-     "1.0.25",
-     "Quando o MIM@UF não consegue exportar um grupo grande de indicadores, as listas passam a tirar-se uma a uma, em vez de parar. Se a exportação do MIM@UF não abrir, o programa desiste ao fim de 2 minutos, em vez de ficar 10 à espera. Corrigido no MIM@UF do Norte: parte dos utentes que não cumprem ficava de fora (quem acabou as listas com a versão anterior deve carregar em «Atualizar»). Listas guardadas a meio por versões anteriores voltam a tirar-se. Se o seu Edge guarda as exportações nas Transferências, o programa só vai lá buscar a que pediu e apaga-a depois de a ler, porque tem dados de utentes."
     ]
    ]
   },
   "AjudantePEM": {
-   "versao": "2.0.4",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-2.0.4/AjudantePEM-2.0.4.zip",
-   "tamanho": 31839521,
-   "sha256": "5814d56719a6837fdabbaad9298832652201d6a81b3134caf84adbe9069eafab",
-   "novidades": "«Renovar a medicação crónica»: além de «6 meses» e «1 ano», pode escolher «até à consulta seguinte» e escrever a data dela (até 1 ano).\nSe o programa se fechar por um erro grave, o erro fica escrito em «Registo de quedas - Ajudante PEM.txt», na pasta «Dados». O ficheiro tem também as horas a que o programa abriu, mas nada de utentes.",
+   "versao": "2.0.5",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/AjudantePEM-2.0.5/AjudantePEM-2.0.5.zip",
+   "tamanho": 31850333,
+   "sha256": "5ff105c3f1f58af3e02c49bc2b6e8882a6f654b4b653e32c90812661aeb85257",
+   "novidades": "Abre mais depressa a partir do segundo utente. Quando muda de utente, lê sempre a PEM de novo.\n«Renovar a medicação crónica»: percebe mais maneiras de escrever a posologia. Se tiver dúvidas, deixa as caixas em branco, para as escrever.\nEm alguns medicamentos, como o metotrexato, a varfarina, o acenocumarol e a glimepirida, tem mais cuidado: deixa mais vezes em branco.",
    "historico": [
+    [
+     "2.0.5",
+     "Abre mais depressa a partir do segundo utente. Quando muda de utente, lê sempre a PEM de novo.\n«Renovar a medicação crónica»: percebe mais maneiras de escrever a posologia. Se tiver dúvidas, deixa as caixas em branco, para as escrever.\nEm alguns medicamentos, como o metotrexato, a varfarina, o acenocumarol e a glimepirida, tem mais cuidado: deixa mais vezes em branco."
+    ],
     [
      "2.0.4",
      "«Renovar a medicação crónica»: além de «6 meses» e «1 ano», pode escolher «até à consulta seguinte» e escrever a data dela (até 1 ano).\nSe o programa se fechar por um erro grave, o erro fica escrito em «Registo de quedas - Ajudante PEM.txt», na pasta «Dados». O ficheiro tem também as horas a que o programa abriu, mas nada de utentes."
@@ -223,10 +227,6 @@
     [
      "1.0.20",
      "Renovar a medicação crónica: já passa para a receita os medicamentos sem posologia preenchida na Medicação Habitual (a PEM pede-a ao passar). Na lista dos medicamentos por levantar, cada medicamento aparece num bloco seu, com o «Anular» e o «Reenviar» lá dentro."
-    ],
-    [
-     "1.0.19",
-     "Na folha «Medicamentos por levantar», as receitas aparecem pela validade que acaba primeiro."
     ]
    ]
   },
@@ -288,12 +288,16 @@
    ]
   },
   "ZClinico": {
-   "versao": "2.0.4",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-2.0.4/ZClinico-2.0.4.zip",
-   "tamanho": 29599721,
-   "sha256": "cc074d55f9717f522cedc8b1e3add88f5640097dc7bb0666e521be955ba9afd4",
-   "novidades": "MClínico, «Baixa em papel»: já tem o impresso da função pública, para quem desconta para a CGA (até 30 dias). Alguns campos ficam em branco, para preencher à mão.\nMClínico e EClínico, «Gravidez»: a folha com as datas tem também a vacina da tosse convulsa.\nMClínico, «Atalhos»: a tecla «Baixa» chama-se agora «Baixas (botão do SClínico)». Faz o mesmo que antes.\nMClínico e EClínico, «Textos»: ao guardar, avisa se um texto rápido e um modelo SOAP têm a mesma sigla.\n«Vagas»: para ser mais rápido, carregue em «Ver só um tipo de consulta…», com um profissional de cada vez. Os dias que não lê ficam «por ver» e podem ter vagas.\n«Vagas»: para ver um dia «por ver», clique nele e carregue em «Abrir este dia no SClínico».\n«Lista de amanhã»: está agora só no AClínico. Avisa se a pasta estiver no OneDrive, numa pen ou na rede, porque a lista tem nomes de utentes.",
+   "versao": "2.0.5",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-2.0.5/ZClinico-2.0.5.zip",
+   "tamanho": 29600001,
+   "sha256": "af482b1309cbcd515bf800d53bfee2be975a893815575524ad33658930193d22",
+   "novidades": "MClínico, «Pedir exames»: já encontra «Coombs indireto» e «PTGO da grávida».",
    "historico": [
+    [
+     "2.0.5",
+     "MClínico, «Pedir exames»: já encontra «Coombs indireto» e «PTGO da grávida»."
+    ],
     [
      "2.0.4",
      "MClínico, «Baixa em papel»: já tem o impresso da função pública, para quem desconta para a CGA (até 30 dias). Alguns campos ficam em branco, para preencher à mão.\nMClínico e EClínico, «Gravidez»: a folha com as datas tem também a vacina da tosse convulsa.\nMClínico, «Atalhos»: a tecla «Baixa» chama-se agora «Baixas (botão do SClínico)». Faz o mesmo que antes.\nMClínico e EClínico, «Textos»: ao guardar, avisa se um texto rápido e um modelo SOAP têm a mesma sigla.\n«Vagas»: para ser mais rápido, carregue em «Ver só um tipo de consulta…», com um profissional de cada vez. Os dias que não lê ficam «por ver» e podem ter vagas.\n«Vagas»: para ver um dia «por ver», clique nele e carregue em «Abrir este dia no SClínico».\n«Lista de amanhã»: está agora só no AClínico. Avisa se a pasta estiver no OneDrive, numa pen ou na rede, porque a lista tem nomes de utentes."
@@ -337,10 +341,6 @@
     [
      "1.0.37",
      "Pedir exames: o perfil «HTA Secundária» mostra o nome de cada exame. À direita fica o que se escreve na pesquisa do SClínico.\nTextos rápidos: «receita» encontra «receituário», e «diab» encontra os textos com «DM» (também hta, dlp, pf e sm).\nTextos rápidos: quando só há textos parecidos, nenhum vem escolhido. Escolha com a seta ↓.\nO separador «Textos» diz como se procura um texto.\nGravidez: «Sem n.º de utente…» desaparece logo que o número aparece.\nAtalhos: a página desce com a roda do rato e as teclas leem-se melhor.\nQuando não há espaço ao lado da ferramenta, os «Primeiros passos» abrem pequenos, com um botão «Abrir»."
-    ],
-    [
-     "1.0.36",
-     "Medicamentos na gravidez: numa marca com várias substâncias, aparece primeiro a de maior risco.\nMedicamentos na gravidez: «benuron» sem hífen também encontra o paracetamol.\nDatas que não existem (por exemplo 31/02) têm uma mensagem que diz porquê.\nBaixa em papel: uma data de nascimento no futuro (por exemplo 15/03/52) não passa; escreva o ano com 4 algarismos.\nAs procuras sem resultado dizem que não encontraram (textos rápidos e ICPC-2).\nTextos rápidos: o texto escolhido lê-se inteiro por baixo da lista.\nUm Enter carregado muito depressa já não escreve o código da procura anterior.\nPedir exames: a roda do rato faz descer a lista, a mensagem do perfil anterior desaparece e explica-se o que acontece aos exames sem número.\nAtalhos: o PIN com Ctrl + F9 está no cimo e diz como funciona.\nA janela dos «Primeiros passos» já não tapa as consultas da gravidez."
     ]
    ]
   },
@@ -402,12 +402,16 @@
    ]
   },
   "PEMPal": {
-   "versao": "2.0.4",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PEMPal-2.0.4/PEMPal-2.0.4.zip",
-   "tamanho": 31888990,
-   "sha256": "8721c4781e121269063889003de3449405e688302f97cb82a562949869c4f537",
-   "novidades": "«Renovar a medicação crónica»: além de «6 meses» e «1 ano», pode escolher «até à consulta seguinte» e escrever a data dela (até 1 ano).",
+   "versao": "2.0.5",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PEMPal-2.0.5/PEMPal-2.0.5.zip",
+   "tamanho": 31899763,
+   "sha256": "c4101c57530fec03cd5f3667d53eb7fe339a6fefafa0e6de849986e58a77228a",
+   "novidades": "«Renovar a medicação crónica»: percebe mais maneiras de escrever a posologia. Se tiver dúvidas, deixa as caixas em branco, para as escrever.\nEm alguns medicamentos, como o metotrexato, a varfarina, o acenocumarol e a glimepirida, tem mais cuidado: deixa mais vezes em branco.",
    "historico": [
+    [
+     "2.0.5",
+     "«Renovar a medicação crónica»: percebe mais maneiras de escrever a posologia. Se tiver dúvidas, deixa as caixas em branco, para as escrever.\nEm alguns medicamentos, como o metotrexato, a varfarina, o acenocumarol e a glimepirida, tem mais cuidado: deixa mais vezes em branco."
+    ],
     [
      "2.0.4",
      "«Renovar a medicação crónica»: além de «6 meses» e «1 ano», pode escolher «até à consulta seguinte» e escrever a data dela (até 1 ano)."
@@ -451,20 +455,20 @@
     [
      "1.0.8",
      "Renovar a medicação crónica: já passa para a receita os medicamentos sem posologia preenchida na Medicação Habitual (a PEM pede-a ao passar). Na lista dos medicamentos por levantar, cada medicamento aparece num bloco seu, com o «Anular» e o «Reenviar» lá dentro."
-    ],
-    [
-     "1.0.7",
-     "Na folha «Medicamentos por levantar», as receitas aparecem pela validade que acaba primeiro."
     ]
    ]
   },
   "CVMais": {
-   "versao": "2.0.3",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/CVMais-2.0.3/CVMais-2.0.3.zip",
-   "tamanho": 43235415,
-   "sha256": "99163094aea2554bf0741dbaeda6a91b10b5277254d588bd2843505ae5642fbb",
-   "novidades": "O CV+ está agora na função «Interno». Se deixar de o ver, carregue em «Função», no fundo da barra, e escolha «Interno». O seu currículo continua lá.\nCom a barra deitada, as janelas do CV+ desviam-se dela. Num ecrã pequeno, a principal ainda pode ficar em parte tapada.",
+   "versao": "2.0.4",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/CVMais-2.0.4/CVMais-2.0.4.zip",
+   "tamanho": 43243385,
+   "sha256": "0a17e53f917ae07c74e0842cb3b63d42d5fe9c2057b3333ffc8b2504fb90ab7f",
+   "novidades": "Em algumas unidades, as mulheres apareciam contadas como homens. Está corrigido.\nSe um quadro novo mostrar «–» no sexo, carregue em «Dados do MIM@UF…» e vá buscar os dados outra vez. O CV+ diz-lhe quais.\nOs quadros que já juntou ao currículo não mudam sozinhos. Confira-os e, se estiverem errados, junte-os outra vez.\nO quadro do acesso só usa os números do IDEasy quando tem a certeza de que são do mesmo médico.",
    "historico": [
+    [
+     "2.0.4",
+     "Em algumas unidades, as mulheres apareciam contadas como homens. Está corrigido.\nSe um quadro novo mostrar «–» no sexo, carregue em «Dados do MIM@UF…» e vá buscar os dados outra vez. O CV+ diz-lhe quais.\nOs quadros que já juntou ao currículo não mudam sozinhos. Confira-os e, se estiverem errados, junte-os outra vez.\nO quadro do acesso só usa os números do IDEasy quando tem a certeza de que são do mesmo médico."
+    ],
     [
      "2.0.3",
      "O CV+ está agora na função «Interno». Se deixar de o ver, carregue em «Função», no fundo da barra, e escolha «Interno». O seu currículo continua lá.\nCom a barra deitada, as janelas do CV+ desviam-se dela. Num ecrã pequeno, a principal ainda pode ficar em parte tapada."
@@ -508,14 +512,10 @@
     [
      "1.0.2",
      "As consultas e os medicamentos já não confundem uma lista de indicadores que tenha exportado à mão com o relatório que o programa pediu."
-    ],
-    [
-     "1.0.1",
-     "Se a exportação do MIM@UF não abrir, o CV+ desiste ao fim de 2 minutos, em vez de ficar 10 à espera. Se o seu Edge guarda as exportações nas Transferências, o CV+ vai lá buscá-las e apaga-as depois de as ler, porque têm dados de utentes."
     ]
    ]
   }
  },
- "numero": 1798456554,
- "assinatura": "4w5h8aT/bhWhW+5yk/jXfcCso/R/bJGpockTHfx0Q3A1xAnWYiyt6h/lshT+yMvegm8QYYtVrtCSopc2tvouBg=="
+ "numero": 1798597584,
+ "assinatura": "mfOIjtSErrp8Yj9nU6fnlqzrNx0GHtXwpC9QOzrAWwqtNPRMSQuLwDr3zXBkpgumZ7Dl6NSOZilPPDXIF0usBg=="
 }
