@@ -1,14 +1,18 @@
 {
  "formato": 1,
- "atualizado": "2026-12-30",
+ "atualizado": "2027-01-01",
  "ferramentas": {
   "MGF+": {
-   "versao": "2.0.6",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-2.0.6/MGFMais-2.0.6.zip",
-   "tamanho": 17174798,
-   "sha256": "26c00636dcf75d665572cc99a3837f67dcf9c6cdfd6f2ca4ce23948d1d6478d2",
-   "novidades": "As ajudas do «?» explicam as novidades do MClínico e do PEMPal.",
+   "versao": "2.0.7",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/MGFMais-2.0.7/MGFMais-2.0.7.zip",
+   "tamanho": 17175209,
+   "sha256": "494a58780b4e8363889b842a7f3ed7bcefa6ce434fa912fd082c3e8ffc5ab533",
+   "novidades": "Médicos, no PEMPal: «Consulta rápida» tem mais dois botões, «Equivalência de opioides» e «Troca de antidepressivos». Abrem no Edge.\nMClínico: a ajuda do «?» explica agora os «Modelos SOAP», no menu do botão do meio do rato.",
    "historico": [
+    [
+     "2.0.7",
+     "Médicos, no PEMPal: «Consulta rápida» tem mais dois botões, «Equivalência de opioides» e «Troca de antidepressivos». Abrem no Edge.\nMClínico: a ajuda do «?» explica agora os «Modelos SOAP», no menu do botão do meio do rato."
+    ],
     [
      "2.0.6",
      "As ajudas do «?» explicam as novidades do MClínico e do PEMPal."
@@ -52,10 +56,6 @@
     [
      "1.0.37",
      "Atualização da barra mais segura com alguns antivírus.\nQuando não há espaço ao lado da ferramenta, os «Primeiros passos» abrem pequenos, com um botão «Abrir»."
-    ],
-    [
-     "1.0.36",
-     "Quando não há espaço ao lado da ferramenta, os «Primeiros passos» abrem pequenos, com um botão «Abrir»."
     ]
    ]
   },
@@ -231,12 +231,16 @@
    ]
   },
   "DocPilot": {
-   "versao": "2.0.5",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-2.0.5/DocPilot-2.0.5.zip",
-   "tamanho": 39519375,
-   "sha256": "b1d6fdb78ff4967635e6aa133a32b37ab679930ffc2b5ad8a08214630fe3b6a2",
-   "novidades": "Já encontra «Coombs indireto» e «PTGO da grávida».",
+   "versao": "2.0.6",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/DocPilot-2.0.6/DocPilot-2.0.6.zip",
+   "tamanho": 39529645,
+   "sha256": "cdf15c96f76ebdd4a70b290a69cb619983edd3c4c24e911da8721aec8637ede9",
+   "novidades": "No «Resumo», as referenciações do centro de saúde já não aparecem em triplicado e trazem o motivo. Clique na linha para o ler.\nAparecem também os pedidos de consulta que o hospital recebeu. O mesmo pedido pode aparecer duas vezes: no centro de saúde e no hospital.\nPara acertar as referenciações de outras ULS já guardadas, faça outra vez «Ler do RSE».\n«Ler do RSE»: já não confunde o «Proc. Cli» com outro centro de saúde e espera que o menu do hospital acabe de abrir.\nSe um sítio demorar, for saltado ou não abrir, o programa pergunta se as páginas seguintes são as do sítio certo. Na dúvida, responda «Não».\nTambém pode perguntar nas leituras dos 5 minutos seguintes.",
    "historico": [
+    [
+     "2.0.6",
+     "No «Resumo», as referenciações do centro de saúde já não aparecem em triplicado e trazem o motivo. Clique na linha para o ler.\nAparecem também os pedidos de consulta que o hospital recebeu. O mesmo pedido pode aparecer duas vezes: no centro de saúde e no hospital.\nPara acertar as referenciações de outras ULS já guardadas, faça outra vez «Ler do RSE».\n«Ler do RSE»: já não confunde o «Proc. Cli» com outro centro de saúde e espera que o menu do hospital acabe de abrir.\nSe um sítio demorar, for saltado ou não abrir, o programa pergunta se as páginas seguintes são as do sítio certo. Na dúvida, responda «Não».\nTambém pode perguntar nas leituras dos 5 minutos seguintes."
+    ],
     [
      "2.0.5",
      "Já encontra «Coombs indireto» e «PTGO da grávida»."
@@ -280,20 +284,20 @@
     [
      "1.0.39",
      "Primeira vez: a pergunta sobre a equipa diz onde se escolhe a pasta do colega.\nResumo do utente: a explicação do «Copiar para o PEMPal» lê-se inteira.\nQuando não há espaço ao lado da ferramenta, os «Primeiros passos» abrem pequenos, com um botão «Abrir»."
-    ],
-    [
-     "1.0.38",
-     "Análises e exames: o gráfico ficou maior e lê-se melhor. Quando a janela é pequena, é a tabela que encolhe.\nNovo: «Ampliar o gráfico» abre o gráfico numa janela grande. Esc fecha.\nO gráfico já não corta os valores mais altos.\nOs cartões do topo mostram «▲ alto» ao lado do valor."
     ]
    ]
   },
   "ZClinico": {
-   "versao": "2.0.6",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-2.0.6/ZClinico-2.0.6.zip",
-   "tamanho": 29600998,
-   "sha256": "21d220bc0fd4a880e2d8d20884de47136ac3f6c3f9e4eb76616005780c567203",
-   "novidades": "«Pedir exames»: já pode mudar a ordem dos seus perfis. Em «Editar», use as setas ▲ ▼ e carregue em «Guardar».",
+   "versao": "2.0.7",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/ZClinico-2.0.7/ZClinico-2.0.7.zip",
+   "tamanho": 29602325,
+   "sha256": "3cab74ec257030d241e30d117da0d2866a0ab904858b5117f049733def011fec",
+   "novidades": "MClínico e EClínico, botão do meio do rato no Registo Clínico: os modelos SOAP têm agora uma linha só deles, «Modelos SOAP».\nSe usa Ctrl + Espaço, continuam junto dos textos rápidos.\nModelo «Renovação de receituário»: escreve agora o código A98, porque o A50 não está na lista de códigos do programa.\nSe mudou esse modelo, fica como o deixou. Veja o código em «Textos».",
    "historico": [
+    [
+     "2.0.7",
+     "MClínico e EClínico, botão do meio do rato no Registo Clínico: os modelos SOAP têm agora uma linha só deles, «Modelos SOAP».\nSe usa Ctrl + Espaço, continuam junto dos textos rápidos.\nModelo «Renovação de receituário»: escreve agora o código A98, porque o A50 não está na lista de códigos do programa.\nSe mudou esse modelo, fica como o deixou. Veja o código em «Textos»."
+    ],
     [
      "2.0.6",
      "«Pedir exames»: já pode mudar a ordem dos seus perfis. Em «Editar», use as setas ▲ ▼ e carregue em «Guardar»."
@@ -337,10 +341,6 @@
     [
      "1.0.39",
      "Com o SClínico aberto dentro do Edge, os atalhos de teclado (S, O, A, P, programas, botões) já funcionam.\nNo Edge, o ZClínico procura sozinho o n.º de utente e pergunta uma vez se é o do utente que tem aberto. Se não o encontrar, ensine onde está com «Ensinar posição».\nO ZClínico já não clica fora da janela do SClínico.\nPedir exames: o perfil «HTA Secundária» mostra o nome de cada exame. À direita fica o que se escreve na pesquisa do SClínico.\nTextos rápidos: «receita» encontra «receituário», e «diab» encontra os textos com «DM» (também hta, dlp, pf e sm).\nTextos rápidos: quando só há textos parecidos, nenhum vem escolhido. Escolha com a seta ↓.\nO separador «Textos» diz como se procura um texto.\nGravidez: «Sem n.º de utente…» desaparece logo que o número aparece.\nAtalhos: a página desce com a roda do rato e as teclas leem-se melhor.\nQuando não há espaço ao lado da ferramenta, os «Primeiros passos» abrem pequenos, com um botão «Abrir»."
-    ],
-    [
-     "1.0.38",
-     "Com o SClínico aberto dentro do Edge, os atalhos de teclado (S, O, A, P, programas, botões) já funcionam. No Edge, antes de escrever no SClínico, ensine uma vez onde está o n.º de utente com «Ensinar posição».\nPedir exames: o perfil «HTA Secundária» mostra o nome de cada exame. À direita fica o que se escreve na pesquisa do SClínico.\nTextos rápidos: «receita» encontra «receituário», e «diab» encontra os textos com «DM» (também hta, dlp, pf e sm).\nTextos rápidos: quando só há textos parecidos, nenhum vem escolhido. Escolha com a seta ↓.\nO separador «Textos» diz como se procura um texto.\nGravidez: «Sem n.º de utente…» desaparece logo que o número aparece.\nAtalhos: a página desce com a roda do rato e as teclas leem-se melhor.\nQuando não há espaço ao lado da ferramenta, os «Primeiros passos» abrem pequenos, com um botão «Abrir»."
     ]
    ]
   },
@@ -402,12 +402,16 @@
    ]
   },
   "PEMPal": {
-   "versao": "2.0.6",
-   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PEMPal-2.0.6/PEMPal-2.0.6.zip",
-   "tamanho": 31901484,
-   "sha256": "d35f21063f8857cefe26335bd59ce484fdf0725893f4b312cd75fa1cb61d1346",
-   "novidades": "«Passar para a PEM»: diz há quanto tempo copiou a lista, para não juntar a de outro utente.\nSe entrar tudo, a lista copiada apaga-se. Para outro utente, clique outra vez em «Passar para a PEM».",
+   "versao": "2.0.7",
+   "ficheiro": "https://github.com/RMalha/MGFMais/releases/download/PEMPal-2.0.7/PEMPal-2.0.7.zip",
+   "tamanho": 31902644,
+   "sha256": "8ecee7946b55a93125f2f01d8e7d8ffdd1303f8b4250e696bbefd9bda55af30e",
+   "novidades": "«Consulta rápida» tem mais dois botões: «Equivalência de opioides» e «Troca de antidepressivos». Abrem no Edge.\nNum ecrã baixo, os botões aparecem em duas colunas, para a janela caber melhor.",
    "historico": [
+    [
+     "2.0.7",
+     "«Consulta rápida» tem mais dois botões: «Equivalência de opioides» e «Troca de antidepressivos». Abrem no Edge.\nNum ecrã baixo, os botões aparecem em duas colunas, para a janela caber melhor."
+    ],
     [
      "2.0.6",
      "«Passar para a PEM»: diz há quanto tempo copiou a lista, para não juntar a de outro utente.\nSe entrar tudo, a lista copiada apaga-se. Para outro utente, clique outra vez em «Passar para a PEM»."
@@ -451,10 +455,6 @@
     [
      "1.0.10",
      "Renovar: caixas escritas em letras («dez») ficam assinaladas a vermelho e não passam para a receita.\nDa Guia para a PEM: avisa quando junta um medicamento da mesma família de outro que já está na PEM (por exemplo, duas estatinas), e esse vem sem visto.\nEnquanto lê a PEM aparece «A ler a PEM…».\nO botão do PEMPal chama-se agora «Copiar da PEM para uma guia do PEMPal».\nLigações para o Histórico de receitas e para Atualizar medicação crónica na janela principal.\nReenviar: diz onde se corrige um contacto errado e porque é que o botão está cinzento.\nTirar o «Anular» volta a pôr o medicamento como estava."
-    ],
-    [
-     "1.0.9",
-     "«Da Guia para a PEM»: a guia pode ter o mesmo medicamento em duas doses (por exemplo, levotiroxina 0,05 e 0,075). A 2.ª dose só entra ao lado da 1.ª se a 1.ª tiver entrado; se a PEM já tiver outra dose desse medicamento, não junta e avisa. Quando um medicamento entra ao lado de outra dose, o fim diz «Junto ao lado de: …» a cor de laranja."
     ]
    ]
   },
@@ -516,6 +516,6 @@
    ]
   }
  },
- "numero": 1798627104,
- "assinatura": "HRllNaVwiBNkP7eaR15pKAwEEny/9R+zI0Syj8MZNIhWpAIlo3pZqamwzqHSuWv6IbVfjVeLuO8zf/KnynfwAQ=="
+ "numero": 1798771632,
+ "assinatura": "pDaaxEe/APU0dNh23gHZ4GE4FMHnwhEVvU/y11Q5rUYzFf8z3s8iajyZ86uZ3m+1Ly98UOThMsjK/kdhd3/6CQ=="
 }
